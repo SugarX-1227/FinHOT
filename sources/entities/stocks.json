@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T10:04:00+08:00",
+"updated": "2026-11-30T10:43:40+08:00",
 "source": "巨潮资讯股票清单+东方财富行业",
 "complete": true,
 "stocks": [
@@ -48467,13 +48467,15 @@
 },
 {
 "code": "600381",
-"name": "*ST春天",
+"name": "青海春天",
 "exchange": "SH",
 "org_id": "gssh0600381",
-"pinyin": "stct",
+"pinyin": "qhct",
 "industry": "食品加工",
-"former": [],
-"st": true,
+"former": [
+"*ST春天"
+],
+"st": false,
 "status": "listed",
 "hk": "",
 "us": "",
@@ -63869,7 +63871,7 @@
 },
 {
 "code": "603398",
-"name": "*ST沐邦",
+"name": "ST沐邦",
 "exchange": "SH",
 "org_id": "9900024444",
 "pinyin": "stmb",
