@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T04:33:28+08:00",
+"updated": "2026-12-02T00:14:01+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -28197,13 +28197,15 @@
 },
 {
 "code": "300366",
-"name": "ST创意",
+"name": "创意信息",
 "exchange": "SZ",
 "org_id": "9900018728",
-"pinyin": "stcy",
+"pinyin": "cyxx",
 "industry": "软件开发",
-"former": [],
-"st": true,
+"former": [
+"ST创意"
+],
+"st": false,
 "status": "listed",
 "hk": "",
 "us": "",
@@ -32303,13 +32305,15 @@
 },
 {
 "code": "300663",
-"name": "科蓝软件",
+"name": "ST科蓝",
 "exchange": "SZ",
 "org_id": "9900031461",
-"pinyin": "klrj",
+"pinyin": "stkl",
 "industry": "软件开发",
-"former": [],
-"st": false,
+"former": [
+"科蓝软件"
+],
+"st": true,
 "status": "listed",
 "hk": "",
 "us": "",
@@ -43108,6 +43112,20 @@
 "org_id": "GD204282",
 "pinyin": "nwsz",
 "industry": "IT服务Ⅱ",
+"former": [],
+"st": false,
+"status": "listed",
+"hk": "",
+"us": "",
+"aliases": []
+},
+{
+"code": "301639",
+"name": "优邦科技",
+"exchange": "SZ",
+"org_id": "gfbj0837513",
+"pinyin": "ybkj",
+"industry": "",
 "former": [],
 "st": false,
 "status": "listed",
