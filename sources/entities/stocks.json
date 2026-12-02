@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T00:14:01+08:00",
+"updated": "2026-12-03T00:47:52+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -3941,13 +3941,15 @@
 },
 {
 "code": "000698",
-"name": "ST沈化",
+"name": "沈阳化工",
 "exchange": "SZ",
 "org_id": "gssz0000698",
-"pinyin": "stsh",
+"pinyin": "syhg",
 "industry": "炼化及贸易",
-"former": [],
-"st": true,
+"former": [
+"ST沈化"
+],
+"st": false,
 "status": "listed",
 "hk": "",
 "us": "",
