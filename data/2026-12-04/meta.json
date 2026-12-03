@@ -1,0 +1,3123 @@
+{
+  "date": "2026-12-04",
+  "edition": "盘前版",
+  "edition_key": "pre",
+  "since": "2026-12-03T17:28:29.892018+08:00",
+  "until": "2026-12-04T04:59:04.629898+08:00",
+  "raw_count": 2947,
+  "dedup_count": 1600,
+  "quotes": [
+    {
+      "code": "DJIA",
+      "name": "道琼斯",
+      "price": 51156.35,
+      "change": -100.97,
+      "pct": -0.2,
+      "time": "12-04 04:58"
+    },
+    {
+      "code": "SPX",
+      "name": "标普500",
+      "price": 7406.45,
+      "change": 5.19,
+      "pct": 0.07,
+      "time": "12-04 04:58"
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克",
+      "price": 24772.03,
+      "change": 83.02,
+      "pct": 0.34,
+      "time": "12-04 04:59"
+    },
+    {
+      "code": "HSI",
+      "name": "恒生指数",
+      "price": 22536.62,
+      "change": -126.73,
+      "pct": -0.56,
+      "time": "12-03 16:08"
+    },
+    {
+      "code": "N225",
+      "name": "日经225",
+      "price": 61609.9,
+      "change": 977.17,
+      "pct": 1.61,
+      "time": "12-03 14:30"
+    },
+    {
+      "code": "CN00Y",
+      "name": "富时A50期指",
+      "price": 12887.0,
+      "change": -6.0,
+      "pct": -0.05,
+      "time": "12-04 04:59"
+    },
+    {
+      "code": "UDI",
+      "name": "美元指数",
+      "price": 105.08,
+      "change": 0.24,
+      "pct": 0.23,
+      "time": "12-04 04:59"
+    },
+    {
+      "code": "USDCNH",
+      "name": "离岸人民币",
+      "price": 6.6604,
+      "change": -0.0031,
+      "pct": -0.05,
+      "time": "12-04 04:59"
+    },
+    {
+      "code": "US10Y",
+      "name": "美国10年期国债收益率",
+      "price": 5.0845,
+      "change": 0.0162,
+      "pct": 0.32,
+      "time": "12-04 04:58"
+    },
+    {
+      "code": "GC00Y",
+      "name": "COMEX黄金",
+      "price": 3772.5,
+      "change": 93.0,
+      "pct": 2.53,
+      "time": "12-04 04:49"
+    },
+    {
+      "code": "CL00Y",
+      "name": "NYMEX原油",
+      "price": 84.22,
+      "change": -2.77,
+      "pct": -3.18,
+      "time": "12-04 04:49"
+    },
+    {
+      "code": "HG00Y",
+      "name": "COMEX铜",
+      "price": 5.6885,
+      "change": 0.018,
+      "pct": 0.32,
+      "time": "12-04 04:49"
+    }
+  ],
+  "llm": {},
+  "ashare": {
+    "trade_date": "2026-12-03",
+    "indices": [
+      {
+        "code": "000001",
+        "name": "上证指数",
+        "price": 3664.02,
+        "pct": -0.1,
+        "amount": 7287.2
+      },
+      {
+        "code": "399001",
+        "name": "深证成指",
+        "price": 11035.2,
+        "pct": -0.25,
+        "amount": 8995.5
+      },
+      {
+        "code": "399006",
+        "name": "创业板指",
+        "price": 2464.51,
+        "pct": -0.8,
+        "amount": 4281.4
+      },
+      {
+        "code": "000688",
+        "name": "科创50",
+        "price": 1383.2,
+        "pct": -1.04,
+        "amount": 872.5
+      },
+      {
+        "code": "000300",
+        "name": "沪深300",
+        "price": 4059.93,
+        "pct": -0.4,
+        "amount": 3751.0
+      },
+      {
+        "code": "000852",
+        "name": "中证1000",
+        "price": 6315.79,
+        "pct": 0.54,
+        "amount": 3286.0
+      },
+      {
+        "code": "899050",
+        "name": "北证50",
+        "price": 879.5,
+        "pct": -0.06,
+        "amount": 161.7
+      }
+    ],
+    "turnover": 16444.4,
+    "breadth": {
+      "zt": 88,
+      "dt": 15,
+      "zb": 27,
+      "seal_rate": 76.5,
+      "up": 3412,
+      "down": 1808,
+      "flat": 165
+    },
+    "ladder": [
+      {
+        "boards": 6,
+        "stocks": [
+          "常山北明"
+        ]
+      },
+      {
+        "boards": 3,
+        "stocks": [
+          "红太阳"
+        ]
+      },
+      {
+        "boards": 2,
+        "stocks": [
+          "嘉环科技",
+          "华映科技",
+          "格尔软件",
+          "东华软件",
+          "先锋电子",
+          "荣联科技",
+          "捷昌驱动",
+          "直真科技",
+          "深圳华强",
+          "山石网科",
+          "大唐电信",
+          "新亚制程"
+        ]
+      }
+    ],
+    "zt_industries": [
+      {
+        "name": "化学制品",
+        "count": 22,
+        "stocks": [
+          "保利联合",
+          "江南化工",
+          "北化股份",
+          "昊华科技"
+        ]
+      },
+      {
+        "name": "软件开发",
+        "count": 8,
+        "stocks": [
+          "格尔软件",
+          "直真科技",
+          "山石网科",
+          "吉大正元"
+        ]
+      },
+      {
+        "name": "化学原料",
+        "count": 8,
+        "stocks": [
+          "迪尔化工",
+          "中盐化工",
+          "金牛化工",
+          "滨化股份"
+        ]
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "count": 6,
+        "stocks": [
+          "常山北明",
+          "东华软件",
+          "荣联科技",
+          "启明信息"
+        ]
+      },
+      {
+        "name": "通信设备",
+        "count": 5,
+        "stocks": [
+          "大唐电信",
+          "恒宝股份",
+          "楚天龙",
+          "东信和平"
+        ]
+      },
+      {
+        "name": "专用设备",
+        "count": 4,
+        "stocks": [
+          "中化装备",
+          "兰石重装",
+          "金自天正",
+          "天鹅股份"
+        ]
+      },
+      {
+        "name": "通用设备",
+        "count": 4,
+        "stocks": [
+          "先锋电子",
+          "利欧股份",
+          "国机精工",
+          "昆船智能"
+        ]
+      },
+      {
+        "name": "农化制品",
+        "count": 3,
+        "stocks": [
+          "红太阳",
+          "六国化工",
+          "中农联合"
+        ]
+      }
+    ],
+    "zt_stocks": [
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 9.99,
+        "boards": 6,
+        "industry": "IT服务Ⅱ",
+        "first_time": "0925",
+        "seal_fund": 6.68,
+        "breaks": 1,
+        "stat": "12天7板"
+      },
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "pct": 10.04,
+        "boards": 3,
+        "industry": "农化制品",
+        "first_time": "0957",
+        "seal_fund": 0.8,
+        "breaks": 0,
+        "stat": "3天3板"
+      },
+      {
+        "code": "603206",
+        "name": "嘉环科技",
+        "pct": 10.01,
+        "boards": 2,
+        "industry": "通信服务",
+        "first_time": "0925",
+        "seal_fund": 1.27,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "000536",
+        "name": "华映科技",
+        "pct": 10.06,
+        "boards": 2,
+        "industry": "光学光电",
+        "first_time": "0930",
+        "seal_fund": 1.77,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "603232",
+        "name": "格尔软件",
+        "pct": 9.99,
+        "boards": 2,
+        "industry": "软件开发",
+        "first_time": "0930",
+        "seal_fund": 0.72,
+        "breaks": 0,
+        "stat": "4天3板"
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "pct": 9.99,
+        "boards": 2,
+        "industry": "IT服务Ⅱ",
+        "first_time": "0931",
+        "seal_fund": 1.75,
+        "breaks": 0,
+        "stat": "5天3板"
+      },
+      {
+        "code": "002767",
+        "name": "先锋电子",
+        "pct": 9.98,
+        "boards": 2,
+        "industry": "通用设备",
+        "first_time": "0931",
+        "seal_fund": 3.35,
+        "breaks": 3,
+        "stat": "2天2板"
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "pct": 10.04,
+        "boards": 2,
+        "industry": "IT服务Ⅱ",
+        "first_time": "0932",
+        "seal_fund": 2.46,
+        "breaks": 0,
+        "stat": "10天7板"
+      },
+      {
+        "code": "603583",
+        "name": "捷昌驱动",
+        "pct": 10.02,
+        "boards": 2,
+        "industry": "自动化设",
+        "first_time": "0952",
+        "seal_fund": 0.92,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "003007",
+        "name": "直真科技",
+        "pct": 10.0,
+        "boards": 2,
+        "industry": "软件开发",
+        "first_time": "1047",
+        "seal_fund": 0.14,
+        "breaks": 3,
+        "stat": "5天3板"
+      },
+      {
+        "code": "000062",
+        "name": "深圳华强",
+        "pct": 9.99,
+        "boards": 2,
+        "industry": "其他电子",
+        "first_time": "1058",
+        "seal_fund": 1.78,
+        "breaks": 2,
+        "stat": "5天4板"
+      },
+      {
+        "code": "688030",
+        "name": "山石网科",
+        "pct": 20.0,
+        "boards": 2,
+        "industry": "软件开发",
+        "first_time": "1411",
+        "seal_fund": 0.15,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "600198",
+        "name": "大唐电信",
+        "pct": 9.97,
+        "boards": 2,
+        "industry": "通信设备",
+        "first_time": "1419",
+        "seal_fund": 0.75,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "002388",
+        "name": "新亚制程",
+        "pct": 9.96,
+        "boards": 2,
+        "industry": "其他电子",
+        "first_time": "1434",
+        "seal_fund": 0.28,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "002037",
+        "name": "保利联合",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0925",
+        "seal_fund": 1.34,
+        "breaks": 0,
+        "stat": "4天2板"
+      },
+      {
+        "code": "002226",
+        "name": "江南化工",
+        "pct": 10.06,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0925",
+        "seal_fund": 8.93,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002246",
+        "name": "北化股份",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0925",
+        "seal_fund": 5.88,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600378",
+        "name": "昊华科技",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0925",
+        "seal_fund": 4.66,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002096",
+        "name": "易普力",
+        "pct": 10.06,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0930",
+        "seal_fund": 0.4,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600500",
+        "name": "中化国际",
+        "pct": 9.92,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0930",
+        "seal_fund": 1.07,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "605289",
+        "name": "罗曼股份",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "专业工程",
+        "first_time": "0930",
+        "seal_fund": 1.16,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600579",
+        "name": "中化装备",
+        "pct": 9.94,
+        "boards": 1,
+        "industry": "专用设备",
+        "first_time": "0930",
+        "seal_fund": 0.12,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "301212",
+        "name": "联盛化学",
+        "pct": 19.98,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0931",
+        "seal_fund": 0.21,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600470",
+        "name": "六国化工",
+        "pct": 9.93,
+        "boards": 1,
+        "industry": "农化制品",
+        "first_time": "0931",
+        "seal_fund": 0.23,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002232",
+        "name": "启明信息",
+        "pct": 9.97,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "0932",
+        "seal_fund": 0.34,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603169",
+        "name": "兰石重装",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "专用设备",
+        "first_time": "0934",
+        "seal_fund": 0.54,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "001223",
+        "name": "欧克科技",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "自动化设",
+        "first_time": "0934",
+        "seal_fund": 0.3,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600560",
+        "name": "金自天正",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "专用设备",
+        "first_time": "0934",
+        "seal_fund": 0.4,
+        "breaks": 0,
+        "stat": "4天2板"
+      },
+      {
+        "code": "300641",
+        "name": "正丹股份",
+        "pct": 20.04,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0937",
+        "seal_fund": 0.98,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "通用设备",
+        "first_time": "0937",
+        "seal_fund": 3.2,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002383",
+        "name": "合众思壮",
+        "pct": 10.06,
+        "boards": 1,
+        "industry": "军工电子",
+        "first_time": "0937",
+        "seal_fund": 0.29,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002265",
+        "name": "建设工业",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "0937",
+        "seal_fund": 0.31,
+        "breaks": 2,
+        "stat": "3天2板"
+      },
+      {
+        "code": "002046",
+        "name": "国机精工",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "通用设备",
+        "first_time": "0939",
+        "seal_fund": 0.81,
+        "breaks": 0,
+        "stat": "5天3板"
+      },
+      {
+        "code": "603977",
+        "name": "国泰集团",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0940",
+        "seal_fund": 0.12,
+        "breaks": 4,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002058",
+        "name": "紫竹高科",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "电池",
+        "first_time": "0940",
+        "seal_fund": 0.84,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603738",
+        "name": "泰晶科技",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "元件",
+        "first_time": "0943",
+        "seal_fund": 0.73,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600212",
+        "name": "绿能慧充",
+        "pct": 10.1,
+        "boards": 1,
+        "industry": "其他电源",
+        "first_time": "0944",
+        "seal_fund": 0.37,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000668",
+        "name": "荣丰控股",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "房地产开",
+        "first_time": "0944",
+        "seal_fund": 0.57,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "920304",
+        "name": "迪尔化工",
+        "pct": 29.9,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "0945",
+        "seal_fund": 0.19,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "001322",
+        "name": "箭牌家居",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "家居用品",
+        "first_time": "0946",
+        "seal_fund": 0.18,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000564",
+        "name": "供销大集",
+        "pct": 10.08,
+        "boards": 1,
+        "industry": "一般零售",
+        "first_time": "0947",
+        "seal_fund": 0.58,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002152",
+        "name": "广电运通",
+        "pct": 9.96,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "0948",
+        "seal_fund": 0.27,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002783",
+        "name": "凯龙股份",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0952",
+        "seal_fund": 0.47,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603227",
+        "name": "雪峰科技",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0954",
+        "seal_fund": 0.41,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003042",
+        "name": "中农联合",
+        "pct": 9.97,
+        "boards": 1,
+        "industry": "农化制品",
+        "first_time": "0955",
+        "seal_fund": 0.14,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600328",
+        "name": "中盐化工",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "0955",
+        "seal_fund": 0.16,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600722",
+        "name": "金牛化工",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "0956",
+        "seal_fund": 1.13,
+        "breaks": 0,
+        "stat": "8天4板"
+      },
+      {
+        "code": "301518",
+        "name": "长华化学",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "0956",
+        "seal_fund": 0.51,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "601678",
+        "name": "滨化股份",
+        "pct": 9.95,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "0959",
+        "seal_fund": 0.67,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002069",
+        "name": "獐子岛",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "渔业",
+        "first_time": "1001",
+        "seal_fund": 0.33,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000691",
+        "name": "亚太实业",
+        "pct": 10.07,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "1004",
+        "seal_fund": 0.26,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002909",
+        "name": "集泰股份",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1005",
+        "seal_fund": 0.8,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "605198",
+        "name": "安德利",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "农产品加",
+        "first_time": "1008",
+        "seal_fund": 0.74,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "001308",
+        "name": "康冠科技",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "光学光电",
+        "first_time": "1016",
+        "seal_fund": 0.04,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003017",
+        "name": "大洋生物",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "1017",
+        "seal_fund": 0.13,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002549",
+        "name": "凯美特气",
+        "pct": 10.04,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1018",
+        "seal_fund": 0.98,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002971",
+        "name": "和远气体",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1019",
+        "seal_fund": 0.33,
+        "breaks": 0,
+        "stat": "5天3板"
+      },
+      {
+        "code": "688146",
+        "name": "中船特气",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "半导体",
+        "first_time": "1019",
+        "seal_fund": 1.07,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002407",
+        "name": "多氟多",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1024",
+        "seal_fund": 2.24,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002915",
+        "name": "中欣氟材",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1026",
+        "seal_fund": 0.23,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002809",
+        "name": "红墙股份",
+        "pct": 9.95,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1029",
+        "seal_fund": 0.15,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003002",
+        "name": "壶化股份",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1037",
+        "seal_fund": 0.27,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "001255",
+        "name": "博菲电气",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "塑料",
+        "first_time": "1040",
+        "seal_fund": 0.3,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603823",
+        "name": "百合花",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1042",
+        "seal_fund": 0.24,
+        "breaks": 3,
+        "stat": "1天1板"
+      },
+      {
+        "code": "001358",
+        "name": "兴欣新材",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1110",
+        "seal_fund": 1.09,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "301311",
+        "name": "昆船智能",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "通用设备",
+        "first_time": "1112",
+        "seal_fund": 0.56,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002316",
+        "name": "亚联发展",
+        "pct": 9.9,
+        "boards": 1,
+        "industry": "综合Ⅱ",
+        "first_time": "1115",
+        "seal_fund": 0.07,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "301208",
+        "name": "中亦科技",
+        "pct": 19.99,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "1118",
+        "seal_fund": 0.05,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "pct": 10.05,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "1123",
+        "seal_fund": 1.05,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000788",
+        "name": "北大医药",
+        "pct": 10.09,
+        "boards": 1,
+        "industry": "化学制药",
+        "first_time": "1300",
+        "seal_fund": 0.08,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "1300",
+        "seal_fund": 0.26,
+        "breaks": 0,
+        "stat": "4天2板"
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1300",
+        "seal_fund": 0.3,
+        "breaks": 0,
+        "stat": "4天3板"
+      },
+      {
+        "code": "002076",
+        "name": "星光股份",
+        "pct": 9.86,
+        "boards": 1,
+        "industry": "照明设备",
+        "first_time": "1300",
+        "seal_fund": 0.24,
+        "breaks": 2,
+        "stat": "3天2板"
+      },
+      {
+        "code": "688489",
+        "name": "三未信安",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "1301",
+        "seal_fund": 0.22,
+        "breaks": 1,
+        "stat": "4天2板"
+      },
+      {
+        "code": "300520",
+        "name": "科大国创",
+        "pct": 20.01,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1301",
+        "seal_fund": 1.48,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603029",
+        "name": "天鹅股份",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "专用设备",
+        "first_time": "1307",
+        "seal_fund": 0.09,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000545",
+        "name": "金浦钛业",
+        "pct": 9.89,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "1310",
+        "seal_fund": 0.09,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002093",
+        "name": "国脉科技",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "教育",
+        "first_time": "1316",
+        "seal_fund": 0.57,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002054",
+        "name": "德美化工",
+        "pct": 9.95,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1324",
+        "seal_fund": 0.21,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600810",
+        "name": "神马股份",
+        "pct": 9.91,
+        "boards": 1,
+        "industry": "化学纤维",
+        "first_time": "1330",
+        "seal_fund": 0.07,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "301153",
+        "name": "中科江南",
+        "pct": 19.99,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1359",
+        "seal_fund": 0.31,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "通信设备",
+        "first_time": "1400",
+        "seal_fund": 0.99,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "通信设备",
+        "first_time": "1403",
+        "seal_fund": 0.46,
+        "breaks": 0,
+        "stat": "6天3板"
+      },
+      {
+        "code": "688651",
+        "name": "盛邦安全",
+        "pct": 19.98,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1406",
+        "seal_fund": 0.56,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "pct": 9.97,
+        "boards": 1,
+        "industry": "通信设备",
+        "first_time": "1412",
+        "seal_fund": 0.61,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "688027",
+        "name": "国盾量子",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "通信设备",
+        "first_time": "1417",
+        "seal_fund": 1.43,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "688171",
+        "name": "纬德信息",
+        "pct": 20.02,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1439",
+        "seal_fund": 0.19,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002274",
+        "name": "华昌化工",
+        "pct": 10.09,
+        "boards": 1,
+        "industry": "化学原料",
+        "first_time": "1456",
+        "seal_fund": 0.08,
+        "breaks": 0,
+        "stat": "1天1板"
+      }
+    ],
+    "zt_reasons": {
+      "002274": "煤化工+化肥+控制权变更",
+      "603977": "民爆+钽铌+江西国资",
+      "002809": "环氧丙烷+精细化工+产能爬坡",
+      "600328": "天然碱项目+纯碱+化学原料+央企",
+      "688171": "抗量子密码+重大资产重组+电力信息安全",
+      "002388": "电子特气+启元气体收购+AI服务器电源+电解液",
+      "600198": "抗量子芯片+安全芯片+卫星通信+国企",
+      "002076": "信息安全+半导体LED封装+光伏组件",
+      "688027": "量子通信+量子计算+国家标准试点",
+      "002017": "量子密码迁移+eSIM+中国移动验证+数字身份安全",
+      "002915": "氟化工+中国特化集团+新能源材料",
+      "688030": "网络安全+量子密码+ASIC芯片+海外业务放量",
+      "688489": "抗量子密码+网络安全+人形机器人",
+      "300520": "量子科技+AI应用+软件开发",
+      "688651": "AI安全网关+网络安全+卫星互联网安全",
+      "000062": "华为昇腾+存储芯片+AI算力",
+      "603029": "采棉机+粮食烘干塔+供销社",
+      "603823": "光刻胶+有机颜料+化工",
+      "002152": "算力租赁+昇腾+机器人",
+      "003040": "量子加密技术+数字安全+eSIM+数字人民币",
+      "002104": "网络安全+抗量子密码+数字人民币+AI智能支付",
+      "301153": "AI财政+数字人民币+国企改革",
+      "003017": "化工+碳酸钾+食品添加剂",
+      "002054": "纺织化学品+本源量子投资+回购完成",
+      "600810": "化工+尼龙66+国企改革",
+      "002093": "机器人数据采集+AI养老+通信技术服务",
+      "000545": "钛白粉+徐州钛白复产+环保整改",
+      "003029": "数据安全+商用密码+抗量子密码",
+      "002268": "量子数据专线+卫星互联网安全+密码安全",
+      "000788": "医药工业+原料制剂一体化+实控人变更",
+      "000555": "定增过会+银行核心系统+量子科技+AI应用",
+      "301208": "华为昇腾+信创+智能运维",
+      "003007": "算力租赁+华为昇腾+算力调度",
+      "002316": "智能电网+华为概念+合成生物+生物纤维素",
+      "301311": "智能物流+机器人+烟草装备+中船系",
+      "001358": "光刻胶+电子化学品项目+回购",
+      "001223": "PCB设备+PI膜+生活用纸装备",
+      "000564": "供销社+零售+城乡流通",
+      "003002": "民爆+机器人+军工",
+      "001255": "拟回购+绝缘材料+风电",
+      "002265": "机器人+物理AI+兵装重组",
+      "003042": "农药原药+草甘膦+供销社",
+      "002407": "氟化工+六氟磷酸锂+半导体级氢氟酸",
+      "002131": "AI营销+液冷泵+回购",
+      "688146": "六氟化钨+存储芯片+半导体材料",
+      "002971": "氟化工+电子特气+中期分红",
+      "002549": "氟化工+光刻气+电子特气",
+      "001308": "AI眼镜+端侧AI+智能显示",
+      "605198": "覆铜板+回购+浓缩果汁",
+      "000691": "农药中间体+化工+司法拍卖",
+      "002909": "液冷硅油+PCB三防漆+有机硅+政府补助",
+      "002069": "水产养殖+海洋牧场+国企改革",
+      "601678": "环氧丙烷+电子级氢氟酸+氟化工",
+      "000525": "百草枯龙头+农业无人机+合成生物",
+      "301518": "二氧化碳聚醚+聚醚",
+      "600722": "甲醇+风电项目+河北国资",
+      "603227": "民爆概念+硝酸铵+新疆国资",
+      "603583": "人形机器人+机器人执行器+股份回购",
+      "002783": "民爆+矿山总承包+湖北国资",
+      "001322": "智能卫浴+智能马桶+鸿蒙智选",
+      "000668": "跨境物流+物业管理+控制权变更",
+      "600212": "充电桩+储能+重载无人机",
+      "603738": "光模块晶振+BAW振荡器+定增扩产",
+      "002058": "固态电池+铝塑膜+汽车检具",
+      "002046": "机器人轴承+金刚石散热+航天轴承",
+      "002232": "数据中心+车路云+具身智能+网络安全",
+      "002383": "商业航天+北斗导航+农机自动驾驶",
+      "300641": "TMA+化工+境外销售",
+      "002767": "机器人+智慧燃气+华为认证",
+      "600579": "并购重组+央企+熔盐储能",
+      "600560": "冶金自动化+工业机器人+国企改革",
+      "603169": "核氢储+乙烯塔交付+甘肃国资",
+      "000158": "华为昇腾+算力+词元工厂",
+      "002642": "华为昇腾+存储设备集采+算力服务+网络安全",
+      "600470": "精制磷酸+磷复肥+化工",
+      "002065": "算力租赁+华为昇腾+软件+网络安全",
+      "301212": "电子化学品+湿电子化学品+半导体清洗",
+      "603232": "抗量子密码+AI安全+网络安全",
+      "605289": "AI算力+算力设备+三季报增长",
+      "600500": "PPE树脂+化工新材料+拟收购南通星辰",
+      "002096": "中国特化集团概念+民爆一体化+央企",
+      "000536": "显示面板+华为概念+诉讼执行和解+福建国资",
+      "603206": "算力租赁+嘉链AI平台+AI人才基地",
+      "600378": "六氟化钨涨价+电子特气+AI液冷",
+      "002246": "中国特种化工集团+硝化棉+商业航天",
+      "002226": "中国特种化工集团+实控人变更+民爆",
+      "002037": "民爆一体化+电子雷管+资产注入预期"
+    },
+    "industries": [
+      {
+        "code": "BK1427",
+        "name": "民爆制品",
+        "pct": 8.86,
+        "inflow": 2.93,
+        "up": 13,
+        "down": 0,
+        "leader": "保利联合",
+        "leader_pct": 10.01,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1424",
+        "name": "氟化工",
+        "pct": 6.68,
+        "inflow": 7.91,
+        "up": 10,
+        "down": 0,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1420",
+        "name": "其他化学原料",
+        "pct": 5.06,
+        "inflow": 0.55,
+        "up": 16,
+        "down": 2,
+        "leader": "迪尔化工",
+        "leader_pct": 29.9,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1448",
+        "name": "横向通用软件",
+        "pct": 4.9,
+        "inflow": 4.11,
+        "up": 31,
+        "down": 3,
+        "leader": "盛邦安全",
+        "leader_pct": 19.98,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1558",
+        "name": "学历教育",
+        "pct": 4.68,
+        "inflow": 0.83,
+        "up": 3,
+        "down": 0,
+        "leader": "国脉科技",
+        "leader_pct": 10.03,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1616",
+        "name": "白银",
+        "pct": 4.42,
+        "inflow": 3.34,
+        "up": 3,
+        "down": 0,
+        "leader": "盛达资源",
+        "leader_pct": 5.61,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1421",
+        "name": "钛白粉",
+        "pct": 3.83,
+        "inflow": 0.35,
+        "up": 5,
+        "down": 1,
+        "leader": "金浦钛业",
+        "leader_pct": 9.89,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1422",
+        "name": "无机盐",
+        "pct": 3.47,
+        "inflow": 2.2,
+        "up": 11,
+        "down": 0,
+        "leader": "大洋生物",
+        "leader_pct": 10.02,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1019",
+        "name": "化学原料",
+        "pct": 3.46,
+        "inflow": 5.91,
+        "up": 59,
+        "down": 6,
+        "leader": "迪尔化工",
+        "leader_pct": 29.9,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1419",
+        "name": "煤化工",
+        "pct": 3.27,
+        "inflow": 2.13,
+        "up": 10,
+        "down": 0,
+        "leader": "金牛化工",
+        "leader_pct": 10.03,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1360",
+        "name": "金融信息服务",
+        "pct": 3.22,
+        "inflow": 0.42,
+        "up": 2,
+        "down": 1,
+        "leader": "拉卡拉",
+        "leader_pct": 5.31,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1426",
+        "name": "聚氨酯",
+        "pct": 3.21,
+        "inflow": -1.49,
+        "up": 10,
+        "down": 0,
+        "leader": "聚仁新材",
+        "leader_pct": 6.34,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1428",
+        "name": "其他化学制品",
+        "pct": 3.1,
+        "inflow": 5.45,
+        "up": 68,
+        "down": 13,
+        "leader": "中化国际",
+        "leader_pct": 9.92,
+        "kind": "industry"
+      },
+      {
+        "code": "BK0538",
+        "name": "化学制品",
+        "pct": 3.1,
+        "inflow": 17.41,
+        "up": 159,
+        "down": 27,
+        "leader": "保利联合",
+        "leader_pct": 10.01,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1503",
+        "name": "果蔬加工",
+        "pct": 3.05,
+        "inflow": 0.13,
+        "up": 5,
+        "down": 1,
+        "leader": "安德利",
+        "leader_pct": 10.01,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1435",
+        "name": "磷肥及磷化工",
+        "pct": 3.0,
+        "inflow": 1.3,
+        "up": 9,
+        "down": 0,
+        "leader": "六国化工",
+        "leader_pct": 9.93,
+        "kind": "industry"
+      },
+      {
+        "code": "BK0737",
+        "name": "软件开发",
+        "pct": 2.97,
+        "inflow": -0.63,
+        "up": 112,
+        "down": 23,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1354",
+        "name": "鞋帽及其他",
+        "pct": 2.93,
+        "inflow": -0.33,
+        "up": 9,
+        "down": 2,
+        "leader": "奥康国际",
+        "leader_pct": 9.07,
+        "kind": "industry"
+      },
+      {
+        "code": "BK0732",
+        "name": "贵金属",
+        "pct": 2.93,
+        "inflow": 8.36,
+        "up": 13,
+        "down": 0,
+        "leader": "晓程科技",
+        "leader_pct": 5.87,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1432",
+        "name": "氮肥",
+        "pct": 2.87,
+        "inflow": 0.22,
+        "up": 4,
+        "down": 2,
+        "leader": "赤天化",
+        "leader_pct": 7.89,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1544",
+        "name": "大宗用纸",
+        "pct": 2.77,
+        "inflow": 0.01,
+        "up": 9,
+        "down": 3,
+        "leader": "ST晨鸣B",
+        "leader_pct": 9.76,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1443",
+        "name": "橡胶助剂",
+        "pct": 2.73,
+        "inflow": 0.61,
+        "up": 2,
+        "down": 0,
+        "leader": "阳谷华泰",
+        "leader_pct": 2.74,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1414",
+        "name": "锦纶",
+        "pct": 2.66,
+        "inflow": 0.18,
+        "up": 4,
+        "down": 1,
+        "leader": "神马股份",
+        "leader_pct": 9.91,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1430",
+        "name": "涂料油墨",
+        "pct": 2.66,
+        "inflow": 2.56,
+        "up": 16,
+        "down": 2,
+        "leader": "百合花",
+        "leader_pct": 10.0,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1565",
+        "name": "会展服务",
+        "pct": 2.62,
+        "inflow": 0.15,
+        "up": 2,
+        "down": 1,
+        "leader": "兰生股份",
+        "leader_pct": 6.85,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1431",
+        "name": "有机硅",
+        "pct": 2.57,
+        "inflow": 1.3,
+        "up": 10,
+        "down": 0,
+        "leader": "集泰股份",
+        "leader_pct": 10.02,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1458",
+        "name": "个护小家电",
+        "pct": 2.52,
+        "inflow": -0.01,
+        "up": 4,
+        "down": 0,
+        "leader": "倍益康",
+        "leader_pct": 4.98,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1617",
+        "name": "黄金",
+        "pct": 2.49,
+        "inflow": 5.02,
+        "up": 10,
+        "down": 0,
+        "leader": "晓程科技",
+        "leader_pct": 5.87,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1332",
+        "name": "电子化学品Ⅲ",
+        "pct": 2.49,
+        "inflow": 13.57,
+        "up": 32,
+        "down": 5,
+        "leader": "华特气体",
+        "leader_pct": 17.67,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1039",
+        "name": "电子化学品Ⅱ",
+        "pct": 2.49,
+        "inflow": 13.57,
+        "up": 32,
+        "down": 5,
+        "leader": "华特气体",
+        "leader_pct": 17.67,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1392",
+        "name": "工程机械器件",
+        "pct": -1.11,
+        "inflow": 0.06,
+        "up": 4,
+        "down": 9,
+        "leader": "恒立钻具",
+        "leader_pct": 0.87,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1289",
+        "name": "大众出版",
+        "pct": -1.15,
+        "inflow": -1.83,
+        "up": 9,
+        "down": 7,
+        "leader": "中国科传",
+        "leader_pct": 1.72,
+        "kind": "industry"
+      },
+      {
+        "code": "BK0459",
+        "name": "元件",
+        "pct": -1.17,
+        "inflow": -44.55,
+        "up": 20,
+        "down": 46,
+        "leader": "泰晶科技",
+        "leader_pct": 9.99,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1492",
+        "name": "焦炭Ⅲ",
+        "pct": -1.23,
+        "inflow": -0.89,
+        "up": 1,
+        "down": 5,
+        "leader": "山西焦化",
+        "leader_pct": 0.31,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1249",
+        "name": "焦炭Ⅱ",
+        "pct": -1.23,
+        "inflow": -0.89,
+        "up": 1,
+        "down": 5,
+        "leader": "山西焦化",
+        "leader_pct": 0.31,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1253",
+        "name": "医疗美容",
+        "pct": -1.25,
+        "inflow": 0.02,
+        "up": 1,
+        "down": 4,
+        "leader": "*ST美谷",
+        "leader_pct": 0.98,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1518",
+        "name": "种子",
+        "pct": -1.27,
+        "inflow": -0.89,
+        "up": 4,
+        "down": 6,
+        "leader": "ST荃银",
+        "leader_pct": 1.3,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1552",
+        "name": "超市",
+        "pct": -1.27,
+        "inflow": -1.4,
+        "up": 1,
+        "down": 5,
+        "leader": "永辉超市",
+        "leader_pct": 0.97,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1470",
+        "name": "房屋建设Ⅲ",
+        "pct": -1.31,
+        "inflow": -3.86,
+        "up": 3,
+        "down": 5,
+        "leader": "浙江建投",
+        "leader_pct": 1.36,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1246",
+        "name": "房屋建设Ⅱ",
+        "pct": -1.31,
+        "inflow": -3.86,
+        "up": 3,
+        "down": 5,
+        "leader": "浙江建投",
+        "leader_pct": 1.36,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1516",
+        "name": "其他种植业",
+        "pct": -1.34,
+        "inflow": -0.95,
+        "up": 1,
+        "down": 4,
+        "leader": "新农开发",
+        "leader_pct": 0.18,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1300",
+        "name": "院线",
+        "pct": -1.4,
+        "inflow": -0.42,
+        "up": 0,
+        "down": 4,
+        "leader": "横店影视",
+        "leader_pct": -0.62,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1340",
+        "name": "印制电路板",
+        "pct": -1.55,
+        "inflow": -42.82,
+        "up": 13,
+        "down": 34,
+        "leader": "宝鼎科技",
+        "leader_pct": 5.5,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1329",
+        "name": "集成电路制造",
+        "pct": -1.7,
+        "inflow": -11.45,
+        "up": 2,
+        "down": 6,
+        "leader": "华润微",
+        "leader_pct": 2.06,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1551",
+        "name": "百货",
+        "pct": -1.73,
+        "inflow": -1.19,
+        "up": 4,
+        "down": 13,
+        "leader": "供销大集",
+        "leader_pct": 10.08,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1221",
+        "name": "数字媒体",
+        "pct": -1.81,
+        "inflow": -9.86,
+        "up": 6,
+        "down": 8,
+        "leader": "人民网",
+        "leader_pct": 3.61,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1222",
+        "name": "影视院线",
+        "pct": -1.81,
+        "inflow": -1.86,
+        "up": 4,
+        "down": 14,
+        "leader": "北京文化",
+        "leader_pct": 3.53,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1452",
+        "name": "卫浴电器",
+        "pct": -1.82,
+        "inflow": -0.43,
+        "up": 2,
+        "down": 1,
+        "leader": "万和电气",
+        "leader_pct": 1.28,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1328",
+        "name": "集成电路封测",
+        "pct": -1.88,
+        "inflow": -12.35,
+        "up": 1,
+        "down": 12,
+        "leader": "气派科技",
+        "leader_pct": 0.21,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1299",
+        "name": "影视动漫制作",
+        "pct": -1.93,
+        "inflow": -1.44,
+        "up": 4,
+        "down": 10,
+        "leader": "北京文化",
+        "leader_pct": 3.53,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1542",
+        "name": "文化用品",
+        "pct": -2.09,
+        "inflow": -0.24,
+        "up": 3,
+        "down": 2,
+        "leader": "晨光股份",
+        "leader_pct": 1.64,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1500",
+        "name": "医美耗材",
+        "pct": -2.1,
+        "inflow": -0.08,
+        "up": 0,
+        "down": 3,
+        "leader": "华熙生物",
+        "leader_pct": -0.55,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1618",
+        "name": "磁性材料",
+        "pct": -2.14,
+        "inflow": -0.63,
+        "up": 2,
+        "down": 13,
+        "leader": "龙磁科技",
+        "leader_pct": 1.04,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1620",
+        "name": "钴",
+        "pct": -3.02,
+        "inflow": -0.26,
+        "up": 0,
+        "down": 2,
+        "leader": "寒锐钴业",
+        "leader_pct": -1.85,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1626",
+        "name": "稀土",
+        "pct": -3.07,
+        "inflow": -4.08,
+        "up": 0,
+        "down": 4,
+        "leader": "中稀有色",
+        "leader_pct": -2.11,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1469",
+        "name": "涂料",
+        "pct": -3.29,
+        "inflow": -0.01,
+        "up": 1,
+        "down": 1,
+        "leader": "三棵树",
+        "leader_pct": 0.28,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1298",
+        "name": "文字媒体",
+        "pct": -3.7,
+        "inflow": -2.79,
+        "up": 0,
+        "down": 2,
+        "leader": "中文在线",
+        "leader_pct": -3.31,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1556",
+        "name": "教育运营及其他",
+        "pct": -5.07,
+        "inflow": -0.82,
+        "up": 0,
+        "down": 1,
+        "leader": "ST豆神",
+        "leader_pct": -5.07,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1295",
+        "name": "其他数字媒体",
+        "pct": -6.49,
+        "inflow": -2.94,
+        "up": 0,
+        "down": 2,
+        "leader": "凡拓数创",
+        "leader_pct": -4.58,
+        "kind": "industry"
+      },
+      {
+        "code": "BK1296",
+        "name": "视频媒体",
+        "pct": -11.21,
+        "inflow": -3.16,
+        "up": 0,
+        "down": 1,
+        "leader": "芒果超媒",
+        "leader_pct": -11.21,
+        "kind": "industry"
+      }
+    ],
+    "concepts": [
+      {
+        "code": "BK1066",
+        "name": "民爆概念",
+        "pct": 6.22,
+        "inflow": 5.07,
+        "up": 20,
+        "down": 1,
+        "leader": "保利联合",
+        "leader_pct": 10.01,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1075",
+        "name": "电子身份证",
+        "pct": 5.58,
+        "inflow": 7.78,
+        "up": 33,
+        "down": 5,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0949",
+        "name": "氦气概念",
+        "pct": 5.27,
+        "inflow": 16.18,
+        "up": 18,
+        "down": 1,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0981",
+        "name": "工业气体",
+        "pct": 4.7,
+        "inflow": 21.99,
+        "up": 32,
+        "down": 1,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0710",
+        "name": "量子科技",
+        "pct": 4.62,
+        "inflow": 14.73,
+        "up": 67,
+        "down": 19,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1012",
+        "name": "PVDF概念",
+        "pct": 4.37,
+        "inflow": 9.7,
+        "up": 14,
+        "down": 0,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1103",
+        "name": "熔盐储能",
+        "pct": 4.29,
+        "inflow": 0.32,
+        "up": 12,
+        "down": 0,
+        "leader": "迪尔化工",
+        "leader_pct": 29.9,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0885",
+        "name": "VPN",
+        "pct": 4.23,
+        "inflow": -0.62,
+        "up": 15,
+        "down": 4,
+        "leader": "电科网安",
+        "leader_pct": 10.02,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0883",
+        "name": "数字货币",
+        "pct": 4.19,
+        "inflow": 22.41,
+        "up": 68,
+        "down": 12,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1047",
+        "name": "数据安全",
+        "pct": 4.18,
+        "inflow": 3.12,
+        "up": 67,
+        "down": 16,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0690",
+        "name": "氟化工概念",
+        "pct": 3.73,
+        "inflow": 22.82,
+        "up": 40,
+        "down": 6,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1132",
+        "name": "MLOps概念",
+        "pct": 3.52,
+        "inflow": 2.94,
+        "up": 8,
+        "down": 2,
+        "leader": "启明信息",
+        "leader_pct": 9.97,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0655",
+        "name": "网络安全",
+        "pct": 3.37,
+        "inflow": 1.96,
+        "up": 102,
+        "down": 36,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1071",
+        "name": "跨境支付",
+        "pct": 3.31,
+        "inflow": -6.45,
+        "up": 49,
+        "down": 16,
+        "leader": "东华软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0556",
+        "name": "移动支付",
+        "pct": 3.1,
+        "inflow": 7.42,
+        "up": 52,
+        "down": 18,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1109",
+        "name": "供销社概念",
+        "pct": 3.03,
+        "inflow": 3.35,
+        "up": 19,
+        "down": 2,
+        "leader": "中农联合",
+        "leader_pct": 9.97,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1008",
+        "name": "国资云概念",
+        "pct": 3.02,
+        "inflow": 13.21,
+        "up": 13,
+        "down": 7,
+        "leader": "常山北明",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1011",
+        "name": "环氧丙烷",
+        "pct": 2.91,
+        "inflow": 0.14,
+        "up": 20,
+        "down": 3,
+        "leader": "中化国际",
+        "leader_pct": 9.92,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1781",
+        "name": "华为鲲鹏",
+        "pct": 2.91,
+        "inflow": -3.74,
+        "up": 117,
+        "down": 31,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0961",
+        "name": "有机硅概念",
+        "pct": 2.83,
+        "inflow": 5.98,
+        "up": 37,
+        "down": 1,
+        "leader": "集泰股份",
+        "leader_pct": 10.02,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0805",
+        "name": "钛白粉概念",
+        "pct": 2.82,
+        "inflow": 1.41,
+        "up": 11,
+        "down": 1,
+        "leader": "金浦钛业",
+        "leader_pct": 9.89,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0512",
+        "name": "化工原料",
+        "pct": 2.67,
+        "inflow": 12.59,
+        "up": 79,
+        "down": 15,
+        "leader": "六国化工",
+        "leader_pct": 9.93,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1176",
+        "name": "财税数字化",
+        "pct": 2.61,
+        "inflow": -0.66,
+        "up": 31,
+        "down": 11,
+        "leader": "东华软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0886",
+        "name": "智慧政务",
+        "pct": 2.53,
+        "inflow": -19.27,
+        "up": 76,
+        "down": 21,
+        "leader": "嘉环科技",
+        "leader_pct": 10.01,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0982",
+        "name": "电子车牌",
+        "pct": 2.52,
+        "inflow": -0.61,
+        "up": 14,
+        "down": 3,
+        "leader": "亚联发展",
+        "leader_pct": 9.9,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0950",
+        "name": "草甘膦",
+        "pct": 2.42,
+        "inflow": 0.64,
+        "up": 12,
+        "down": 1,
+        "leader": "红太阳",
+        "leader_pct": 10.04,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0875",
+        "name": "ETC",
+        "pct": 2.4,
+        "inflow": 8.57,
+        "up": 32,
+        "down": 9,
+        "leader": "亚联发展",
+        "leader_pct": 9.9,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1118",
+        "name": "数据确权",
+        "pct": 2.39,
+        "inflow": 4.37,
+        "up": 29,
+        "down": 10,
+        "leader": "广电运通",
+        "leader_pct": 9.96,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1104",
+        "name": "信创",
+        "pct": 2.37,
+        "inflow": -20.8,
+        "up": 179,
+        "down": 65,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0696",
+        "name": "国产软件",
+        "pct": 2.29,
+        "inflow": 7.35,
+        "up": 174,
+        "down": 56,
+        "leader": "格尔软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0634",
+        "name": "大数据",
+        "pct": 1.44,
+        "inflow": -35.38,
+        "up": 194,
+        "down": 97,
+        "leader": "东华软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1672",
+        "name": "破发股",
+        "pct": 1.42,
+        "inflow": 3.75,
+        "up": 761,
+        "down": 209,
+        "leader": "联盛化学",
+        "leader_pct": 19.98,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1171",
+        "name": "碳纤维",
+        "pct": 1.42,
+        "inflow": -1.23,
+        "up": 37,
+        "down": 9,
+        "leader": "国恩股份",
+        "leader_pct": 6.44,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1121",
+        "name": "第四代半导体",
+        "pct": 1.41,
+        "inflow": -0.12,
+        "up": 2,
+        "down": 2,
+        "leader": "南大光电",
+        "leader_pct": 5.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0988",
+        "name": "钠离子电池",
+        "pct": 1.38,
+        "inflow": 2.54,
+        "up": 64,
+        "down": 15,
+        "leader": "多氟多",
+        "leader_pct": 10.01,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1629",
+        "name": "AI应用",
+        "pct": 1.37,
+        "inflow": 7.17,
+        "up": 206,
+        "down": 94,
+        "leader": "嘉环科技",
+        "leader_pct": 10.01,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1791",
+        "name": "金属铜",
+        "pct": 1.36,
+        "inflow": 10.51,
+        "up": 65,
+        "down": 10,
+        "leader": "康普化学",
+        "leader_pct": 12.64,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0490",
+        "name": "军工",
+        "pct": 1.35,
+        "inflow": -14.21,
+        "up": 316,
+        "down": 126,
+        "leader": "北化股份",
+        "leader_pct": 10.0,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1778",
+        "name": "硅能源",
+        "pct": 1.35,
+        "inflow": 7.96,
+        "up": 52,
+        "down": 16,
+        "leader": "集泰股份",
+        "leader_pct": 10.02,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0470",
+        "name": "造纸印刷",
+        "pct": 1.35,
+        "inflow": -0.59,
+        "up": 30,
+        "down": 10,
+        "leader": "ST晨鸣B",
+        "leader_pct": 9.76,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0597",
+        "name": "水利建设",
+        "pct": 1.34,
+        "inflow": 12.68,
+        "up": 82,
+        "down": 28,
+        "leader": "江南化工",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0926",
+        "name": "湖北自贸",
+        "pct": 1.34,
+        "inflow": -2.12,
+        "up": 20,
+        "down": 7,
+        "leader": "和远气体",
+        "leader_pct": 10.01,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0813",
+        "name": "雄安新区",
+        "pct": 1.34,
+        "inflow": 12.97,
+        "up": 104,
+        "down": 33,
+        "leader": "东华软件",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1072",
+        "name": "中俄贸易概念",
+        "pct": 1.33,
+        "inflow": 0.9,
+        "up": 69,
+        "down": 21,
+        "leader": "兰石重装",
+        "leader_pct": 9.98,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0697",
+        "name": "IPO受益",
+        "pct": 1.31,
+        "inflow": -0.36,
+        "up": 35,
+        "down": 15,
+        "leader": "江南化工",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1129",
+        "name": "数字水印",
+        "pct": 1.29,
+        "inflow": -2.8,
+        "up": 21,
+        "down": 10,
+        "leader": "电科网安",
+        "leader_pct": 10.02,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1671",
+        "name": "超跌股",
+        "pct": 1.28,
+        "inflow": 5.64,
+        "up": 176,
+        "down": 62,
+        "leader": "兰石重装",
+        "leader_pct": 9.98,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1163",
+        "name": "可控核聚变",
+        "pct": 1.28,
+        "inflow": 0.5,
+        "up": 70,
+        "down": 18,
+        "leader": "兰石重装",
+        "leader_pct": 9.98,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0703",
+        "name": "超级电容",
+        "pct": 1.28,
+        "inflow": 2.06,
+        "up": 33,
+        "down": 9,
+        "leader": "中欣氟材",
+        "leader_pct": 10.03,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0603",
+        "name": "页岩气",
+        "pct": 1.27,
+        "inflow": -0.4,
+        "up": 22,
+        "down": 8,
+        "leader": "兴欣新材",
+        "leader_pct": 10.02,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1077",
+        "name": "统一大市场",
+        "pct": 1.26,
+        "inflow": 2.3,
+        "up": 31,
+        "down": 13,
+        "leader": "供销大集",
+        "leader_pct": 10.08,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0937",
+        "name": "蚂蚁金服概念",
+        "pct": 1.25,
+        "inflow": -1.53,
+        "up": 38,
+        "down": 20,
+        "leader": "吉大正元",
+        "leader_pct": 9.98,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1013",
+        "name": "华为欧拉",
+        "pct": 1.24,
+        "inflow": -16.56,
+        "up": 13,
+        "down": 7,
+        "leader": "宝兰德",
+        "leader_pct": 6.36,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0574",
+        "name": "锂电池概念",
+        "pct": 1.23,
+        "inflow": 1.16,
+        "up": 337,
+        "down": 102,
+        "leader": "中化国际",
+        "leader_pct": 9.92,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0958",
+        "name": "虚拟电厂",
+        "pct": 1.21,
+        "inflow": -6.94,
+        "up": 55,
+        "down": 21,
+        "leader": "纬德信息",
+        "leader_pct": 20.02,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0968",
+        "name": "固态电池",
+        "pct": 1.21,
+        "inflow": 5.38,
+        "up": 174,
+        "down": 58,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK1648",
+        "name": "电池技术",
+        "pct": 1.2,
+        "inflow": 0.5,
+        "up": 424,
+        "down": 140,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0966",
+        "name": "碳交易",
+        "pct": 1.18,
+        "inflow": 4.75,
+        "up": 94,
+        "down": 39,
+        "leader": "昊华科技",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0614",
+        "name": "食品安全",
+        "pct": 1.17,
+        "inflow": -6.52,
+        "up": 41,
+        "down": 9,
+        "leader": "莱伯泰科",
+        "leader_pct": 6.88,
+        "kind": "concept"
+      },
+      {
+        "code": "BK0861",
+        "name": "数字孪生",
+        "pct": 1.17,
+        "inflow": -9.34,
+        "up": 65,
+        "down": 34,
+        "leader": "荣联科技",
+        "leader_pct": 10.04,
+        "kind": "concept"
+      }
+    ],
+    "lhb_date": "2026-12-03",
+    "lhb_buy": [
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "pct": 9.99,
+        "net": 5.74,
+        "reason": "普通席位买入，成功率51.16%",
+        "rule": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "pct": 10,
+        "net": 4.74,
+        "reason": "普通席位买入，成功率43.81%",
+        "rule": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "600410",
+        "name": "华胜天成",
+        "pct": -4.51,
+        "net": 2.81,
+        "reason": "卖一主卖，成功率40.96%",
+        "rule": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "pct": 6.46,
+        "net": 2.8,
+        "reason": "3家机构买入，成功率39.39%",
+        "rule": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "688826",
+        "name": "频准激光",
+        "pct": 14.71,
+        "net": 2.08,
+        "reason": "1家机构买入，成功率39.55%",
+        "rule": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券"
+      },
+      {
+        "code": "002265",
+        "name": "建设工业",
+        "pct": 9.98,
+        "net": 1.44,
+        "reason": "1家机构买入，成功率39.35%",
+        "rule": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "pct": 9.99,
+        "net": 1.3,
+        "reason": "2家机构买入，成功率36.59%",
+        "rule": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600722",
+        "name": "金牛化工",
+        "pct": 10.03,
+        "net": 1.27,
+        "reason": "普通席位买入，成功率46.51%",
+        "rule": "有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券"
+      }
+    ],
+    "lhb_sell": [
+      {
+        "code": "002122",
+        "name": "汇洲智能",
+        "pct": -10,
+        "net": -1.66,
+        "reason": "主力做T，成功率18.75%",
+        "rule": "连续三个交易日内，跌幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": -4.7,
+        "net": -1.48,
+        "reason": "主力做T，成功率32.96%",
+        "rule": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "688146",
+        "name": "中船特气",
+        "pct": 20,
+        "net": -1.4,
+        "reason": "普通席位买入，成功率44.44%",
+        "rule": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "000034",
+        "name": "神州数码",
+        "pct": 8.25,
+        "net": -1.33,
+        "reason": "3家机构买入，成功率41.10%",
+        "rule": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "300366",
+        "name": "创意信息",
+        "pct": -4.03,
+        "net": -1.09,
+        "reason": "主力做T，成功率38.75%",
+        "rule": "日换手率达到30%的前5只证券"
+      }
+    ],
+    "hsgt": {
+      "date": "2026-12-03",
+      "north_turnover": 2088.3,
+      "south_net": 12.1,
+      "south_turnover": 713.4
+    },
+    "errors": []
+  },
+  "watch": {
+    "day": "2026-12-04",
+    "data": [
+      {
+        "time": "21:30",
+        "ts": 1796391000,
+        "country": "美国",
+        "title": "11月非农就业人口变动(万人)",
+        "importance": 4,
+        "forecast": "8.6万人",
+        "previous": "16.5万人",
+        "actual": "-"
+      },
+      {
+        "time": "21:30",
+        "ts": 1796391000,
+        "country": "美国",
+        "title": "11月失业率",
+        "importance": 3,
+        "forecast": "4.1%",
+        "previous": "4.1%",
+        "actual": "-"
+      }
+    ],
+    "events": [
+      {
+        "time": "05:00",
+        "ts": 1796331600,
+        "country": "美国",
+        "title": "特斯拉年度股东大会",
+        "importance": 4,
+        "note": "特斯拉2026年年度股东大会定于美国东部时间12月3日下午4:00 /北京时间12月4日上午5:00在得克萨斯州奥斯汀得州超级工厂举行。\n\n核心看点：\n• 董事连任与高管薪酬：股东将对董事席次改选进行投票，包括埃隆·马斯克等董事的连任提议，"
+      },
+      {
+        "time": "待定",
+        "ts": 1796313600,
+        "country": "美国",
+        "title": "特朗普将对多晶硅及其衍生产品加征关税",
+        "importance": 4,
+        "note": "当地时间8月6日，美国总统特朗普签署行政令，依据《1962年贸易扩展法》第232条，对进口多晶硅及其衍生产品采取最低进口价格和额外关税措施，以支持美国国内多晶硅、半导体和太阳能供应链。\n\n公告规定，最低进口价格分别为：多晶硅每公斤21美元；"
+      },
+      {
+        "time": "待定",
+        "ts": 1796356920,
+        "country": "美国",
+        "title": "特朗普在里根国防论坛发表演讲",
+        "importance": 3,
+        "note": "美国总统特朗普计划于12月4日在加利福尼亚州举行的里根国防论坛（RNDF）上发表主旨演讲，其他发言者包括摩根大通首席执行官杰米·戴蒙和中央情报局局长约翰·拉特克利夫等。"
+      }
+    ],
+    "ipo_apply": [],
+    "ipo_list": [],
+    "lifts": [
+      {
+        "code": "688795",
+        "name": "摩尔线程",
+        "date": "12-07",
+        "cap": 554.8,
+        "ratio": 3.32,
+        "type": "首发原股东限售股份,首发战略配售股份"
+      },
+      {
+        "code": "688796",
+        "name": "百奥赛图",
+        "date": "12-10",
+        "cap": 137.0,
+        "ratio": 5.24,
+        "type": "首发原股东限售股份,首发战略配售股份"
+      },
+      {
+        "code": "000958",
+        "name": "电投产融",
+        "date": "12-10",
+        "cap": 47.8,
+        "ratio": 0.18,
+        "type": "定向增发机构配售股份"
+      },
+      {
+        "code": "002157",
+        "name": "正邦科技",
+        "date": "12-10",
+        "cap": 40.9,
+        "ratio": 0.18,
+        "type": "其他类型"
+      },
+      {
+        "code": "688570",
+        "name": "天玛智控",
+        "date": "12-07",
+        "cap": 32.6,
+        "ratio": 1.3,
+        "type": "追加承诺限售股份上市流通"
+      },
+      {
+        "code": "301516",
+        "name": "中远通",
+        "date": "12-08",
+        "cap": 31.6,
+        "ratio": 3.0,
+        "type": "首发原股东限售股份"
+      },
+      {
+        "code": "688623",
+        "name": "双元科技",
+        "date": "12-08",
+        "cap": 29.4,
+        "ratio": 1.41,
+        "type": "追加承诺限售股份上市流通"
+      },
+      {
+        "code": "688720",
+        "name": "艾森股份",
+        "date": "12-07",
+        "cap": 24.1,
+        "ratio": 0.57,
+        "type": "首发原股东限售股份"
+      }
+    ],
+    "errors": []
+  },
+  "themes": [
+    {
+      "theme": "人工智能",
+      "verdict": "共振",
+      "news": 36,
+      "heat": 233.4,
+      "pct": 1.37,
+      "inflow": 7.2,
+      "zt": 0
+    },
+    {
+      "theme": "前沿科技",
+      "verdict": "共振",
+      "news": 15,
+      "heat": 93.1,
+      "pct": 2.95,
+      "inflow": 15.2,
+      "zt": 0
+    },
+    {
+      "theme": "黄金",
+      "verdict": "共振",
+      "news": 7,
+      "heat": 45.9,
+      "pct": 2.71,
+      "inflow": 16.7,
+      "zt": 0
+    },
+    {
+      "theme": "锂电储能",
+      "verdict": "共振",
+      "news": 4,
+      "heat": 24.0,
+      "pct": 1.25,
+      "inflow": 7.4,
+      "zt": 1
+    },
+    {
+      "theme": "化工",
+      "verdict": "资金先行",
+      "news": 1,
+      "heat": 6.0,
+      "pct": 2.67,
+      "inflow": 60.3,
+      "zt": 30
+    },
+    {
+      "theme": "通信",
+      "verdict": "资金先行",
+      "news": 1,
+      "heat": 8.4,
+      "pct": 1.06,
+      "inflow": -104.6,
+      "zt": 6
+    },
+    {
+      "theme": "半导体",
+      "verdict": "新闻热·资金冷",
+      "news": 14,
+      "heat": 85.4,
+      "pct": -0.25,
+      "inflow": -114.2,
+      "zt": 1
+    },
+    {
+      "theme": "油气",
+      "verdict": "新闻热·资金冷",
+      "news": 4,
+      "heat": 25.9,
+      "pct": -0.02,
+      "inflow": -13.0,
+      "zt": 0
+    },
+    {
+      "theme": "航运物流",
+      "verdict": "新闻热·资金冷",
+      "news": 3,
+      "heat": 18.6,
+      "pct": -0.1,
+      "inflow": -3.1,
+      "zt": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "wallstreetcn",
+      "name": "华尔街见闻",
+      "ok": true,
+      "count": 246,
+      "pages": 3,
+      "seconds": 7.7,
+      "error": ""
+    },
+    {
+      "id": "cls",
+      "name": "财联社电报",
+      "ok": true,
+      "count": 248,
+      "pages": 13,
+      "seconds": 10.82,
+      "error": ""
+    },
+    {
+      "id": "jin10",
+      "name": "金十数据",
+      "ok": true,
+      "count": 663,
+      "pages": 36,
+      "seconds": 29.85,
+      "error": ""
+    },
+    {
+      "id": "eastmoney",
+      "name": "东方财富7x24",
+      "ok": true,
+      "count": 267,
+      "pages": 2,
+      "seconds": 2.89,
+      "error": ""
+    },
+    {
+      "id": "sina",
+      "name": "新浪财经7x24",
+      "ok": true,
+      "count": 1092,
+      "pages": 11,
+      "seconds": 14.33,
+      "error": ""
+    },
+    {
+      "id": "ths",
+      "name": "同花顺快讯",
+      "ok": true,
+      "count": 242,
+      "pages": 3,
+      "seconds": 5.31,
+      "error": ""
+    },
+    {
+      "id": "stcn",
+      "name": "证券时报快讯",
+      "ok": true,
+      "count": 30,
+      "pages": 1,
+      "seconds": 2.14,
+      "error": ""
+    },
+    {
+      "id": "yicai",
+      "name": "第一财经",
+      "ok": true,
+      "count": 119,
+      "pages": 3,
+      "seconds": 4.63,
+      "error": ""
+    },
+    {
+      "id": "govcn",
+      "name": "中国政府网·最新政策",
+      "ok": true,
+      "count": 0,
+      "pages": 1,
+      "seconds": 0.59,
+      "error": ""
+    },
+    {
+      "id": "fed",
+      "name": "美联储",
+      "ok": true,
+      "count": 0,
+      "pages": 1,
+      "seconds": 0.07,
+      "error": ""
+    },
+    {
+      "id": "fed-speeches",
+      "name": "美联储讲话",
+      "ok": true,
+      "count": 0,
+      "pages": 1,
+      "seconds": 0.04,
+      "error": ""
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "ok": true,
+      "count": 30,
+      "pages": 1,
+      "seconds": 0.66,
+      "error": ""
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "ok": true,
+      "count": 10,
+      "pages": 1,
+      "seconds": 0.64,
+      "error": ""
+    },
+    {
+      "id": "cninfo",
+      "name": "巨潮资讯公告",
+      "ok": true,
+      "count": 2553,
+      "pages": 86,
+      "seconds": 91.58,
+      "error": ""
+    },
+    {
+      "id": "em_notice",
+      "name": "东方财富公告（备用）",
+      "ok": true,
+      "count": 540,
+      "pages": 6,
+      "seconds": 7.99,
+      "error": ""
+    }
+  ]
+}

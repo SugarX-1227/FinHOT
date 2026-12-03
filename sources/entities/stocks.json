@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T00:47:52+08:00",
+"updated": "2026-12-04T05:00:54+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -5737,13 +5737,15 @@
 },
 {
 "code": "000877",
-"name": "天山股份",
+"name": "ST天山",
 "exchange": "SZ",
 "org_id": "gssz0000877",
-"pinyin": "tsgf",
+"pinyin": "stts",
 "industry": "水泥",
-"former": [],
-"st": false,
+"former": [
+"天山股份"
+],
+"st": true,
 "status": "listed",
 "hk": "",
 "us": "",
