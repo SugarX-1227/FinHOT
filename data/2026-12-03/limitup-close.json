@@ -1,0 +1,3647 @@
+{
+ "trade_date": "2026-12-03",
+ "coverage": 100.0,
+ "announced": 21,
+ "stocks": [
+  {
+   "code": "000158",
+   "name": "常山北明",
+   "boards": 6,
+   "first_time": "0925",
+   "industry": "IT服务Ⅱ",
+   "stat": "12天7板",
+   "reason": "华为昇腾+算力+词元工厂（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000158&announcementId=1225703154&orgId=gssz0000158&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000158&announcementId=1225696397&orgId=gssz0000158&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续昨日涨势，常山北明6连板，嘉环科技2连板，直真科技涨停，神州数码、数字政通、东易日盛、东华软件、奥雅…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203092948087800"
+    },
+    {
+     "kind": "公司",
+     "text": "华为算力概念反复走强 常山北明6连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551460"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为产业链反复活跃，荣联科技10天7板，常山北明6连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为产业链的常山北明（5板）竞价涨停、拓维信息（5板）低开2.28%、机器人概念股天创股份（7天5板）高开0.20%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551449"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为昇腾+算力+词元工厂",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "华为昇腾+算力+词元工厂",
+   "written_by": "规则"
+  },
+  {
+   "code": "000525",
+   "name": "红太阳",
+   "boards": 3,
+   "first_time": "0957",
+   "industry": "农化制品",
+   "stat": "3天3板",
+   "reason": "百草枯龙头+农业无人机+合成生物（公司提示：关于股票交易异常波动暨风险提示的公告）",
+   "confidence": "中",
+   "themes": [
+    "化工",
+    "低空经济",
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动暨风险提示的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000525&announcementId=1225703545&orgId=gssz0000525&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "农药概念持续走强 红太阳、中农联合涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946335322.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551488"
+    },
+    {
+     "kind": "同花顺",
+     "text": "百草枯龙头+农业无人机+合成生物",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“草甘膦”概念（+1.38%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "百草枯龙头+农业无人机+合成生物",
+   "written_by": "规则"
+  },
+  {
+   "code": "603206",
+   "name": "嘉环科技",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "通信服务",
+   "stat": "2天2板",
+   "reason": "算力租赁+嘉链AI平台+AI人才基地",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续昨日涨势，常山北明6连板，嘉环科技2连板，直真科技涨停，神州数码、数字政通、东易日盛、东华软件、奥雅…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203092948087800"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为概念股持续分化，荣联科技10天7板，常山北明6连板，深圳华强5天4板，东华软件、直真科技5天3板，嘉环科技、华映科技2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+嘉链AI平台+AI人才基地",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力租赁+嘉链AI平台+AI人才基地",
+   "written_by": "规则"
+  },
+  {
+   "code": "000536",
+   "name": "华映科技",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "光学光电",
+   "stat": "2天2板",
+   "reason": "显示面板+华为概念+诉讼执行和解+福建国资",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "华为概念股持续分化，荣联科技10天7板，常山北明6连板，深圳华强5天4板，东华软件、直真科技5天3板，嘉环科技、华映科技2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "同花顺",
+     "text": "显示面板+华为概念+诉讼执行和解+福建国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“保险重仓”概念（+0.12%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551365"
+    }
+   ],
+   "ths_reason": "显示面板+华为概念+诉讼执行和解+福建国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "4天3板",
+   "reason": "抗量子密码+AI安全+网络安全（公司提示：股份有限公司股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603232&announcementId=1225703807&orgId=9900033857&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：格尔软件股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603232/AN202612021832305253.html"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技板块直线拉升，格尔软件、先锋电子涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486557.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "3天2板格尔软件：目前公司抗量子密码相关业务正处于市场推广初期",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2550935"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念走强，科大国创20CM涨停，格尔软件4天3板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551856"
+    },
+    {
+     "kind": "盘面",
+     "text": "荣联科技、格尔软件、东华软件涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465593.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+AI安全+网络安全",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "抗量子密码+AI安全+网络安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "002065",
+   "name": "东华软件",
+   "boards": 2,
+   "first_time": "0931",
+   "industry": "IT服务Ⅱ",
+   "stat": "5天3板",
+   "reason": "算力租赁+华为昇腾+软件+网络安全",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续昨日涨势，常山北明6连板，嘉环科技2连板，直真科技涨停，神州数码、数字政通、东易日盛、东华软件、奥雅…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203092948087800"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为产业链反复活跃，荣联科技10天7板，常山北明6连板，东华软件5天3板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "东华软件、神州信息触及涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682498633.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+华为昇腾+软件+网络安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“国产软件”概念（+0.49%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力租赁+华为昇腾+软件+网络安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "002767",
+   "name": "先锋电子",
+   "boards": 2,
+   "first_time": "0931",
+   "industry": "通用设备",
+   "stat": "2天2板",
+   "reason": "机器人+智慧燃气+华为认证（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002767/AN202612031832341834.html"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技板块直线拉升，格尔软件、先锋电子涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486557.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念股格尔软件、吉大正元4天3板，先锋电子、山石网科、大唐电信2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人+智慧燃气+华为认证",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人+智慧燃气+华为认证",
+   "written_by": "规则"
+  },
+  {
+   "code": "002642",
+   "name": "荣联科技",
+   "boards": 2,
+   "first_time": "0932",
+   "industry": "IT服务Ⅱ",
+   "stat": "10天7板",
+   "reason": "华为昇腾+存储设备集采+算力服务+网络安全（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "半导体",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002642&announcementId=1225704579&orgId=9900021847&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "12月3日涨停复盘：92只股涨停 荣联科技10天7板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946517193.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为产业链反复活跃，荣联科技10天7板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为算力概念反复走强，常山北明6连板，荣联科技10天7板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551460"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为昇腾+存储设备集采+算力服务+网络安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“基因概念”（+0.72%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "华为昇腾+存储设备集采+算力服务+网络安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "603583",
+   "name": "捷昌驱动",
+   "boards": 2,
+   "first_time": "0952",
+   "industry": "自动化设",
+   "stat": "2天2板",
+   "reason": "人形机器人+机器人执行器+股份回购",
+   "confidence": "高",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于以集中竞价交易方式回购股份的进展公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603583/AN202612011832253512.html"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603583/AN202612031832342846.html"
+    },
+    {
+     "kind": "公司",
+     "text": "捷昌驱动：公司近期股票交易价格波动较大 但公司目前生产经营状况正常",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203170432154800"
+    },
+    {
+     "kind": "盘面",
+     "text": "家居装饰概念震荡反弹，箭牌家居直线涨停，捷昌驱动、博实结、茶花股份、四川长虹、顶固集创、四通股份等跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946320023.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念表现活跃，新时达4天2板，捷昌驱动涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2550645"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+机器人执行器+股份回购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "人形机器人+机器人执行器+股份回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "003007",
+   "name": "直真科技",
+   "boards": 2,
+   "first_time": "1047",
+   "industry": "软件开发",
+   "stat": "5天3板",
+   "reason": "算力租赁+华为昇腾+算力调度",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续昨日涨势，常山北明6连板，嘉环科技2连板，直真科技涨停，神州数码、数字政通、东易日盛、东华软件、奥雅…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203092948087800"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为算力概念继续走强，常山北明6连板，荣联科技、直真科技等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209863"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为算力概念延续涨势，常山北明5连板，神州信息、荣联科技、直真科技等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209792"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+华为昇腾+算力调度",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力租赁+华为昇腾+算力调度",
+   "written_by": "规则"
+  },
+  {
+   "code": "000062",
+   "name": "深圳华强",
+   "boards": 2,
+   "first_time": "1058",
+   "industry": "其他电子",
+   "stat": "5天4板",
+   "reason": "华为昇腾+存储芯片+AI算力（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000062&announcementId=1225704695&orgId=gssz0000062&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "A股MLCC概念板块震荡反弹，深圳华强封板涨停，有研粉材、杰普特、博迁新材、洁美科技、宏达电子、振华科技等跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203110128567800"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为概念股持续分化，荣联科技10天7板，常山北明6连板，深圳华强5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为算力概念爆发，常山北明、拓维信息5连板，荣联科技9天6板，直真科技4天2板，恒为科技、深圳华强4天3板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2550645"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为昇腾+存储芯片+AI算力",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“深圳本地”概念（+0.92%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "华为昇腾+存储芯片+AI算力",
+   "written_by": "规则"
+  },
+  {
+   "code": "688030",
+   "name": "山石网科",
+   "boards": 2,
+   "first_time": "1411",
+   "industry": "软件开发",
+   "stat": "2天2板",
+   "reason": "网络安全+量子密码+ASIC芯片+海外业务放量（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688030&announcementId=1225703512&orgId=9900039126&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "网络安全概念反复活跃 山石网科涨超11%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551458"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后网络安全、量子科技概念持续走高，科大国创、吉大正元、电科网安涨停，三未信安、山石网科、国盾量子、盛邦安全均涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技板块直线拉升，格尔软件、先锋电子涨停，山石网科涨超10%",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486557.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+量子密码+ASIC芯片+海外业务放量",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“科创50”概念（+0.14%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+量子密码+ASIC芯片+海外业务放量",
+   "written_by": "规则"
+  },
+  {
+   "code": "600198",
+   "name": "大唐电信",
+   "boards": 2,
+   "first_time": "1419",
+   "industry": "通信设备",
+   "stat": "2天2板",
+   "reason": "抗量子芯片+安全芯片+卫星通信+国企",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "通信",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "量子科技概念股格尔软件、吉大正元4天3板，先锋电子、山石网科、大唐电信2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子芯片+安全芯片+卫星通信+国企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“宽带提速”概念（+1.39%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "抗量子芯片+安全芯片+卫星通信+国企",
+   "written_by": "规则"
+  },
+  {
+   "code": "002388",
+   "name": "新亚制程",
+   "boards": 2,
+   "first_time": "1434",
+   "industry": "其他电子",
+   "stat": "2天2板",
+   "reason": "电子特气+启元气体收购+AI服务器电源+电解液",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "化工股红太阳3连板，和远气体5天3板，新亚制程2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "同花顺",
+     "text": "电子特气+启元气体收购+AI服务器电源+电解液",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "电子特气+启元气体收购+AI服务器电源+电解液",
+   "written_by": "规则"
+  },
+  {
+   "code": "002037",
+   "name": "保利联合",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "化学制品",
+   "stat": "4天2板",
+   "reason": "民爆一体化+电子雷管+资产注入预期",
+   "confidence": "高",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股化工、民爆板块开盘大涨，江南化工、易普力、保利联合、北化股份、昊华科技等多股涨停，消息上，国务院国资委发布公告，经国…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209735"
+    },
+    {
+     "kind": "公司",
+     "text": "午间涨跌停股分析：78只涨停股、0只跌停股，民爆概念走强，保利联合4天2板，江南化工、易普力等涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946393125.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "保利联合、凯龙股份、雪峰科技涨超5%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465531.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘民爆概念大面积高开，江南化工、北化股份、保利联合、易普力竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551448"
+    },
+    {
+     "kind": "同花顺",
+     "text": "民爆一体化+电子雷管+资产注入预期",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "民爆一体化+电子雷管+资产注入预期",
+   "written_by": "规则"
+  },
+  {
+   "code": "002226",
+   "name": "江南化工",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "中国特种化工集团+实控人变更+民爆",
+   "confidence": "高",
+   "themes": [
+    "化工",
+    "军工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于公司控股股东、实际控制人拟发生变更的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002226&announcementId=1225704079&orgId=9900004543&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "A股化工、民爆板块开盘大涨，江南化工、易普力、保利联合、北化股份、昊华科技等多股涨停，消息上，国务院国资委发布公告，经国…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209735"
+    },
+    {
+     "kind": "公司",
+     "text": "民爆概念大面积高开 江南化工等多股一字涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551448"
+    },
+    {
+     "kind": "盘面",
+     "text": "国务院国资委公告组建中国特种化工集团有限公司，北化股份、江南化工实控人托管事项先行落地",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465586.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "兵器工业集团旗下上市公司江南化工和北化股份同步披露",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkavcqp2268450.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "中国特种化工集团+实控人变更+民爆",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“皖江区域”概念（+0.16%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "中国特种化工集团+实控人变更+民爆",
+   "written_by": "规则"
+  },
+  {
+   "code": "002246",
+   "name": "北化股份",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "中国特种化工集团+硝化棉+商业航天",
+   "confidence": "高",
+   "themes": [
+    "化工",
+    "军工",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于公司实际控制人拟发生变更的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002246&announcementId=1225704009&orgId=9900004810&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "A股化工、民爆板块开盘大涨，江南化工、易普力、保利联合、北化股份、昊华科技等多股涨停，消息上，国务院国资委发布公告，经国…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209735"
+    },
+    {
+     "kind": "公司",
+     "text": "江南化工、北化股份开盘涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465511.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "国务院国资委公告组建中国特种化工集团有限公司，北化股份、江南化工实控人托管事项先行落地",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465586.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "兵器工业集团旗下上市公司江南化工和北化股份同步披露",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkavcqp2268450.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "中国特种化工集团+硝化棉+商业航天",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“核污防治”概念（+2.09%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "中国特种化工集团+硝化棉+商业航天",
+   "written_by": "规则"
+  },
+  {
+   "code": "600378",
+   "name": "昊华科技",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "六氟化钨涨价+电子特气+AI液冷",
+   "confidence": "高",
+   "themes": [
+    "人工智能",
+    "算力",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股化工、民爆板块开盘大涨，江南化工、易普力、保利联合、北化股份、昊华科技等多股涨停，消息上，国务院国资委发布公告，经国…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209735"
+    },
+    {
+     "kind": "公司",
+     "text": "氟化工概念板块高开，昊华科技涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486407.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "电子特气概念震荡走高，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "带动电子特气概念展开补涨，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551521"
+    },
+    {
+     "kind": "同花顺",
+     "text": "六氟化钨涨价+电子特气+AI液冷",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“页岩气”概念（+1.16%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "六氟化钨涨价+电子特气+AI液冷",
+   "written_by": "规则"
+  },
+  {
+   "code": "002096",
+   "name": "易普力",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "中国特化集团概念+民爆一体化+央企",
+   "confidence": "高",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股化工、民爆板块开盘大涨，江南化工、易普力、保利联合、北化股份、昊华科技等多股涨停，消息上，国务院国资委发布公告，经国…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209735"
+    },
+    {
+     "kind": "公司",
+     "text": "午间涨跌停股分析：78只涨停股、0只跌停股，民爆概念走强，保利联合4天2板，江南化工、易普力等涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946393125.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "江南化工、易普力涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465531.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘民爆概念大面积高开，江南化工、北化股份、保利联合、易普力竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551448"
+    },
+    {
+     "kind": "同花顺",
+     "text": "中国特化集团概念+民爆一体化+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“长株潭”概念（+0.46%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "中国特化集团概念+民爆一体化+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "600500",
+   "name": "中化国际",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "PPE树脂+化工新材料+拟收购南通星辰",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股环氧丙烷板块盘初拉升，中化国际、红宝丽触及涨停，美邦科技涨超10%，怡达股份、滨化股份、一诺威、齐鲁华信、红墙股份跟…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203093234509800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "PPE树脂+化工新材料+拟收购南通星辰",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“金融参股”概念（+0.01%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "PPE树脂+化工新材料+拟收购南通星辰",
+   "written_by": "规则"
+  },
+  {
+   "code": "605289",
+   "name": "罗曼股份",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "专业工程",
+   "stat": "1天1板",
+   "reason": "AI算力+算力设备+三季报增长",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "AI算力+算力设备+三季报增长",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI算力+算力设备+三季报增长",
+   "written_by": "规则"
+  },
+  {
+   "code": "600579",
+   "name": "中化装备",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "专用设备",
+   "stat": "1天1板",
+   "reason": "并购重组+央企+熔盐储能",
+   "confidence": "中",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "并购重组+央企+熔盐储能",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“出口退税”概念（+0.92%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "并购重组+央企+熔盐储能",
+   "written_by": "规则"
+  },
+  {
+   "code": "301212",
+   "name": "联盛化学",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "电子化学品+湿电子化学品+半导体清洗",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551488"
+    },
+    {
+     "kind": "同花顺",
+     "text": "电子化学品+湿电子化学品+半导体清洗",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "电子化学品+湿电子化学品+半导体清洗",
+   "written_by": "规则"
+  },
+  {
+   "code": "600470",
+   "name": "六国化工",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "农化制品",
+   "stat": "1天1板",
+   "reason": "精制磷酸+磷复肥+化工",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "六国化工：控股子公司28万吨/年精制磷酸装置进入试生产阶段",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103460317.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "精制磷酸+磷复肥+化工",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“业绩预降”概念（+0.01%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "精制磷酸+磷复肥+化工",
+   "written_by": "规则"
+  },
+  {
+   "code": "002232",
+   "name": "启明信息",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "数据中心+车路云+具身智能+网络安全",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "启明信息：安信子公司与DeepSeek以API调用集成方式开展合作",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103461632.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "智能驾驶概念表现活跃，联创电子、合众思壮、启明信息涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "智能驾驶概念表现活跃，合众思壮、启明信息涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551856"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据中心+车路云+具身智能+网络安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“朝鲜改革”概念（+0.51%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "数据中心+车路云+具身智能+网络安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "专用设备",
+   "stat": "1天1板",
+   "reason": "核氢储+乙烯塔交付+甘肃国资",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念异动拉升 兰石重装直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551461"
+    },
+    {
+     "kind": "同花顺",
+     "text": "核氢储+乙烯塔交付+甘肃国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "核氢储+乙烯塔交付+甘肃国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "001223",
+   "name": "欧克科技",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "自动化设",
+   "stat": "1天1板",
+   "reason": "PCB设备+PI膜+生活用纸装备",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "PCB设备+PI膜+生活用纸装备",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "PCB设备+PI膜+生活用纸装备",
+   "written_by": "规则"
+  },
+  {
+   "code": "600560",
+   "name": "金自天正",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "专用设备",
+   "stat": "4天2板",
+   "reason": "冶金自动化+工业机器人+国企改革",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "冶金自动化+工业机器人+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“智能机器”概念（+0.36%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "冶金自动化+工业机器人+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "300641",
+   "name": "正丹股份",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "TMA+化工+境外销售",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "化学制品板块短线拉升，正丹股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486932.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551488"
+    },
+    {
+     "kind": "同花顺",
+     "text": "TMA+化工+境外销售",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "TMA+化工+境外销售",
+   "written_by": "规则"
+  },
+  {
+   "code": "002131",
+   "name": "利欧股份",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "AI营销+液冷泵+回购",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "利欧股份净买入11.87亿元位居首位",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkavunm0373926.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "利欧股份主力资金净流入13.52亿元居首位",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203151823038800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI营销+液冷泵+回购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“水利建设”概念（+0.71%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI营销+液冷泵+回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "002383",
+   "name": "合众思壮",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "军工电子",
+   "stat": "1天1板",
+   "reason": "商业航天+北斗导航+农机自动驾驶",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "商业航天",
+    "军工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "军工电子板块短线拉升，合众思壮直线涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486853.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "智能驾驶概念表现活跃，联创电子、合众思壮、启明信息涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "智能驾驶概念表现活跃，合众思壮、启明信息涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551856"
+    },
+    {
+     "kind": "同花顺",
+     "text": "商业航天+北斗导航+农机自动驾驶",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“卫星导航”概念（+0.15%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：何小鹏：小鹏人形机器人定价将超30万元 利润率可能在50%左右",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551764"
+    }
+   ],
+   "ths_reason": "商业航天+北斗导航+农机自动驾驶",
+   "written_by": "规则"
+  },
+  {
+   "code": "002265",
+   "name": "建设工业",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "汽车零部",
+   "stat": "3天2板",
+   "reason": "机器人+物理AI+兵装重组",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "通信",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "军工装备板块短线拉升，建设工业涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486806.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是常山北明（9.58亿元）、神州数码（6.29亿元）、太辰光（4.92亿元）、中船特气（4.81亿元）、光迅科技（4.69亿元）、建设工业（3.92亿元）、多氟多（3.54亿元）、天孚通信（3.32亿元）、张江高科（2.89亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203141025373800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人+物理AI+兵装重组",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“准ST股”概念（+0.81%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人+物理AI+兵装重组",
+   "written_by": "规则"
+  },
+  {
+   "code": "002046",
+   "name": "国机精工",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "通用设备",
+   "stat": "5天3板",
+   "reason": "机器人轴承+金刚石散热+航天轴承",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "培育钻石概念异动拉升 国机精工9天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551469"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后培育钻石概念震荡反弹，恒盛能源涨停，惠丰钻石、黄河旋风、国机精工、力量钻石、四方达等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2550560"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人轴承+金刚石散热+航天轴承",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人轴承+金刚石散热+航天轴承",
+   "written_by": "规则"
+  },
+  {
+   "code": "603977",
+   "name": "国泰集团",
+   "boards": 1,
+   "first_time": "0940",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "民爆+钽铌+江西国资",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘民爆概念大面积高开，江南化工、北化股份、保利联合、易普力竞价涨停，金奥博、国泰集团、广东宏大等涨幅靠前",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551448"
+    },
+    {
+     "kind": "盘面",
+     "text": "化学制品板块短线拉升，正丹股份、联盛化学涨停，保利联合、易普力、江南化工此前封板，长华化学涨超10%，百川股份、国泰集团、美瑞新材、慧谷新材、凯龙股份等跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486932.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "民爆+钽铌+江西国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "民爆+钽铌+江西国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002058",
+   "name": "紫竹高科",
+   "boards": 1,
+   "first_time": "0940",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "固态电池+铝塑膜+汽车检具",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "锂电储能",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股电池板块异动拉升，紫竹高科封板涨停，星源材质、尚水智能、新宙邦、力王股份、天华新能等跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203094221236800"
+    },
+    {
+     "kind": "公司",
+     "text": "固态电池概念表现活跃 紫竹高科触及涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551472"
+    },
+    {
+     "kind": "同花顺",
+     "text": "固态电池+铝塑膜+汽车检具",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“核电核能”概念（+0.58%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：何小鹏：小鹏人形机器人定价将超30万元 利润率可能在50%左右",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551764"
+    }
+   ],
+   "ths_reason": "固态电池+铝塑膜+汽车检具",
+   "written_by": "规则"
+  },
+  {
+   "code": "603738",
+   "name": "泰晶科技",
+   "boards": 1,
+   "first_time": "0943",
+   "industry": "元件",
+   "stat": "1天1板",
+   "reason": "光模块晶振+BAW振荡器+定增扩产",
+   "confidence": "高",
+   "themes": [
+    "算力",
+    "消费电子"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "泰晶科技：拟向特定对象发行A股股票 募资不超10.11亿元",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkavyuc2202018.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "元件板块短线拉升，泰晶科技涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682487244.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光模块晶振+BAW振荡器+定增扩产",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光模块晶振+BAW振荡器+定增扩产",
+   "written_by": "规则"
+  },
+  {
+   "code": "600212",
+   "name": "绿能慧充",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "其他电源",
+   "stat": "1天1板",
+   "reason": "充电桩+储能+重载无人机",
+   "confidence": "高",
+   "themes": [
+    "锂电储能",
+    "低空经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购注销剩余全部限制性股票通知债权人的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600212&announcementId=1225696607&orgId=gssh0600212&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "公告",
+     "text": "回购：董事会薪酬与考核委员会关于回购注销2023年限制性股票激励计划剩余全部限制性股票事项的核查意见",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600212&announcementId=1225696591&orgId=gssh0600212&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "同花顺",
+     "text": "充电桩+储能+重载无人机",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“高压快充”概念（+0.31%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "充电桩+储能+重载无人机",
+   "written_by": "规则"
+  },
+  {
+   "code": "000668",
+   "name": "荣丰控股",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "房地产开",
+   "stat": "1天1板",
+   "reason": "跨境物流+物业管理+控制权变更",
+   "confidence": "中",
+   "themes": [
+    "房地产",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "跨境物流+物业管理+控制权变更",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "跨境物流+物业管理+控制权变更",
+   "written_by": "规则"
+  },
+  {
+   "code": "920304",
+   "name": "迪尔化工",
+   "boards": 1,
+   "first_time": "0945",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "化工走强",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551488"
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001322",
+   "name": "箭牌家居",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "智能卫浴+智能马桶+鸿蒙智选",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "家居装饰概念震荡反弹 箭牌家居直线涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946320023.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "智能卫浴+智能马桶+鸿蒙智选",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551365"
+    }
+   ],
+   "ths_reason": "智能卫浴+智能马桶+鸿蒙智选",
+   "written_by": "规则"
+  },
+  {
+   "code": "000564",
+   "name": "供销大集",
+   "boards": 1,
+   "first_time": "0947",
+   "industry": "一般零售",
+   "stat": "1天1板",
+   "reason": "供销社+零售+城乡流通",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "零售板块短线拉升，供销大集涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682487306.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "供销社+零售+城乡流通",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“陕甘宁”概念（+0.29%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "供销社+零售+城乡流通",
+   "written_by": "规则"
+  },
+  {
+   "code": "002152",
+   "name": "广电运通",
+   "boards": 1,
+   "first_time": "0948",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "算力租赁+昇腾+机器人",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "华为算力概念反复走强，常山北明6连板，荣联科技10天7板，天润科技、晓程科技、数字政通涨超10%，广电运通、创意信息、神州数码、四川长虹跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551460"
+    },
+    {
+     "kind": "盘面",
+     "text": "跨境支付概念震荡反弹，中亦科技、广电运通涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946381128.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+昇腾+机器人",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力租赁+昇腾+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "002783",
+   "name": "凯龙股份",
+   "boards": 1,
+   "first_time": "0952",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "民爆+矿山总承包+湖北国资",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "保利联合、凯龙股份、雪峰科技涨超5%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465531.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "化学制品板块短线拉升，正丹股份、联盛化学涨停，保利联合、易普力、江南化工此前封板，长华化学涨超10%，百川股份、国泰集团、美瑞新材、慧谷新材、凯龙股份等跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486932.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "民爆+矿山总承包+湖北国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "民爆+矿山总承包+湖北国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "603227",
+   "name": "雪峰科技",
+   "boards": 1,
+   "first_time": "0954",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "民爆概念+硝酸铵+新疆国资",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "保利联合、凯龙股份、雪峰科技涨超5%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465531.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "民爆概念+硝酸铵+新疆国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "民爆概念+硝酸铵+新疆国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "003042",
+   "name": "中农联合",
+   "boards": 1,
+   "first_time": "0955",
+   "industry": "农化制品",
+   "stat": "1天1板",
+   "reason": "农药原药+草甘膦+供销社",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "农化制品板块大幅拉升，中农联合涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682487838.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "农药概念持续走强 红太阳、中农联合涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946335322.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "农药原药+草甘膦+供销社",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "农药原药+草甘膦+供销社",
+   "written_by": "规则"
+  },
+  {
+   "code": "600328",
+   "name": "中盐化工",
+   "boards": 1,
+   "first_time": "0955",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "天然碱项目+纯碱+化学原料+央企",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股化学原料板块持续走强，金牛化工、中盐化工、滨化股份封板涨停，江天化学、华昌化工、山东海化跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203100140621800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "天然碱项目+纯碱+化学原料+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“稀缺资源”概念（+0.23%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "天然碱项目+纯碱+化学原料+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "600722",
+   "name": "金牛化工",
+   "boards": 1,
+   "first_time": "0956",
+   "industry": "化学原料",
+   "stat": "8天4板",
+   "reason": "甲醇+风电项目+河北国资",
+   "confidence": "中",
+   "themes": [
+    "风电",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股化学原料板块持续走强，金牛化工、中盐化工、滨化股份封板涨停，江天化学、华昌化工、山东海化跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203100140621800"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551488"
+    },
+    {
+     "kind": "同花顺",
+     "text": "甲醇+风电项目+河北国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“雄安新区”概念（+1.46%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "甲醇+风电项目+河北国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "301518",
+   "name": "长华化学",
+   "boards": 1,
+   "first_time": "0956",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "二氧化碳聚醚+聚醚",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块盘中持续走高，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551488"
+    },
+    {
+     "kind": "同花顺",
+     "text": "二氧化碳聚醚+聚醚",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "二氧化碳聚醚+聚醚",
+   "written_by": "规则"
+  },
+  {
+   "code": "601678",
+   "name": "滨化股份",
+   "boards": 1,
+   "first_time": "0959",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "环氧丙烷+电子级氢氟酸+氟化工",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股环氧丙烷板块盘初拉升，中化国际、红宝丽触及涨停，美邦科技涨超10%，怡达股份、滨化股份、一诺威、齐鲁华信、红墙股份跟…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203093234509800"
+    },
+    {
+     "kind": "公司",
+     "text": "A股化学原料板块持续走强，金牛化工、中盐化工、滨化股份封板涨停，江天化学、华昌化工、山东海化跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203100140621800"
+    },
+    {
+     "kind": "盘面",
+     "text": "氟化工概念板块高开，昊华科技涨停，中船特气、华特气体、滨化股份、中巨芯、锦华新材跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486407.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "环氧丙烷+电子级氢氟酸+氟化工",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "环氧丙烷+电子级氢氟酸+氟化工",
+   "written_by": "规则"
+  },
+  {
+   "code": "002069",
+   "name": "獐子岛",
+   "boards": 1,
+   "first_time": "1001",
+   "industry": "渔业",
+   "stat": "1天1板",
+   "reason": "水产养殖+海洋牧场+国企改革",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "水产概念表现活跃 獐子岛涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551490"
+    },
+    {
+     "kind": "公司",
+     "text": "渔业板块走强 东方海洋、獐子岛涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946343339.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "獐子岛、东方海洋双双涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103465699.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "水产养殖+海洋牧场+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“水产品”概念（+0.52%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "水产养殖+海洋牧场+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "000691",
+   "name": "亚太实业",
+   "boards": 1,
+   "first_time": "1004",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "农药中间体+化工+司法拍卖",
+   "confidence": "高",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "增持：关于股东新增一致行动人暨一致行动人通过司法拍卖方式增持公司股份的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000691&announcementId=1225696191&orgId=gssz0000691&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：关于持股5%以上股东一致行动人所持部分股份司法拍卖结果的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000691&announcementId=1225696192&orgId=gssz0000691&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "同花顺",
+     "text": "农药中间体+化工+司法拍卖",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“新能源”概念（+0.08%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "农药中间体+化工+司法拍卖",
+   "written_by": "规则"
+  },
+  {
+   "code": "002909",
+   "name": "集泰股份",
+   "boards": 1,
+   "first_time": "1005",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "液冷硅油+PCB三防漆+有机硅+政府补助",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "有机硅板块走高，集泰股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682489257.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "液冷硅油+PCB三防漆+有机硅+政府补助",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "液冷硅油+PCB三防漆+有机硅+政府补助",
+   "written_by": "规则"
+  },
+  {
+   "code": "605198",
+   "name": "安德利",
+   "boards": 1,
+   "first_time": "1008",
+   "industry": "农产品加",
+   "stat": "1天1板",
+   "reason": "覆铜板+回购+浓缩果汁",
+   "confidence": "高",
+   "themes": [
+    "有色金属",
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于以集中竞价交易方式回购公司A股股份的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605198&announcementId=1225699091&orgId=gshk0008259&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公告",
+     "text": "回购：关于以集中竞价交易方式回购公司A股股份的进展公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/605198/AN202612011832255006.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股饮料制造板块延续昨日涨势，安德利封板涨停，品渥食品涨超7%，养元饮品、国旅联合、百润股份、燕塘乳业等跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203110238803800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "覆铜板+回购+浓缩果汁",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "覆铜板+回购+浓缩果汁",
+   "written_by": "规则"
+  },
+  {
+   "code": "001308",
+   "name": "康冠科技",
+   "boards": 1,
+   "first_time": "1016",
+   "industry": "光学光电",
+   "stat": "1天1板",
+   "reason": "AI眼镜+端侧AI+智能显示",
+   "confidence": "中",
+   "themes": [
+    "人工智能"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "AI眼镜+端侧AI+智能显示",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI眼镜+端侧AI+智能显示",
+   "written_by": "规则"
+  },
+  {
+   "code": "003017",
+   "name": "大洋生物",
+   "boards": 1,
+   "first_time": "1017",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "化工+碳酸钾+食品添加剂",
+   "confidence": "中",
+   "themes": [
+    "化工",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股氟化工概念板块再度拉升，中船特气20cm涨停，凯美特气、和远气体、大洋生物此前涨停，华特气体涨超18%",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203102320865800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "化工+碳酸钾+食品添加剂",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "化工+碳酸钾+食品添加剂",
+   "written_by": "规则"
+  },
+  {
+   "code": "002549",
+   "name": "凯美特气",
+   "boards": 1,
+   "first_time": "1018",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "氟化工+光刻气+电子特气",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股氟化工概念板块再度拉升，中船特气20cm涨停，凯美特气、和远气体、大洋生物此前涨停，华特气体涨超18%",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203102320865800"
+    },
+    {
+     "kind": "盘面",
+     "text": "电子特气概念震荡走高，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "带动电子特气概念展开补涨，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551521"
+    },
+    {
+     "kind": "同花顺",
+     "text": "氟化工+光刻气+电子特气",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“空气治理”概念（+0.29%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "氟化工+光刻气+电子特气",
+   "written_by": "规则"
+  },
+  {
+   "code": "002971",
+   "name": "和远气体",
+   "boards": 1,
+   "first_time": "1019",
+   "industry": "化学制品",
+   "stat": "5天3板",
+   "reason": "氟化工+电子特气+中期分红",
+   "confidence": "高",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "分红送转：2026年中期权益分派实施公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002971&announcementId=1225703273&orgId=9900037686&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公告",
+     "text": "分红送转：关于2026年中期利润分配方案的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002971&announcementId=1225697528&orgId=9900037686&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "公司",
+     "text": "A股氟化工概念板块再度拉升，中船特气20cm涨停，凯美特气、和远气体、大洋生物此前涨停，华特气体涨超18%",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203102320865800"
+    },
+    {
+     "kind": "公司",
+     "text": "2连板和远气体：拟投资5.3亿元建设宜都园区氟基电子材料及工业气体项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2548527"
+    },
+    {
+     "kind": "盘面",
+     "text": "电子特气概念震荡走高，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "带动电子特气概念展开补涨，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551521"
+    },
+    {
+     "kind": "同花顺",
+     "text": "氟化工+电子特气+中期分红",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "氟化工+电子特气+中期分红",
+   "written_by": "规则"
+  },
+  {
+   "code": "688146",
+   "name": "中船特气",
+   "boards": 1,
+   "first_time": "1019",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "六氟化钨+存储芯片+半导体材料",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电子特气概念震荡拉升 中船特气等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551521"
+    },
+    {
+     "kind": "公司",
+     "text": "A股氟化工概念板块再度拉升，中船特气20cm涨停，凯美特气、和远气体、大洋生物此前涨停，华特气体涨超18%",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203102320865800"
+    },
+    {
+     "kind": "盘面",
+     "text": "电子特气概念震荡走高，中船特气、凯美特气、昊华科技、和远气体涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "盘面",
+     "text": "常山北明、神州数码、中船特气主力资金净流入居前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkavunm0373926.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "六氟化钨+存储芯片+半导体材料",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "六氟化钨+存储芯片+半导体材料",
+   "written_by": "规则"
+  },
+  {
+   "code": "002407",
+   "name": "多氟多",
+   "boards": 1,
+   "first_time": "1024",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "氟化工+六氟磷酸锂+半导体级氢氟酸",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "通信",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "其次分别是常山北明（9.58亿元）、神州数码（6.29亿元）、太辰光（4.92亿元）、中船特气（4.81亿元）、光迅科技（4.69亿元）、建设工业（3.92亿元）、多氟多（3.54亿元）、天孚通信（3.32亿元）、张江高科（2.89亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203141025373800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "氟化工+六氟磷酸锂+半导体级氢氟酸",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“电解液”概念（+1.94%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "氟化工+六氟磷酸锂+半导体级氢氟酸",
+   "written_by": "规则"
+  },
+  {
+   "code": "002915",
+   "name": "中欣氟材",
+   "boards": 1,
+   "first_time": "1026",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "氟化工+中国特化集团+新能源材料",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "氟化工+中国特化集团+新能源材料",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "氟化工+中国特化集团+新能源材料",
+   "written_by": "规则"
+  },
+  {
+   "code": "002809",
+   "name": "红墙股份",
+   "boards": 1,
+   "first_time": "1029",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "环氧丙烷+精细化工+产能爬坡",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股环氧丙烷板块盘初拉升，中化国际、红宝丽触及涨停，美邦科技涨超10%，怡达股份、滨化股份、一诺威、齐鲁华信、红墙股份跟…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203093234509800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "环氧丙烷+精细化工+产能爬坡",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "环氧丙烷+精细化工+产能爬坡",
+   "written_by": "规则"
+  },
+  {
+   "code": "003002",
+   "name": "壶化股份",
+   "boards": 1,
+   "first_time": "1037",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "民爆+机器人+军工",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "化工",
+    "军工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "民爆概念板块高开，保利联合、江南化工、易普力涨停，新余国科、凯龙股份、金奥博、广东宏大、壶化股份跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486366.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "民爆+机器人+军工",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "民爆+机器人+军工",
+   "written_by": "规则"
+  },
+  {
+   "code": "001255",
+   "name": "博菲电气",
+   "boards": 1,
+   "first_time": "1040",
+   "industry": "塑料",
+   "stat": "1天1板",
+   "reason": "拟回购+绝缘材料+风电",
+   "confidence": "高",
+   "themes": [
+    "风电"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购股份的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001255&announcementId=1225702734&orgId=9900052533&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "塑料制品板块短线拉升，博菲电气涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682490313.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "拟回购+绝缘材料+风电",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "拟回购+绝缘材料+风电",
+   "written_by": "规则"
+  },
+  {
+   "code": "603823",
+   "name": "百合花",
+   "boards": 1,
+   "first_time": "1042",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "光刻胶+有机颜料+化工",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "光刻机概念走强，百合花涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-03/doc-inkaviwn9114173.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "化工板块爆发，十余只成分股涨停，迪尔化工、正丹股份、长华化学、联盛化学、红太阳、金牛化工、百合花涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551616"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻胶+有机颜料+化工",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“钠电池”概念（+0.79%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光刻胶+有机颜料+化工",
+   "written_by": "规则"
+  },
+  {
+   "code": "001358",
+   "name": "兴欣新材",
+   "boards": 1,
+   "first_time": "1110",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "光刻胶+电子化学品项目+回购",
+   "confidence": "高",
+   "themes": [
+    "半导体",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购公司股份进展情况的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001358&announcementId=1225699217&orgId=9900039470&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公告",
+     "text": "回购：关于回购公司股份进展情况的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/001358/AN202612011832257241.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻胶+电子化学品项目+回购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光刻胶+电子化学品项目+回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "301311",
+   "name": "昆船智能",
+   "boards": 1,
+   "first_time": "1112",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "智能物流+机器人+烟草装备+中船系",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "智能物流+机器人+烟草装备+中船系",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "智能物流+机器人+烟草装备+中船系",
+   "written_by": "规则"
+  },
+  {
+   "code": "002316",
+   "name": "亚联发展",
+   "boards": 1,
+   "first_time": "1115",
+   "industry": "综合Ⅱ",
+   "stat": "1天1板",
+   "reason": "智能电网+华为概念+合成生物+生物纤维素",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "数字货币概念震荡反弹，楚天龙、恒宝股份、中科江南涨停，格尔软件、中亦科技、神州信息、电科网安、亚联发展、吉大正元等此前涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946454337.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "智能电网+华为概念+合成生物+生物纤维素",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "智能电网+华为概念+合成生物+生物纤维素",
+   "written_by": "规则"
+  },
+  {
+   "code": "301208",
+   "name": "中亦科技",
+   "boards": 1,
+   "first_time": "1118",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "华为昇腾+信创+智能运维",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "跨境支付概念震荡反弹 中亦科技涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946381128.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "数字货币概念震荡反弹，楚天龙、恒宝股份、中科江南涨停，格尔软件、中亦科技、神州信息、电科网安、亚联发展、吉大正元等此前涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946454337.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为昇腾+信创+智能运维",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "华为昇腾+信创+智能运维",
+   "written_by": "规则"
+  },
+  {
+   "code": "000555",
+   "name": "神州信息",
+   "boards": 1,
+   "first_time": "1123",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "定增过会+银行核心系统+量子科技+AI应用",
+   "confidence": "高",
+   "themes": [
+    "人工智能",
+    "算力",
+    "银行"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "融资：关于向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000555&announcementId=1225704949&orgId=gssz0000555&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公告",
+     "text": "融资：华泰联合证券有限责任公司关于神州数码信息服务集团股份有限公司2026年度向特定对象发行股票并在主板上市之发行保荐书（修订稿）",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000555&announcementId=1225699214&orgId=gssz0000555&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技概念异动拉升 神州信息直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551604"
+    },
+    {
+     "kind": "公司",
+     "text": "A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209819"
+    },
+    {
+     "kind": "盘面",
+     "text": "东华软件、神州信息触及涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682498633.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为算力概念延续涨势，常山北明5连板，神州信息、荣联科技、直真科技等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209792"
+    },
+    {
+     "kind": "同花顺",
+     "text": "定增过会+银行核心系统+量子科技+AI应用",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "定增过会+银行核心系统+量子科技+AI应用",
+   "written_by": "规则"
+  },
+  {
+   "code": "000788",
+   "name": "北大医药",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "化学制药",
+   "stat": "1天1板",
+   "reason": "医药工业+原料制剂一体化+实控人变更",
+   "confidence": "中",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "医药工业+原料制剂一体化+实控人变更",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“生物疫苗”概念（+0.07%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "医药工业+原料制剂一体化+实控人变更",
+   "written_by": "规则"
+  },
+  {
+   "code": "002268",
+   "name": "电科网安",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "计算机设",
+   "stat": "4天2板",
+   "reason": "量子数据专线+卫星互联网安全+密码安全",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "商业航天",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念走强，科大国创20CM涨停，格尔软件4天3板，吉大正元4天3板，电科网安4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551856"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后网络安全、量子科技概念持续走高，科大国创、吉大正元、电科网安涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子数据专线+卫星互联网安全+密码安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“整体上市”概念（+0.94%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：DRAM连续10个月刷新最高价",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551762"
+    }
+   ],
+   "ths_reason": "量子数据专线+卫星互联网安全+密码安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "003029",
+   "name": "吉大正元",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "软件开发",
+   "stat": "4天3板",
+   "reason": "数据安全+商用密码+抗量子密码（公司提示：关于公司股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=003029&announcementId=1225701654&orgId=9900039732&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209819"
+    },
+    {
+     "kind": "公司",
+     "text": "吉大正元录得4天3板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946425558.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念走强，科大国创20CM涨停，格尔软件4天3板，吉大正元4天3板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551856"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后网络安全、量子科技概念持续走高，科大国创、吉大正元、电科网安涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据安全+商用密码+抗量子密码",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：华泰证券：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551365"
+    }
+   ],
+   "ths_reason": "数据安全+商用密码+抗量子密码",
+   "written_by": "规则"
+  },
+  {
+   "code": "002076",
+   "name": "星光股份",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "照明设备",
+   "stat": "3天2板",
+   "reason": "信息安全+半导体LED封装+光伏组件",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "光伏",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "量子科技概念股格尔软件、吉大正元4天3板，先锋电子、山石网科、大唐电信2连板，星光股份3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551962"
+    },
+    {
+     "kind": "同花顺",
+     "text": "信息安全+半导体LED封装+光伏组件",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "信息安全+半导体LED封装+光伏组件",
+   "written_by": "规则"
+  },
+  {
+   "code": "688489",
+   "name": "三未信安",
+   "boards": 1,
+   "first_time": "1301",
+   "industry": "计算机设",
+   "stat": "4天2板",
+   "reason": "抗量子密码+网络安全+人形机器人（公司提示：关于股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688489&announcementId=1225701047&orgId=9900047309&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "网络安全、量子科技概念延续强势 三未信安20cm2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2549025"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后网络安全、量子科技概念持续走高，科大国创、吉大正元、电科网安涨停，三未信安、山石网科、国盾量子、盛邦安全均涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技板块直线拉升，格尔软件、先锋电子涨停，山石网科涨超10%，三未信安、海能达、数字认证、国仪公司、光迅科技跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682486557.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+网络安全+人形机器人",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "抗量子密码+网络安全+人形机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "300520",
+   "name": "科大国创",
+   "boards": 1,
+   "first_time": "1301",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "量子科技+AI应用+软件开发",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "网络安全、量子科技概念持续走高 科大国创等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "公司",
+     "text": "A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209819"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念走强，科大国创20CM涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551856"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念异动拉升，神州信息直线涨停，科大国创涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551604"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+AI应用+软件开发",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子科技+AI应用+软件开发",
+   "written_by": "规则"
+  },
+  {
+   "code": "603029",
+   "name": "天鹅股份",
+   "boards": 1,
+   "first_time": "1307",
+   "industry": "专用设备",
+   "stat": "1天1板",
+   "reason": "采棉机+粮食烘干塔+供销社",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "采棉机+粮食烘干塔+供销社",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "采棉机+粮食烘干塔+供销社",
+   "written_by": "规则"
+  },
+  {
+   "code": "000545",
+   "name": "金浦钛业",
+   "boards": 1,
+   "first_time": "1310",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "钛白粉+徐州钛白复产+环保整改",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "钛白粉+徐州钛白复产+环保整改",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "钛白粉+徐州钛白复产+环保整改",
+   "written_by": "规则"
+  },
+  {
+   "code": "002093",
+   "name": "国脉科技",
+   "boards": 1,
+   "first_time": "1316",
+   "industry": "教育",
+   "stat": "1天1板",
+   "reason": "机器人数据采集+AI养老+通信技术服务",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "通信",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人数据采集+AI养老+通信技术服务",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“5G概念”（+1.59%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人数据采集+AI养老+通信技术服务",
+   "written_by": "规则"
+  },
+  {
+   "code": "002054",
+   "name": "德美化工",
+   "boards": 1,
+   "first_time": "1324",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "纺织化学品+本源量子投资+回购完成",
+   "confidence": "高",
+   "themes": [
+    "前沿科技",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购股份实施完成暨股份变动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002054&announcementId=1225696169&orgId=9900000062&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "同花顺",
+     "text": "纺织化学品+本源量子投资+回购完成",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "纺织化学品+本源量子投资+回购完成",
+   "written_by": "规则"
+  },
+  {
+   "code": "600810",
+   "name": "神马股份",
+   "boards": 1,
+   "first_time": "1330",
+   "industry": "化学纤维",
+   "stat": "1天1板",
+   "reason": "化工+尼龙66+国企改革",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "化工+尼龙66+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "化工+尼龙66+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "301153",
+   "name": "中科江南",
+   "boards": 1,
+   "first_time": "1359",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "AI财政+数字人民币+国企改革",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "成分股中科江南上涨19.99%",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946471224.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "数字货币概念震荡反弹，楚天龙、恒宝股份、中科江南涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946454337.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI财政+数字人民币+国企改革",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI财政+数字人民币+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "boards": 1,
+   "first_time": "1400",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "网络安全+抗量子密码+数字人民币+AI智能支付",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "数字货币板块持续走高，恒宝股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682498324.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "A股数字货币概念午后拉升，恒宝股份涨停，楚天龙、四方精创、拉卡拉、数字认证、翠微股份等冲高",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209842"
+    },
+    {
+     "kind": "盘面",
+     "text": "数字货币概念震荡反弹，楚天龙、恒宝股份、中科江南涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946454337.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+抗量子密码+数字人民币+AI智能支付",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+抗量子密码+数字人民币+AI智能支付",
+   "written_by": "规则"
+  },
+  {
+   "code": "003040",
+   "name": "楚天龙",
+   "boards": 1,
+   "first_time": "1403",
+   "industry": "通信设备",
+   "stat": "6天3板",
+   "reason": "量子加密技术+数字安全+eSIM+数字人民币",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股数字货币概念午后拉升，恒宝股份涨停，楚天龙、四方精创、拉卡拉、数字认证、翠微股份等冲高",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209842"
+    },
+    {
+     "kind": "公司",
+     "text": "数字货币概念震荡反弹，楚天龙等多股涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946454337.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "数字货币板块持续走高，恒宝股份、楚天龙涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682498324.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子加密技术+数字安全+eSIM+数字人民币",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子加密技术+数字安全+eSIM+数字人民币",
+   "written_by": "规则"
+  },
+  {
+   "code": "688651",
+   "name": "盛邦安全",
+   "boards": 1,
+   "first_time": "1406",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "AI安全网关+网络安全+卫星互联网安全",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "通信",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "午后网络安全、量子科技概念持续走高，科大国创、吉大正元、电科网安涨停，三未信安、山石网科、国盾量子、盛邦安全均涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "盘面",
+     "text": "山石网科、盛邦安全涨超10%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103466051.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全网关+网络安全+卫星互联网安全",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI安全网关+网络安全+卫星互联网安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "boards": 1,
+   "first_time": "1412",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "量子密码迁移+eSIM+中国移动验证+数字身份安全",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "数字货币板块持续走高，恒宝股份、楚天龙涨停，数字认证、国芯科技、奇安信、东信和平纷纷走高",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682498324.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子密码迁移+eSIM+中国移动验证+数字身份安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“电商概念”（+0.81%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子密码迁移+eSIM+中国移动验证+数字身份安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "688027",
+   "name": "国盾量子",
+   "boards": 1,
+   "first_time": "1417",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "量子通信+量子计算+国家标准试点",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3209819"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念异动拉升，神州信息直线涨停，科大国创涨超10%，国仪公司、国盾量子、富士达、国芯科技等冲高",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551604"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后网络安全、量子科技概念持续走高，科大国创、吉大正元、电科网安涨停，三未信安、山石网科、国盾量子、盛邦安全均涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551697"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子通信+量子计算+国家标准试点",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：DRAM连续10个月刷新最高价",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551762"
+    }
+   ],
+   "ths_reason": "量子通信+量子计算+国家标准试点",
+   "written_by": "规则"
+  },
+  {
+   "code": "688171",
+   "name": "纬德信息",
+   "boards": 1,
+   "first_time": "1439",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "抗量子密码+重大资产重组+电力信息安全",
+   "confidence": "高",
+   "themes": [
+    "电力",
+    "前沿科技",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重组并购：关于筹划重大资产重组事项的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688171&announcementId=1225696026&orgId=nssc1000503&announcementTime=2026-12-01"
+    },
+    {
+     "kind": "公司",
+     "text": "纬德信息：控股子公司筹划重大资产重组事项进展",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-11-30/doc-inkapcii3294177.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+重大资产重组+电力信息安全",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "抗量子密码+重大资产重组+电力信息安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "002274",
+   "name": "华昌化工",
+   "boards": 1,
+   "first_time": "1456",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "煤化工+化肥+控制权变更",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股化学原料板块持续走强，金牛化工、中盐化工、滨化股份封板涨停，江天化学、华昌化工、山东海化跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203100140621800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "煤化工+化肥+控制权变更",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“沿海发展”概念（+0.51%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "化工：A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612033946481387.html"
+    }
+   ],
+   "ths_reason": "煤化工+化肥+控制权变更",
+   "written_by": "规则"
+  }
+ ]
+}
