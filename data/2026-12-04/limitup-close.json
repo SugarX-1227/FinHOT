@@ -1,0 +1,1603 @@
+{
+ "trade_date": "2026-12-04",
+ "coverage": 100.0,
+ "announced": 13,
+ "stocks": [
+  {
+   "code": "600198",
+   "name": "大唐电信",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "通信设备",
+   "stat": "3天3板",
+   "reason": "抗量子芯片+安全芯片+卫星通信+国企（公司提示：科技股份有限公司股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "通信",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600198&announcementId=1225706769&orgId=gssh0600198&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：大唐电信科技股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600198/AN202612031832346470.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股半导体板块盘初拉升，大唐电信3连板，国芯科技、复旦微电、大普微、安路科技、普冉股份跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204093022278800"
+    },
+    {
+     "kind": "公司",
+     "text": "大唐电信涨停走出3连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103467510.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念逆势走强，格尔软件走出5天4板，神州信息2连板，电科网安5天3板，大唐电信3连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552834"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘网络安全、量子科技概念大幅高开，格尔软件、吉大正元走出5天4板，神州信息、电科网安、大唐电信一字涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552665"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子芯片+安全芯片+卫星通信+国企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552654"
+    }
+   ],
+   "ths_reason": "抗量子芯片+安全芯片+卫星通信+国企",
+   "written_by": "规则"
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "软件开发",
+   "stat": "5天4板",
+   "reason": "抗量子密码+AI安全+商用密码（公司提示：股份有限公司股票交易风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603232&announcementId=1225706844&orgId=9900033857&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：格尔软件股份有限公司股票交易风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603232/AN202612031832346882.html"
+    },
+    {
+     "kind": "公司",
+     "text": "网络安全、量子科技概念大幅高开 格尔软件等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552665"
+    },
+    {
+     "kind": "公司",
+     "text": "午间涨跌停股分析：28只涨停股、11只跌停股，量子科技概念走强，格尔软件5天4板，电科网安5天3板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947528376.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念逆势走强，格尔软件走出5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552834"
+    },
+    {
+     "kind": "盘面",
+     "text": "数字认证、艾融软件、国芯科技、格尔软件等个股涨超30%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552592"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+AI安全+商用密码",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "抗量子密码+AI安全+商用密码",
+   "written_by": "规则"
+  },
+  {
+   "code": "000536",
+   "name": "华映科技",
+   "boards": 3,
+   "first_time": "1015",
+   "industry": "光学光电",
+   "stat": "3天3板",
+   "reason": "显示面板+华为概念+诉讼执行和解+福建国资（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000536&announcementId=1225706308&orgId=gssz0000536&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "同花顺",
+     "text": "显示面板+华为概念+诉讼执行和解+福建国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "显示面板+华为概念+诉讼执行和解+福建国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "000555",
+   "name": "神州信息",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "IT服务Ⅱ",
+   "stat": "6天3板",
+   "reason": "量子科技+定增过会+银行核心系统+AI应用",
+   "confidence": "高",
+   "themes": [
+    "人工智能",
+    "银行",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "融资：关于向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000555&announcementId=1225704949&orgId=gssz0000555&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公告",
+     "text": "融资：华泰联合证券有限责任公司关于神州数码信息服务集团股份有限公司2026年度向特定对象发行股票并在主板上市之发行保荐书（修订稿）",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000555&announcementId=1225699214&orgId=gssz0000555&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技概念异动拉升 神州信息直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551604"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念逆势走强，格尔软件走出5天4板，神州信息2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552834"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘网络安全、量子科技概念大幅高开，格尔软件、吉大正元走出5天4板，神州信息、电科网安、大唐电信一字涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552665"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+定增过会+银行核心系统+AI应用",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "量子科技+定增过会+银行核心系统+AI应用",
+   "written_by": "规则"
+  },
+  {
+   "code": "002226",
+   "name": "江南化工",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "化学制品",
+   "stat": "2天2板",
+   "reason": "中国特种化工集团+实控人变更+民爆",
+   "confidence": "高",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于公司控股股东、实际控制人拟发生变更的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002226&announcementId=1225704079&orgId=9900004543&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "同花顺",
+     "text": "中国特种化工集团+实控人变更+民爆",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“近期新高”概念（+0.08%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "中国特种化工集团+实控人变更+民爆",
+   "written_by": "规则"
+  },
+  {
+   "code": "002268",
+   "name": "电科网安",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "计算机设",
+   "stat": "5天3板",
+   "reason": "后量子密码+量子数据专线+央企背景（公司提示：参股公司摩宝公司支付牌照续展终止）",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电科网安：参股公司摩宝公司支付牌照续展终止，长期股权投资账面价值1855.48万元",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261203/c682516406.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "午间涨跌停股分析：28只涨停股、11只跌停股，量子科技概念走强，格尔软件5天4板，电科网安5天3板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947528376.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念逆势走强，格尔软件走出5天4板，神州信息2连板，电科网安5天3板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552834"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘网络安全、量子科技概念大幅高开，格尔软件、吉大正元走出5天4板，神州信息、电科网安、大唐电信一字涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552665"
+    },
+    {
+     "kind": "同花顺",
+     "text": "后量子密码+量子数据专线+央企背景",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：网络安全、量子科技概念大幅高开 格尔软件等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552665"
+    }
+   ],
+   "ths_reason": "后量子密码+量子数据专线+央企背景",
+   "written_by": "规则"
+  },
+  {
+   "code": "001255",
+   "name": "博菲电气",
+   "boards": 2,
+   "first_time": "0931",
+   "industry": "塑料",
+   "stat": "2天2板",
+   "reason": "回购+绝缘材料+风电",
+   "confidence": "高",
+   "themes": [
+    "风电"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购股份的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001255&announcementId=1225702734&orgId=9900052533&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "同花顺",
+     "text": "回购+绝缘材料+风电",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "回购+绝缘材料+风电",
+   "written_by": "规则"
+  },
+  {
+   "code": "688489",
+   "name": "三未信安",
+   "boards": 2,
+   "first_time": "0938",
+   "industry": "计算机设",
+   "stat": "5天3板",
+   "reason": "抗量子密码+网络安全+人形机器人（公司提示：关于股票交易风险提示的公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易风险提示的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688489&announcementId=1225706908&orgId=9900047309&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=688489&announcementId=1225701047&orgId=9900047309&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "三未信安：公司抗量子密码产品尚未形 成规模化收入",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261203190826308800"
+    },
+    {
+     "kind": "盘面",
+     "text": "其中三未信安、国盾量子等个股11月以来股价涨超50%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552592"
+    },
+    {
+     "kind": "盘面",
+     "text": "三未信安、科大国创、国盾量子涨超9%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552665"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+网络安全+人形机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947539144.html"
+    }
+   ],
+   "ths_reason": "抗量子密码+网络安全+人形机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "000545",
+   "name": "金浦钛业",
+   "boards": 2,
+   "first_time": "0944",
+   "industry": "化学原料",
+   "stat": "2天2板",
+   "reason": "钛白粉+徐州钛白复产",
+   "confidence": "中",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "钛白粉+徐州钛白复产",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "钛白粉+徐州钛白复产",
+   "written_by": "规则"
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "boards": 2,
+   "first_time": "0951",
+   "industry": "专用设备",
+   "stat": "2天2板",
+   "reason": "核聚变+核氢储+乙烯塔交付+甘肃国资",
+   "confidence": "中",
+   "themes": [
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念异动拉升 兰石重装2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552699"
+    },
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念异动拉升 兰石重装直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551461"
+    },
+    {
+     "kind": "同花顺",
+     "text": "核聚变+核氢储+乙烯塔交付+甘肃国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "前沿科技：美股三大指数收盘涨跌不一 量子计算、光通信、存储板块大涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552552"
+    }
+   ],
+   "ths_reason": "核聚变+核氢储+乙烯塔交付+甘肃国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "603038",
+   "name": "华立股份",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "装修建材",
+   "stat": "1天1板",
+   "reason": "量子科技+智慧水务+股份回购",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "量子科技+智慧水务+股份回购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "前沿科技：美股三大指数收盘涨跌不一 量子计算、光通信、存储板块大涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552552"
+    }
+   ],
+   "ths_reason": "量子科技+智慧水务+股份回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "603838",
+   "name": "四通股份",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "光通信+重大资产重组+亏损业务出表",
+   "confidence": "高",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于公司控股股东、实际控制人及一致行动人、部分股东及一致行动人拟协议转让股份暨可能发生权益变动的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603838&announcementId=1225707123&orgId=9900024445&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "重组并购：关于筹划重大资产重组暨关联交易的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603838&announcementId=1225707122&orgId=9900024445&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公司",
+     "text": "四通股份：拟收购光通信器件公司胜创光电51%股权并取得控制权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552403"
+    },
+    {
+     "kind": "公司",
+     "text": "四通股份：拟购买胜创光电51%股权 出售亏损业务及资产",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4365763.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光通信+重大资产重组+亏损业务出表",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光通信+重大资产重组+亏损业务出表",
+   "written_by": "规则"
+  },
+  {
+   "code": "600120",
+   "name": "浙江东方",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "多元金融",
+   "stat": "1天1板",
+   "reason": "量子科技+金融控股+浙江国资（公司提示：浙江证监局：对浙江东方基因生物制品股…）",
+   "confidence": "中",
+   "themes": [
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "浙江证监局：对浙江东方基因生物制品股份有限公司及相关人员采取出具警示函措施",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-04/doc-inkaxxmn9693297.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+金融控股+浙江国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "前沿科技：美股三大指数收盘涨跌不一 量子计算、光通信、存储板块大涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552552"
+    }
+   ],
+   "ths_reason": "量子科技+金融控股+浙江国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "000521",
+   "name": "长虹美菱",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "白色家电",
+   "stat": "1天1板",
+   "reason": "量子科技+洗衣机新品+国企改革",
+   "confidence": "中",
+   "themes": [
+    "消费",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股家电板块盘初走强，长虹美菱封板涨停，香农芯创、惠威科技、万朗磁塑、春光科技、必易微、联合精密等跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204093638398800"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后家电板块局部异动，小熊电器涨停，此前长虹美菱涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552970"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+洗衣机新品+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：最高补贴5000元 广州追加1000万元促汽车消费",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552942"
+    }
+   ],
+   "ths_reason": "量子科技+洗衣机新品+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "600571",
+   "name": "信雅达",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "量子安全+AI金融+金融科技",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "量子科技板块表现活跃，格尔软件、中国长城、神州信息、电科网安等股涨停，飞天诚信、三未信安、信雅达涨幅居前",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682540442.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子安全+AI金融+金融科技",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "量子安全+AI金融+金融科技",
+   "written_by": "规则"
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "农产品加",
+   "stat": "11天6板",
+   "reason": "海洋养殖+大健康+董事会换届+“羊”字辈（公司提示：股票交易异常波动暨风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002086&announcementId=1225701090&orgId=9900001344&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "渔业板块走强，东方海洋、獐子岛涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-04/doc-inkaxtck8653173.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "水产概念反复活跃，东方海洋3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552834"
+    },
+    {
+     "kind": "盘面",
+     "text": "水产概念反复活跃，獐子岛2连板，东方海洋直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552683"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海洋养殖+大健康+董事会换届+“羊”字辈",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "海洋养殖+大健康+董事会换届+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "600171",
+   "name": "上海贝岭",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "模拟芯片+光模块AFE+汽车电子",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "半导体",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "存储芯片板块走高，上海贝岭涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682534362.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "存储器概念震荡走强 上海贝岭、中电鑫龙涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947465121.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是中国长城（12.01亿元）、四川长虹（11.55亿元）、东方海洋（7.25亿元）、长鑫科技（6.57亿元）、张江高科（5.53亿元）、香农芯创（5.13亿元）、贵州茅台（5.10亿元）、万向德农（3.27亿元）、上海贝岭（3.11",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204141225155800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "模拟芯片+光模块AFE+汽车电子",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "模拟芯片+光模块AFE+汽车电子",
+   "written_by": "规则"
+  },
+  {
+   "code": "605018",
+   "name": "长华集团",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "人形机器人+行星滚柱丝杠+紧固件+汽车零部件",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "人形机器人概念表现活跃 长华集团涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552687"
+    },
+    {
+     "kind": "公司",
+     "text": "人形机器人概念震荡回落 光洋股份、长华集团双双跌停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2551761"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+行星滚柱丝杠+紧固件+汽车零部件",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947539144.html"
+    }
+   ],
+   "ths_reason": "人形机器人+行星滚柱丝杠+紧固件+汽车零部件",
+   "written_by": "规则"
+  },
+  {
+   "code": "002298",
+   "name": "中电鑫龙",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "电网设备",
+   "stat": "7天4板",
+   "reason": "算力基础设施+并购重组+智能输配电",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "基建建材",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "输变电设备板块短线拉升，中电鑫龙涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682534480.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "存储器概念震荡走强 上海贝岭、中电鑫龙涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947465121.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力基础设施+并购重组+智能输配电",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "算力基础设施+并购重组+智能输配电",
+   "written_by": "规则"
+  },
+  {
+   "code": "688081",
+   "name": "兴图新科",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "军工电子",
+   "stat": "1天1板",
+   "reason": "量子科技+国防视频指挥+华为昇腾",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "军工",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "军工电子板块短线拉升，兴图新科涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682534575.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+国防视频指挥+华为昇腾",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "量子科技+国防视频指挥+华为昇腾",
+   "written_by": "规则"
+  },
+  {
+   "code": "002026",
+   "name": "山东威达",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "通用设备",
+   "stat": "5天3板",
+   "reason": "机器人+换电站+拟收购航宇九天",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人+换电站+拟收购航宇九天",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947539144.html"
+    }
+   ],
+   "ths_reason": "机器人+换电站+拟收购航宇九天",
+   "written_by": "规则"
+  },
+  {
+   "code": "000066",
+   "name": "中国长城",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "国产CPU+自主智算+太空算力+服务器电源",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "前沿科技",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "AI PC板块短线拉升，中国长城涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682534493.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "中国长城、国电南瑞、国盾量子、中航光电、科大讯飞等超5000万元融资净买入",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043946991179.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "长鑫科技、中国长城、东方海洋主力资金净流入居前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-04/doc-inkaxtck8657696.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "国产CPU+自主智算+太空算力+服务器电源",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "国产CPU+自主智算+太空算力+服务器电源",
+   "written_by": "规则"
+  },
+  {
+   "code": "600410",
+   "name": "华胜天成",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "IT服务Ⅱ",
+   "stat": "6天4板",
+   "reason": "华为算力+算力服务+AI应用（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600410&announcementId=1225704243&orgId=gssh0600410&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "华为算力概念再度走强 华胜天成6天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552692"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后华为算力概念持续活跃，四川长虹走出6天4板，此前华胜天成涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552918"
+    },
+    {
+     "kind": "盘面",
+     "text": "华胜天成净买入23.70亿元位居首位",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-04/doc-inkaxtck8657696.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为算力+算力服务+AI应用",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "华为算力+算力服务+AI应用",
+   "written_by": "规则"
+  },
+  {
+   "code": "688709",
+   "name": "成都华微",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "量子科技+特种集成电路+央企",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股存储芯片板块盘初上涨，国芯科技涨超15%，频准激光、成都华微、复旦微电等涨超8%，先导基电、紫光国微等跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204093243030800"
+    },
+    {
+     "kind": "公司",
+     "text": "脑机接口板块异动走高，普利特、成都华微涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682535268.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "存储芯片板块走高，上海贝岭涨停，国芯科技、成都华微涨超10%",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682534362.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念走强，格尔软件5天4板，电科网安5天3板，大唐电信3连板，神州信息2连板，中国长城、成都华微等涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947528376.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+特种集成电路+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552654"
+    }
+   ],
+   "ths_reason": "量子科技+特种集成电路+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "000628",
+   "name": "高新发展",
+   "boards": 1,
+   "first_time": "1001",
+   "industry": "房屋建设",
+   "stat": "1天1板",
+   "reason": "曾筹划收购华鲲振宇+功率半导体+虚拟电厂+成都国资",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "高新发展盘中涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103467690.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "曾筹划收购华鲲振宇+功率半导体+虚拟电厂+成都国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552654"
+    }
+   ],
+   "ths_reason": "曾筹划收购华鲲振宇+功率半导体+虚拟电厂+成都国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "603919",
+   "name": "金徽酒",
+   "boards": 1,
+   "first_time": "1015",
+   "industry": "白酒Ⅱ",
+   "stat": "1天1板",
+   "reason": "白酒+高端产品+省外增长",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股白酒板块震荡拉升，金徽酒冲击涨停，贵州茅台股价时隔半年重回1500元，迎驾贡酒、天佑德酒、山西汾酒、古井贡酒跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204101626384800"
+    },
+    {
+     "kind": "盘面",
+     "text": "白酒板块反弹，贵州茅台收复1500元创近10个月新高，金徽酒涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552834"
+    },
+    {
+     "kind": "盘面",
+     "text": "白酒板块盘中集体反弹，贵州茅台股价收复1500元，创近10个月新高，金徽酒、天佑德酒、迎驾贡酒、古井贡酒、山西汾酒涨超4%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552726"
+    },
+    {
+     "kind": "同花顺",
+     "text": "白酒+高端产品+省外增长",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“酿酒概念”（+0.77%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：最高补贴5000元 广州追加1000万元促汽车消费",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552942"
+    }
+   ],
+   "ths_reason": "白酒+高端产品+省外增长",
+   "written_by": "规则"
+  },
+  {
+   "code": "002855",
+   "name": "捷荣技术",
+   "boards": 1,
+   "first_time": "1017",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "消费电子+精密结构件+折叠屏+华为概念",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "消费电子+精密结构件+折叠屏+华为概念",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "消费电子+精密结构件+折叠屏+华为概念",
+   "written_by": "规则"
+  },
+  {
+   "code": "688656",
+   "name": "浩欧博",
+   "boards": 1,
+   "first_time": "1020",
+   "industry": "医疗器械",
+   "stat": "1天1板",
+   "reason": "过敏诊断+脱敏药增长+体外诊断",
+   "confidence": "中",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "过敏诊断+脱敏药增长+体外诊断",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "过敏诊断+脱敏药增长+体外诊断",
+   "written_by": "规则"
+  },
+  {
+   "code": "600371",
+   "name": "万向德农",
+   "boards": 1,
+   "first_time": "1021",
+   "industry": "种植业",
+   "stat": "1天1板",
+   "reason": "玉米种子+转基因玉米+关联交易",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "农业板块震荡拉升 万向德农涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552732"
+    },
+    {
+     "kind": "公司",
+     "text": "A股种植业与林业板块异动拉升，万向德农封板涨停，秋乐种业、神农种业、金健米业、敦煌种业、康农种业跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204102339108800"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是中国长城（12.01亿元）、四川长虹（11.55亿元）、东方海洋（7.25亿元）、长鑫科技（6.57亿元）、张江高科（5.53亿元）、香农芯创（5.13亿元）、贵州茅台（5.10亿元）、万向德农（3.27亿元）、上海贝岭（3.11",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204141225155800"
+    },
+    {
+     "kind": "盘面",
+     "text": "种植业与林业板块局部走高，万向德农涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682540442.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "玉米种子+转基因玉米+关联交易",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "玉米种子+转基因玉米+关联交易",
+   "written_by": "规则"
+  },
+  {
+   "code": "000417",
+   "name": "合百集团",
+   "boards": 1,
+   "first_time": "1027",
+   "industry": "一般零售",
+   "stat": "1天1板",
+   "reason": "百货零售+长鑫科技投资+合肥国资",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "零售板块震荡回升 合百集团涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552747"
+    },
+    {
+     "kind": "同花顺",
+     "text": "百货零售+长鑫科技投资+合肥国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：最高补贴5000元 广州追加1000万元促汽车消费",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552942"
+    }
+   ],
+   "ths_reason": "百货零售+长鑫科技投资+合肥国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002042",
+   "name": "华孚时尚",
+   "boards": 1,
+   "first_time": "1052",
+   "industry": "纺织制造",
+   "stat": "1天1板",
+   "reason": "算力租赁+色纺纱+回购注销",
+   "confidence": "中",
+   "themes": [
+    "算力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+色纺纱+回购注销",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "算力租赁+色纺纱+回购注销",
+   "written_by": "规则"
+  },
+  {
+   "code": "600839",
+   "name": "四川长虹",
+   "boards": 1,
+   "first_time": "1302",
+   "industry": "黑色家电",
+   "stat": "6天4板",
+   "reason": "华为概念+具身智能+国企改革",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "华为算力概念持续活跃 四川长虹6天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552918"
+    },
+    {
+     "kind": "公司",
+     "text": "家用电器板块午后持续走强，四川长虹涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4366569.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是中国长城（12.01亿元）、四川长虹（11.55亿元）、东方海洋（7.25亿元）、长鑫科技（6.57亿元）、张江高科（5.53亿元）、香农芯创（5.13亿元）、贵州茅台（5.10亿元）、万向德农（3.27亿元）、上海贝岭（3.11",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204141225155800"
+    },
+    {
+     "kind": "盘面",
+     "text": "中国长城、四川长虹、东方海洋主力资金净流入居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947600146.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为概念+具身智能+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：具身智能“大小脑”融合芯片公司完成数亿元天使轮融资",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947539144.html"
+    }
+   ],
+   "ths_reason": "华为概念+具身智能+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "300366",
+   "name": "创意信息",
+   "boards": 1,
+   "first_time": "1305",
+   "industry": "软件开发",
+   "stat": "3天2板",
+   "reason": "华为昇腾+卫星互联网+撤销风险警示",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "通信",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股华为盘古板块午后走高，创意信息20CM涨停，汉鑫科技涨超15%，常山北明、先进数通、拓维信息、电科数字、云鼎科技跟涨…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204130932281800"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后华为算力概念持续活跃，四川长虹走出6天4板，此前华胜天成涨停，荣联科技触及涨停，创意信息涨超18%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552918"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘华为算力概念再度走强，华胜天成6天4板，汉鑫科技、华丰科技、克莱特、创意信息、证通电子等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552692"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为昇腾+卫星互联网+撤销风险警示",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "华为昇腾+卫星互联网+撤销风险警示",
+   "written_by": "规则"
+  },
+  {
+   "code": "002889",
+   "name": "东方嘉盛",
+   "boards": 1,
+   "first_time": "1315",
+   "industry": "物流",
+   "stat": "6天3板",
+   "reason": "光刻机保税维修+半导体供应链+智慧仓",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "光刻机概念局部异动 东方嘉盛直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552930"
+    },
+    {
+     "kind": "公司",
+     "text": "A股光刻机、光刻胶概念股异动拉升，张江高科午后涨停，东方嘉盛此前封板，波长光电涨超18%，联合化学涨超13%，茂莱光学、…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3210469"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻机保税维修+半导体供应链+智慧仓",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552654"
+    }
+   ],
+   "ths_reason": "光刻机保税维修+半导体供应链+智慧仓",
+   "written_by": "规则"
+  },
+  {
+   "code": "600895",
+   "name": "张江高科",
+   "boards": 1,
+   "first_time": "1347",
+   "industry": "房地产开",
+   "stat": "1天1板",
+   "reason": "光刻机+上海微电子+集成电路+上海国资",
+   "confidence": "高",
+   "themes": [
+    "半导体",
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "定期报告：年报信息披露重大差错责任追究制度（2026年12月修订）",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600895&announcementId=1225703734&orgId=gssh0600895&announcementTime=2026-12-03"
+    },
+    {
+     "kind": "公司",
+     "text": "A股光刻机、光刻胶概念股异动拉升，张江高科午后涨停，东方嘉盛此前封板，波长光电涨超18%，联合化学涨超13%，茂莱光学、…",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3210469"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后光刻机概念局部异动，东方嘉盛直线涨停，联合化学涨超16%，波长光电、茂莱光学、张江高科、超纯应材、芯源微等纷纷跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552930"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是中国长城（12.01亿元）、四川长虹（11.55亿元）、东方海洋（7.25亿元）、长鑫科技（6.57亿元）、张江高科（5.53亿元）、香农芯创（5.13亿元）、贵州茅台（5.10亿元）、万向德农（3.27亿元）、上海贝岭（3.11",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261204141225155800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻机+上海微电子+集成电路+上海国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：MiniMax发布3T级开源旗舰M4 已在国产芯片超节点上推理部署",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552654"
+    }
+   ],
+   "ths_reason": "光刻机+上海微电子+集成电路+上海国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002959",
+   "name": "小熊电器",
+   "boards": 1,
+   "first_time": "1351",
+   "industry": "小家电",
+   "stat": "1天1板",
+   "reason": "小家电+跨境电商+股份回购",
+   "confidence": "高",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于股份回购进展的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002959&announcementId=1225699272&orgId=9900037093&announcementTime=2026-12-02"
+    },
+    {
+     "kind": "公司",
+     "text": "家电板块局部异动 小熊电器涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552970"
+    },
+    {
+     "kind": "公司",
+     "text": "小家电板块局部走高，小熊电器涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682546100.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "小家电+跨境电商+股份回购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：最高补贴5000元 广州追加1000万元促汽车消费",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552942"
+    }
+   ],
+   "ths_reason": "小家电+跨境电商+股份回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "600156",
+   "name": "华升股份",
+   "boards": 1,
+   "first_time": "1421",
+   "industry": "纺织制造",
+   "stat": "1天1板",
+   "reason": "算力租赁+并购重组+湖南国资（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "算力"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600156&announcementId=1225706185&orgId=gssh0600156&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：华升股份股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600156/AN202612031832344184.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+并购重组+湖南国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：中国电信董事长柯瑞文：坚持“国芯训国模” 适度超前算力建设",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2552994"
+    }
+   ],
+   "ths_reason": "算力租赁+并购重组+湖南国资",
+   "written_by": "规则"
+  }
+ ]
+}
