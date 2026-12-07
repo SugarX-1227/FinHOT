@@ -1,0 +1,1647 @@
+{
+ "trade_date": "2026-12-07",
+ "coverage": 100.0,
+ "announced": 9,
+ "stocks": [
+  {
+   "code": "000536",
+   "name": "华映科技",
+   "boards": 4,
+   "first_time": "0925",
+   "industry": "光学光电",
+   "stat": "4天4板",
+   "reason": "显示面板+华为概念+诉讼执行和解+福建国资（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000536&announcementId=1225706308&orgId=gssz0000536&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公司",
+     "text": "华映科技涨停走出4连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470135.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为概念股华胜天成（6天4板）高开0.04%、四川长虹（6天4板）高开5.00%、华映科技（3板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554348"
+    },
+    {
+     "kind": "同花顺",
+     "text": "显示面板+华为概念+诉讼执行和解+福建国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“福建自贸区”概念（+0.23%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "显示面板+华为概念+诉讼执行和解+福建国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "boards": 4,
+   "first_time": "0925",
+   "industry": "软件开发",
+   "stat": "6天5板",
+   "reason": "抗量子密码+AI安全+商用密码（公司提示：股票交易异常波动 抗量子业务贡献有限）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603232&announcementId=1225708453&orgId=9900033857&announcementTime=2026-12-05"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：格尔软件股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603232/AN202612041832384203.html"
+    },
+    {
+     "kind": "公司",
+     "text": "格尔软件：股票交易异常波动 抗量子业务贡献有限",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-04/doc-inkayizp2508693.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技概念反复活跃 格尔软件6天5板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554353"
+    },
+    {
+     "kind": "盘面",
+     "text": "市场焦点股格尔软件（5天4板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554348"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念表现活跃，格尔软件走出5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2553049"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+AI安全+商用密码",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“近期新高”概念（+0.24%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554086"
+    }
+   ],
+   "ths_reason": "抗量子密码+AI安全+商用密码",
+   "written_by": "规则"
+  },
+  {
+   "code": "000555",
+   "name": "神州信息",
+   "boards": 3,
+   "first_time": "0930",
+   "industry": "IT服务Ⅱ",
+   "stat": "7天4板",
+   "reason": "量子科技+华为昇腾+银行核心系统+AI应用（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "银行"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000555&announcementId=1225710024&orgId=gssz0000555&announcementTime=2026-12-05"
+    },
+    {
+     "kind": "公司",
+     "text": "神州信息涨停走出3连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470206.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股量子科技概念继续活跃，格尔软件4连板，神州信息3连板，浙江东方、电科网安、信雅达、星光股份涨幅居前",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211192"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念反复活跃，格尔软件一字涨停，走出6天5板，华立股份走出2连板，神州信息走出7天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554353"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技板块局部走高，格尔软件涨停，获6天5板，华立股份、神州信息触及涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682590175.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+华为昇腾+银行核心系统+AI应用",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“深成500”概念（+0.10%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554086"
+    }
+   ],
+   "ths_reason": "量子科技+华为昇腾+银行核心系统+AI应用",
+   "written_by": "规则"
+  },
+  {
+   "code": "001255",
+   "name": "博菲电气",
+   "boards": 3,
+   "first_time": "0933",
+   "industry": "塑料",
+   "stat": "3天3板",
+   "reason": "回购+绝缘材料+核电+航天（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001255&announcementId=1225708356&orgId=9900052533&announcementTime=2026-12-05"
+    },
+    {
+     "kind": "同花顺",
+     "text": "回购+绝缘材料+核电+航天",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "回购+绝缘材料+核电+航天",
+   "written_by": "规则"
+  },
+  {
+   "code": "603038",
+   "name": "华立股份",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "装修建材",
+   "stat": "2天2板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "量子科技概念反复活跃，格尔软件一字涨停，走出6天5板，华立股份走出2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554353"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技板块局部走高，格尔软件涨停，获6天5板，华立股份、神州信息触及涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682590175.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“鸿蒙概念”（+0.17%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554269"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "603838",
+   "name": "四通股份",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "家居用品",
+   "stat": "2天2板",
+   "reason": "重大资产重组+光通信+亏损业务出表",
+   "confidence": "高",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于公司控股股东、实际控制人及一致行动人、部分股东及一致行动人拟协议转让股份暨可能发生权益变动的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603838&announcementId=1225707123&orgId=9900024445&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "重组并购：关于筹划重大资产重组暨关联交易的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603838&announcementId=1225707122&orgId=9900024445&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "同花顺",
+     "text": "重大资产重组+光通信+亏损业务出表",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "重大资产重组+光通信+亏损业务出表",
+   "written_by": "规则"
+  },
+  {
+   "code": "002855",
+   "name": "捷荣技术",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "消费电子",
+   "stat": "2天2板",
+   "reason": "消费电子+精密结构件+折叠屏+华为概念",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "消费电子+精密结构件+折叠屏+华为概念",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "消费电子+精密结构件+折叠屏+华为概念",
+   "written_by": "规则"
+  },
+  {
+   "code": "000521",
+   "name": "长虹美菱",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "白色家电",
+   "stat": "2天2板",
+   "reason": "量子科技+洗衣机新品+国企改革",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "长虹美菱涨停走出2连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470141.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念反复活跃，格尔软件一字涨停，走出6天5板，华立股份走出2连板，神州信息走出7天4板，长虹美菱、电科网安、国芯科技等涨幅靠前",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554353"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+洗衣机新品+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“医疗器械概念”（+0.01%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554269"
+    }
+   ],
+   "ths_reason": "量子科技+洗衣机新品+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "000417",
+   "name": "合百集团",
+   "boards": 2,
+   "first_time": "1016",
+   "industry": "一般零售",
+   "stat": "2天2板",
+   "reason": "零售走强",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "零售概念异动拉升，中央商场涨停，合百集团2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554416"
+    },
+    {
+     "kind": "盘面",
+     "text": "百货零售板块短线拉升，中央商场涨停，合百集团、国芳集团、东百集团、国光连锁、广百股份等纷纷走高",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682592181.shtml"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“跨境电商”概念（+0.30%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948728772.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000711",
+   "name": "京蓝科技",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "环境治理",
+   "stat": "1天1板",
+   "reason": "铟靶新材+7N高纯铟+小金属",
+   "confidence": "中",
+   "themes": [
+    "有色金属",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "京蓝科技、东华软件、中电鑫龙、神州信息触及涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkhw6696535.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "京蓝科技触及涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkhy3473636.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "铟靶新材+7N高纯铟+小金属",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“金属回收”概念（+0.18%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "铟靶新材+7N高纯铟+小金属",
+   "written_by": "规则"
+  },
+  {
+   "code": "603273",
+   "name": "天元智能",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "工程机械",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "高",
+   "themes": [
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "天元智能：拟8850.35万元收购科哲阀门41.34%股权",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612043947804070.html"
+    },
+    {
+     "kind": "公司",
+     "text": "天元智能：拟控股上海科哲 切入半导体电子级不锈钢阀门领域",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103468790.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "基建建材：“六张网”建设释放机遇 基建上市公司借力打造新增长点",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554214"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "002578",
+   "name": "闽发铝业",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "工业金属",
+   "stat": "1天1板",
+   "reason": "液冷铝材+光伏边框+机器人布局+三季报扭亏",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "光伏"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股工业金属板块走强，闽发铝业涨超9%，株治集团、金诚信、新威凌、白银有色、豫光金铅等个股跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207093132297800"
+    },
+    {
+     "kind": "盘面",
+     "text": "闽发铝业、中国长城、爱克股份等跟涨",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkht3510504.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "液冷铝材+光伏边框+机器人布局+三季报扭亏",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554165"
+    }
+   ],
+   "ths_reason": "液冷铝材+光伏边框+机器人布局+三季报扭亏",
+   "written_by": "规则"
+  },
+  {
+   "code": "603118",
+   "name": "共进股份",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "超节点概念震荡走高 星网锐捷、共进股份双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554379"
+    },
+    {
+     "kind": "公司",
+     "text": "A股CPO概念股低开高走，共进股份直线涨停，锐捷网络、太辰光、星网锐捷、三安光电、光迅科技跟涨",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211195"
+    },
+    {
+     "kind": "盘面",
+     "text": "共进股份、星网锐捷涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470381.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "东华软件、岩山科技、四川长虹触及涨停，迈威生物、共进股份、国脉科技、锐捷网络跟涨",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkir7087636.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“智能家居”概念（+0.26%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554269"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "002161",
+   "name": "远 望 谷",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "其他电子",
+   "stat": "1天1板",
+   "reason": "拟收购光泰通信+AI RFID+RFID",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "拟收购光泰通信+AI RFID+RFID",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“电子车牌”概念（+0.06%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554086"
+    }
+   ],
+   "ths_reason": "拟收购光泰通信+AI RFID+RFID",
+   "written_by": "规则"
+  },
+  {
+   "code": "002195",
+   "name": "岩山科技",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "脑机接口概念表现活跃 岩山科技触及涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554358"
+    },
+    {
+     "kind": "公司",
+     "text": "A股人形机器人概念局部走强，岩山科技、北特科技等多股涨停，骄成超声涨超6%，模塑科技、阿莱德、雷迪克、道氏技术等个股跟涨…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207100851428800"
+    },
+    {
+     "kind": "盘面",
+     "text": "岩山科技触及涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkhw6696656.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "东华软件、岩山科技、四川长虹触及涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkir7087636.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“长江三角”概念（+0.08%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554269"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "300741",
+   "name": "华宝股份",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "新型烟草+AI辅助调香+香精",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "新型烟草+AI辅助调香+香精",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“密集调研”概念（+0.20%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554086"
+    }
+   ],
+   "ths_reason": "新型烟草+AI辅助调香+香精",
+   "written_by": "规则"
+  },
+  {
+   "code": "600356",
+   "name": "恒丰纸业",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "造纸",
+   "stat": "1天1板",
+   "reason": "新型烟草用纸+卷烟纸出口+拟设香港子公司（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "商业航天",
+    "传媒游戏"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600356&announcementId=1225706184&orgId=gssh0600356&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：恒丰集团股票交易异常波动的询证函的回函",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600356&announcementId=1225706183&orgId=gssh0600356&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "公司",
+     "text": "造纸板块短线拉升，恒丰纸业逼近涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682590299.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "造纸板块走高，民丰特纸涨停，恒丰纸业此前封板",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682591383.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "恒丰纸业、森鹰窗业、奥瑞德、广联航空、航天科技、龙版传媒跟涨",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkhy3473636.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "新型烟草用纸+卷烟纸出口+拟设香港子公司",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“东北振兴”概念（+0.10%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "新型烟草用纸+卷烟纸出口+拟设香港子公司",
+   "written_by": "规则"
+  },
+  {
+   "code": "002418",
+   "name": "康盛股份",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "家电零部",
+   "stat": "1天1板",
+   "reason": "液冷+算力服务+家电制冷",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "液冷服务器概念震荡拉升 康盛股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554365"
+    },
+    {
+     "kind": "公司",
+     "text": "A股算力概念低开高走，光弘科技涨超13%，东易日盛、康盛股份、中电鑫龙均涨停，东华软件涨超6%，创业黑马、博杰股份、网宿…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207093853352800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "液冷+算力服务+家电制冷",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“养老金”概念（+0.55%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：美国司法部长称目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554165"
+    }
+   ],
+   "ths_reason": "液冷+算力服务+家电制冷",
+   "written_by": "规则"
+  },
+  {
+   "code": "002713",
+   "name": "东易日盛",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "装修装饰",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "高",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：关于签署日常经营重大合同的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002713&announcementId=1225709157&orgId=9900022996&announcementTime=2026-12-05"
+    },
+    {
+     "kind": "公司",
+     "text": "东易日盛：控股子公司签署5年数据中心服务协议，预计含税总金额约5.4亿元",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261204/c682565176.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "A股算力概念低开高走，光弘科技涨超13%，东易日盛、康盛股份、中电鑫龙均涨停，东华软件涨超6%，创业黑马、博杰股份、网宿…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207093853352800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "002718",
+   "name": "友邦吊顶",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "装修建材",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "基建建材：“六张网”建设释放机遇 基建上市公司借力打造新增长点",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554214"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "酒店餐饮",
+   "stat": "4天2板",
+   "reason": "中华老字号+中餐申遗+国企改革",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "旅游及酒店板块短线拉升，西安饮食直线涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682590448.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "大消费板块表现活跃 西安饮食涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554369"
+    },
+    {
+     "kind": "同花顺",
+     "text": "中华老字号+中餐申遗+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“职业教育”概念（+0.43%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948728772.html"
+    }
+   ],
+   "ths_reason": "中华老字号+中餐申遗+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "002076",
+   "name": "星光股份",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "照明设备",
+   "stat": "5天3板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股量子科技概念继续活跃，格尔软件4连板，神州信息3连板，浙江东方、电科网安、信雅达、星光股份涨幅居前",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3211192"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“参股新三板”概念（+0.07%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "002868",
+   "name": "绿康生化",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "动物保健",
+   "stat": "1天1板",
+   "reason": "土地收储+兽药+出售绿安生物+合成生物（公司提示：关于出售福建绿安生物农药有限公司股权…）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重组并购：关于出售福建绿安生物农药有限公司股权的进展暨完成工商变更登记的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002868&announcementId=1225705320&orgId=9900030698&announcementTime=2026-12-04"
+    },
+    {
+     "kind": "同花顺",
+     "text": "土地收储+兽药+出售绿安生物+合成生物",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“农药兽药”概念（+0.13%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "土地收储+兽药+出售绿安生物+合成生物",
+   "written_by": "规则"
+  },
+  {
+   "code": "003005",
+   "name": "竞业达",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“在线教育”概念（+0.47%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554269"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "002173",
+   "name": "创新医疗",
+   "boards": 1,
+   "first_time": "0945",
+   "industry": "医疗服务",
+   "stat": "1天1板",
+   "reason": "脑机接口+医疗服务+康复训练",
+   "confidence": "中",
+   "themes": [
+    "医药",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "医疗美容概念震荡反弹 创新医疗涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948716721.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股脑机接口板块震荡走高，岩山科技涨停，星网锐捷涨近6%，盈趣科技、普利特、创新医疗、爱朋医疗等个股跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207093639223800"
+    },
+    {
+     "kind": "盘面",
+     "text": "脑机接口概念表现活跃，岩山科技触及涨停，翔宇医疗、创新医疗、美好医疗、爱朋医疗跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554358"
+    },
+    {
+     "kind": "盘面",
+     "text": "东华软件触及涨停，共进股份、国脉科技、创新医疗、数字认证、东方国信、伟思医疗跟涨",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkht3470896.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "脑机接口+医疗服务+康复训练",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“智能医疗”概念（+0.76%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "脑机接口+医疗服务+康复训练",
+   "written_by": "规则"
+  },
+  {
+   "code": "603080",
+   "name": "新疆火炬",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "燃气Ⅱ",
+   "stat": "7天4板",
+   "reason": "燃气主业聚焦+3.55亿股权转让+产业基金备案",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "新疆火炬：拟3.55亿元转让国能燃气60%股权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2553269"
+    },
+    {
+     "kind": "同花顺",
+     "text": "燃气主业聚焦+3.55亿股权转让+产业基金备案",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "燃气主业聚焦+3.55亿股权转让+产业基金备案",
+   "written_by": "规则"
+  },
+  {
+   "code": "603610",
+   "name": "麒盛科技",
+   "boards": 1,
+   "first_time": "0948",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“贬值受益”概念（+0.14%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "301311",
+   "name": "昆船智能",
+   "boards": 1,
+   "first_time": "0949",
+   "industry": "通用设备",
+   "stat": "3天2板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“统一大市场”概念（+0.89%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "603983",
+   "name": "丸美生物",
+   "boards": 1,
+   "first_time": "0949",
+   "industry": "化妆品",
+   "stat": "1天1板",
+   "reason": "重组胶原蛋白+眼部护理+合成生物",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "美容护理板块震荡反弹 丸美生物涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948721883.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "医疗美容概念震荡反弹，创新医疗涨停，丸美生物、朗姿股份、澳洋健康、漱玉平民、哈三联、特一药业等跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948716721.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "重组胶原蛋白+眼部护理+合成生物",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“重组蛋白”概念（+0.16%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948728772.html"
+    }
+   ],
+   "ths_reason": "重组胶原蛋白+眼部护理+合成生物",
+   "written_by": "规则"
+  },
+  {
+   "code": "002396",
+   "name": "星网锐捷",
+   "boards": 1,
+   "first_time": "0949",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "超节点概念震荡走高 星网锐捷、共进股份双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554379"
+    },
+    {
+     "kind": "公司",
+     "text": "A股脑机接口板块震荡走高，岩山科技涨停，星网锐捷涨近6%，盈趣科技、普利特、创新医疗、爱朋医疗等个股跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207093639223800"
+    },
+    {
+     "kind": "盘面",
+     "text": "共进股份、星网锐捷涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470381.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“IPv6”概念（+1.49%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "000890",
+   "name": "法尔胜",
+   "boards": 1,
+   "first_time": "0952",
+   "industry": "环保设备",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“低市净率”概念（+0.40%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "601579",
+   "name": "会稽山",
+   "boards": 1,
+   "first_time": "0955",
+   "industry": "非白酒",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "黄酒概念表现活跃 会稽山涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554388"
+    },
+    {
+     "kind": "公司",
+     "text": "其他酒类板块持续走高，会稽山逼近涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682591173.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“白酒”概念（+1.62%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948728772.html"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "603040",
+   "name": "新坐标",
+   "boards": 1,
+   "first_time": "0958",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人丝杠+冷精密成形+汽车零部件",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人丝杠+冷精密成形+汽车零部件",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人丝杠+冷精密成形+汽车零部件",
+   "written_by": "规则"
+  },
+  {
+   "code": "002172",
+   "name": "澳洋健康",
+   "boards": 1,
+   "first_time": "1000",
+   "industry": "医疗服务",
+   "stat": "1天1板",
+   "reason": "脑机接口+医疗服务+国资控股+“羊”字辈",
+   "confidence": "中",
+   "themes": [
+    "医药",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "医疗美容概念震荡反弹，创新医疗涨停，丸美生物、朗姿股份、澳洋健康、漱玉平民、哈三联、特一药业等跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948716721.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "脑机接口+医疗服务+国资控股+“羊”字辈",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“辅助生殖”概念（+0.41%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "脑机接口+医疗服务+国资控股+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "002990",
+   "name": "盛视科技",
+   "boards": 1,
+   "first_time": "1001",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "创业黑马、云鼎科技、ST信安、盛视科技、信息发展、东方国信跟涨",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-07/doc-inkchkhw6696656.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：中软国际中标燃气行业鸿蒙+AI研发与场景落地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554269"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "600961",
+   "name": "株冶集团",
+   "boards": 1,
+   "first_time": "1006",
+   "industry": "工业金属",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "黄金概念震荡反弹 株冶集团涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554407"
+    },
+    {
+     "kind": "盘面",
+     "text": "株冶集团涨超5%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470236.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“高成长股”概念（+0.11%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "300050",
+   "name": "世纪鼎利",
+   "boards": 1,
+   "first_time": "1007",
+   "industry": "通信服务",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“UWB概念”（+0.23%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "002925",
+   "name": "盈趣科技",
+   "boards": 1,
+   "first_time": "1012",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "脑机接口+AI算力设备+机器人",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于公司控股股东部分股份质押展期的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002925&announcementId=1225709102&orgId=9900033915&announcementTime=2026-12-05"
+    },
+    {
+     "kind": "公司",
+     "text": "A股脑机接口板块震荡走高，岩山科技涨停，星网锐捷涨近6%，盈趣科技、普利特、创新医疗、爱朋医疗等个股跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261207093639223800"
+    },
+    {
+     "kind": "盘面",
+     "text": "倍益康、盈趣科技、三博脑科、翔宇医疗等跟涨",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103470357.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "脑机接口+AI算力设备+机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：摩尔线程：面向大模型训练的20000卡全功能GPU产品交付",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554086"
+    }
+   ],
+   "ths_reason": "脑机接口+AI算力设备+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "600280",
+   "name": "中央商场",
+   "boards": 1,
+   "first_time": "1015",
+   "industry": "一般零售",
+   "stat": "1天1板",
+   "reason": "参股银行概念领涨",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "零售概念异动拉升 中央商场涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2554416"
+    },
+    {
+     "kind": "公司",
+     "text": "百货零售板块短线拉升，中央商场涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261207/c682592181.shtml"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“参股银行”概念（+0.32%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中消协消费维权年主题调查：以旧换新政策获得消费者较高认可",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948728772.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002612",
+   "name": "朗姿股份",
+   "boards": 1,
+   "first_time": "1016",
+   "industry": "医疗美容",
+   "stat": "1天1板",
+   "reason": "医疗美容走强",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "医疗美容概念震荡反弹，创新医疗涨停，丸美生物、朗姿股份、澳洋健康、漱玉平民、哈三联、特一药业等跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612073948716721.html"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“网红经济”概念（+0.65%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
