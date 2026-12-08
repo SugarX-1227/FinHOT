@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T05:03:24+08:00",
+"updated": "2026-12-09T03:51:22+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -66309,13 +66309,15 @@
 },
 {
 "code": "603778",
-"name": "国晟科技",
+"name": "ST国晟",
 "exchange": "SH",
 "org_id": "9900024942",
-"pinyin": "gskj",
+"pinyin": "stgs",
 "industry": "光伏设备",
-"former": [],
-"st": false,
+"former": [
+"国晟科技"
+],
+"st": true,
 "status": "listed",
 "hk": "",
 "us": "",
