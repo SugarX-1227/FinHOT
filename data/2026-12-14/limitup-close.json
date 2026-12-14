@@ -1,0 +1,2227 @@
+{
+ "trade_date": "2026-12-14",
+ "coverage": 100.0,
+ "announced": 11,
+ "stocks": [
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "boards": 6,
+   "first_time": "0925",
+   "industry": "酒店餐饮",
+   "stat": "9天7板",
+   "reason": "餐饮+资产出售+中华老字号+国企改革（公司提示：关于公司股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "消费",
+    "文旅"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000721&announcementId=1225722234&orgId=gssz0000721&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "公司",
+     "text": "西安饮食涨停走出6连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103480372.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股旅游板块再度拉升，峨眉山A4连板，祥源文旅涨停，西安饮食此前6连板，桂林旅游、西域旅游、三峡旅游跟涨",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214587"
+    },
+    {
+     "kind": "盘面",
+     "text": "市场焦点股西安饮食（8天6板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560919"
+    },
+    {
+     "kind": "盘面",
+     "text": "桂林旅游涨超9%，此前祥源文旅、西安饮食涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560968"
+    },
+    {
+     "kind": "同花顺",
+     "text": "餐饮+资产出售+中华老字号+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“职业教育”概念（+0.10%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "餐饮+资产出售+中华老字号+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "603370",
+   "name": "华新精科",
+   "boards": 4,
+   "first_time": "0930",
+   "industry": "电机Ⅱ",
+   "stat": "4天4板",
+   "reason": "人形机器人+关节电机铁芯+董事长提议回购（公司提示：股票交易风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603370&announcementId=1225722313&orgId=gfbj0871300&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "公司",
+     "text": "电机板块走高，华新精科涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682832398.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "华新精科涨停走出4连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103480454.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念盘中持续走高，精锻科技、浙江荣泰、华培动力涨停，此前五洲新春、华新精科、嘉立创涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560984"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念股华新精科（3板）高开7.41%、华翔股份（5天3板）高开5.09%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560919"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+关节电机铁芯+董事长提议回购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“反转股”概念（+0.47%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "人形机器人+关节电机铁芯+董事长提议回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "600797",
+   "name": "浙大网新",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "IT服务Ⅱ",
+   "stat": "3天3板",
+   "reason": "DeepSeek概念+智算云服务+华为昇腾（公司提示：科技股份有限公司股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600797&announcementId=1225721088&orgId=gssh0600797&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续活跃，浙大网新3连板，杭钢股份、航锦科技2连板，并行科技、浙数文化、梦网科技、奥雅股份、宇信科技纷纷…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214093003355800"
+    },
+    {
+     "kind": "公司",
+     "text": "浙大网新涨停走出3连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103480394.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘华为算力概念震荡走强，恒为科技、神州数码、云鼎科技、浙大网新涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560938"
+    },
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念股浙大网新（2板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560919"
+    },
+    {
+     "kind": "同花顺",
+     "text": "DeepSeek概念+智算云服务+华为昇腾",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股权分散”概念（+0.03%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "DeepSeek概念+智算云服务+华为昇腾",
+   "written_by": "规则"
+  },
+  {
+   "code": "605179",
+   "name": "一鸣食品",
+   "boards": 3,
+   "first_time": "0939",
+   "industry": "饮料乳品",
+   "stat": "5天4板",
+   "reason": "乳业+大消费+再融资扩产（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605179&announcementId=1225721838&orgId=9900039760&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "公司",
+     "text": "饮料制造板块直线拉升，一鸣食品涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682832724.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "A股食品、白酒等消费股拉升，一鸣食品3连板，金徽酒涨超8%，立高食品、元祖股份、紫燕食品涨超5%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214572"
+    },
+    {
+     "kind": "盘面",
+     "text": "大消费板块西安饮食9天7板、一鸣食品5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561337"
+    },
+    {
+     "kind": "盘面",
+     "text": "大消费板块反复活跃，西安饮食晋级6连板，一鸣食品走出5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "乳业+大消费+再融资扩产",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“乳业”概念（+0.30%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "乳业+大消费+再融资扩产",
+   "written_by": "规则"
+  },
+  {
+   "code": "603191",
+   "name": "望变电气",
+   "boards": 3,
+   "first_time": "0949",
+   "industry": "电网设备",
+   "stat": "3天3板",
+   "reason": "数据中心变压器+重卡超充+取向硅钢",
+   "confidence": "高",
+   "themes": [
+    "算力",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603191/AN202612141832697358.html"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603191&announcementId=1225721399&orgId=gfbj0832960&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "公司",
+     "text": "望变电气：股价波动较大 提示交易及业绩等风险",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-14/doc-inkeaxam4673976.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "电网设备板块再度拉升，顺钠股份涨停，新特电气、四方股份、望变电气此前封板，杭州柯林、双杰电气涨超10%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214601"
+    },
+    {
+     "kind": "盘面",
+     "text": "电网设备望变电气3连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "盘面",
+     "text": "望变电气、红相股份、亿能电力、迦南智能、科润智控等纷纷走高",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682833415.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据中心变压器+重卡超充+取向硅钢",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“增发预案指数”概念（+0.41%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "数据中心变压器+重卡超充+取向硅钢",
+   "written_by": "规则"
+  },
+  {
+   "code": "000818",
+   "name": "航锦科技",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "化学原料",
+   "stat": "2天2板",
+   "reason": "DeepSeek概念+算力服务+超擎数智（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000818/AN202612141832698305.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续活跃，浙大网新3连板，杭钢股份、航锦科技2连板，并行科技、浙数文化、梦网科技、奥雅股份、宇信科技纷纷…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214093003355800"
+    },
+    {
+     "kind": "公司",
+     "text": "2连板航锦科技：与深度求索无任何业务往来 也未持有深度求索的股权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561585"
+    },
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念延续强势，浙大网新一字涨停加速晋级3连板，九安医疗、航锦科技、杭钢股份、云鼎科技、康力源纷纷晋级2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "DeepSeek概念+算力服务+超擎数智",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“算力概念”（+0.18%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "DeepSeek概念+算力服务+超擎数智",
+   "written_by": "规则"
+  },
+  {
+   "code": "002432",
+   "name": "九安医疗",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "医疗器械",
+   "stat": "2天2板",
+   "reason": "DeepSeek拟IPO+大模型投资+AI医疗",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "券商",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念延续强势，浙大网新一字涨停加速晋级3连板，九安医疗、航锦科技、杭钢股份、云鼎科技、康力源纷纷晋级2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "DeepSeek拟IPO+大模型投资+AI医疗",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“智能穿戴”概念（+0.14%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "DeepSeek拟IPO+大模型投资+AI医疗",
+   "written_by": "规则"
+  },
+  {
+   "code": "600126",
+   "name": "杭钢股份",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "普钢",
+   "stat": "2天2板",
+   "reason": "DeepSeek概念+杭钢云算力+浙江国资",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "钢铁"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股算力租赁板块延续活跃，浙大网新3连板，杭钢股份、航锦科技2连板，并行科技、浙数文化、梦网科技、奥雅股份、宇信科技纷纷…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214093003355800"
+    },
+    {
+     "kind": "公司",
+     "text": "算力租赁概念震荡拉升 杭钢股份2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560932"
+    },
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念延续强势，浙大网新一字涨停加速晋级3连板，九安医疗、航锦科技、杭钢股份、云鼎科技、康力源纷纷晋级2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "DeepSeek概念+杭钢云算力+浙江国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“云计算”概念（+0.17%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "DeepSeek概念+杭钢云算力+浙江国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "600719",
+   "name": "大连热电",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "电力",
+   "stat": "2天2板",
+   "reason": "热电联产+大连国资+资产注入预期",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电力板块延续强势 大连热电、华电辽能2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560947"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后电力板块持续走高，闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561150"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力、电网股集体走强，华电辽能、闽东电力、大连热电、新特电气等十余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "同花顺",
+     "text": "热电联产+大连国资+资产注入预期",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“久不分红”概念（+0.19%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：A股三大指数收涨 乘用车、电网设备与电力板块涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954645620.html"
+    }
+   ],
+   "ths_reason": "热电联产+大连国资+资产注入预期",
+   "written_by": "规则"
+  },
+  {
+   "code": "000409",
+   "name": "云鼎科技",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "IT服务Ⅱ",
+   "stat": "2天2板",
+   "reason": "DeepSeek概念+华为昇腾+智能矿山（公司提示：不存在关于公司的应披露而未披露的重大…）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000409/AN202612141832698078.html"
+    },
+    {
+     "kind": "公司",
+     "text": "云鼎科技：不存在关于公司的应披露而未披露的重大事项",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682859302.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘华为算力概念震荡走强，恒为科技、神州数码、云鼎科技、浙大网新涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560938"
+    },
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念延续强势，浙大网新一字涨停加速晋级3连板，九安医疗、航锦科技、杭钢股份、云鼎科技、康力源纷纷晋级2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "DeepSeek概念+华为昇腾+智能矿山",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“近期解禁”概念（+0.53%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "DeepSeek概念+华为昇腾+智能矿山",
+   "written_by": "规则"
+  },
+  {
+   "code": "301287",
+   "name": "康力源",
+   "boards": 2,
+   "first_time": "0931",
+   "industry": "文娱用品",
+   "stat": "2天2板",
+   "reason": "健身器材+解禁抛压消除+DeepSeek概念",
+   "confidence": "中",
+   "themes": [
+    "人工智能"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念延续强势，浙大网新一字涨停加速晋级3连板，九安医疗、航锦科技、杭钢股份、云鼎科技、康力源纷纷晋级2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "健身器材+解禁抛压消除+DeepSeek概念",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“跨境电商”概念（+0.26%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "健身器材+解禁抛压消除+DeepSeek概念",
+   "written_by": "规则"
+  },
+  {
+   "code": "001230",
+   "name": "劲旅环境",
+   "boards": 2,
+   "first_time": "0932",
+   "industry": "环境治理",
+   "stat": "2天2板",
+   "reason": "无人环卫+环卫装备+机器人",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念股走强，华新精科缩量加速晋级4连板，劲旅环境2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "无人环卫+环卫装备+机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“破发股”概念（+0.68%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "无人环卫+环卫装备+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "600396",
+   "name": "华电辽能",
+   "boards": 2,
+   "first_time": "0946",
+   "industry": "电力",
+   "stat": "2天2板",
+   "reason": "电力+央企改革+绿电",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电力板块延续强势 大连热电、华电辽能2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560947"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后电力板块持续走高，闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561150"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力、电网股集体走强，华电辽能、闽东电力、大连热电、新特电气等十余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "同花顺",
+     "text": "电力+央企改革+绿电",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股东户数减少”概念（+0.56%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：A股三大指数收涨 乘用车、电网设备与电力板块涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954645620.html"
+    }
+   ],
+   "ths_reason": "电力+央企改革+绿电",
+   "written_by": "规则"
+  },
+  {
+   "code": "605011",
+   "name": "杭州热电",
+   "boards": 2,
+   "first_time": "1003",
+   "industry": "电力",
+   "stat": "2天2板",
+   "reason": "热电联产+集中供热+国企改革",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "午后电力板块持续走高，闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561150"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘电力板块延续上周强势，大连热电、华电辽能走出2连板，廊坊发展、杭州热电、华光环能、豫能控股、华电能源跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560947"
+    },
+    {
+     "kind": "同花顺",
+     "text": "热电联产+集中供热+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：A股三大指数收涨 乘用车、电网设备与电力板块涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954645620.html"
+    }
+   ],
+   "ths_reason": "热电联产+集中供热+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "003039",
+   "name": "顺控发展",
+   "boards": 2,
+   "first_time": "1108",
+   "industry": "环境治理",
+   "stat": "2天2板",
+   "reason": "水务+固废处理+佛山国资",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "水务+固废处理+佛山国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“乡村振兴”概念（+0.58%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "水务+固废处理+佛山国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "001259",
+   "name": "利仁科技",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "小家电",
+   "stat": "1天1板",
+   "reason": "控股股东股份转让+厨房小家电+三季报增长",
+   "confidence": "高",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于控股股东、实际控制人拟协议转让公司部分股份进展暨取得深圳证券交易所确认书的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001259&announcementId=1225721941&orgId=gfbj0838907&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "同花顺",
+     "text": "控股股东股份转让+厨房小家电+三季报增长",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“风险提示”概念（+0.22%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "控股股东股份转让+厨房小家电+三季报增长",
+   "written_by": "规则"
+  },
+  {
+   "code": "002364",
+   "name": "中恒电气",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "其他电源",
+   "stat": "1天1板",
+   "reason": "深证成指调入+数据中心电源+800V直流",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "数据中心电源概念盘初活跃 中恒电气一字涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560927"
+    },
+    {
+     "kind": "盘面",
+     "text": "电网设备望变电气3连板，中恒电气、新特电气涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "盘面",
+     "text": "电网设备望变电气3连板，中恒电气、四方股份、新特电气涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561067"
+    },
+    {
+     "kind": "同花顺",
+     "text": "深证成指调入+数据中心电源+800V直流",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“百度概念”（+0.23%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "深证成指调入+数据中心电源+800V直流",
+   "written_by": "规则"
+  },
+  {
+   "code": "603667",
+   "name": "五洲新春",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "人形机器人+丝杠+机器人专用轴承",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股人形机器人板块高开，征和工业涨停，同星科技涨超10%，德尔股份、五洲新春、国茂股份、传智教育、亿嘉和跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214092730434800"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念盘中持续走高，精锻科技、浙江荣泰、华培动力涨停，此前五洲新春、华新精科、嘉立创涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560984"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念反复活跃，五洲新春、国茂股份、道恩股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+丝杠+机器人专用轴承",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“社保新进”概念（+0.74%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "人形机器人+丝杠+机器人专用轴承",
+   "written_by": "规则"
+  },
+  {
+   "code": "603915",
+   "name": "国茂股份",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "人形机器人+谐波减速器+精密减速器",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股人形机器人板块高开，征和工业涨停，同星科技涨超10%，德尔股份、五洲新春、国茂股份、传智教育、亿嘉和跟涨",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214092730434800"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念反复活跃，五洲新春、国茂股份、道恩股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念表现活跃，五洲新春、国茂股份、精锻科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+谐波减速器+精密减速器",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "人形机器人+谐波减速器+精密减速器",
+   "written_by": "规则"
+  },
+  {
+   "code": "600376",
+   "name": "首开股份",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "房地产开",
+   "stat": "1天1板",
+   "reason": "公司债融资+房地产开发+间接持股宇树+北京国资",
+   "confidence": "中",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股房地产板块短线拉升，首开股份涨停，光明地产、合肥城建、上海临港、大悦城、世联行等纷纷走高",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214093330046800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "公司债融资+房地产开发+间接持股宇树+北京国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“基金增仓”概念（+0.68%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "公司债融资+房地产开发+间接持股宇树+北京国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "001232",
+   "name": "嘉立创",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "元件",
+   "stat": "1天1板",
+   "reason": "PCB+高多层板+人形机器人+次新股",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "消费电子"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念盘中持续走高，精锻科技、浙江荣泰、华培动力涨停，此前五洲新春、华新精科、嘉立创涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560984"
+    },
+    {
+     "kind": "同花顺",
+     "text": "PCB+高多层板+人形机器人+次新股",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“商业航天”概念（+0.55%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "PCB+高多层板+人形机器人+次新股",
+   "written_by": "规则"
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "专用设备",
+   "stat": "8天4板",
+   "reason": "核能装备+核氢储装备+机器人+甘肃国资",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "核能装备+核氢储装备+机器人+甘肃国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“核污染防治”概念（+0.54%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "核能装备+核氢储装备+机器人+甘肃国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "605099",
+   "name": "共创草坪",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "人造草坪+足球概念+体育产业",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "人造草坪+足球概念+体育产业",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“文娱消费”概念（+0.28%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "人造草坪+足球概念+体育产业",
+   "written_by": "规则"
+  },
+  {
+   "code": "601633",
+   "name": "长城汽车",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "乘用车",
+   "stat": "1天1板",
+   "reason": "海外补贴+回购注销+新能源车",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股汽车整车板块走高，长城汽车涨停，江铃汽车、江淮汽车、长安汽车、比亚迪、北汽蓝谷等纷纷走高",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261214093844726800"
+    },
+    {
+     "kind": "公司",
+     "text": "瑞银：维持长城汽车“买入”评级 目标价11港元",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561387"
+    },
+    {
+     "kind": "盘面",
+     "text": "汽车整车板块拉升，长城汽车",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "盘面",
+     "text": "汽车股领涨，长城汽车涨超12%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103480850.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海外补贴+回购注销+新能源车",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“车联网(车路云)”概念（+0.35%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：法拉第未来：计划整体出售整车业务和相关资产 正式退出整车制造业务",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560862"
+    }
+   ],
+   "ths_reason": "海外补贴+回购注销+新能源车",
+   "written_by": "规则"
+  },
+  {
+   "code": "001201",
+   "name": "东瑞股份",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "养殖业",
+   "stat": "1天1板",
+   "reason": "生猪养殖+供港配额+降本增效",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "猪肉板块持续走高，东瑞股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682833137.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "生猪养殖+供港配额+降本增效",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“趋势股”概念（+0.45%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "农业：农业农村部：抓实农业基础研究、关键核心技术攻关和技术集成推广，多措并举提升农业综",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560483"
+    }
+   ],
+   "ths_reason": "生猪养殖+供港配额+降本增效",
+   "written_by": "规则"
+  },
+  {
+   "code": "600576",
+   "name": "祥源文旅",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "旅游及景",
+   "stat": "1天1板",
+   "reason": "冰雪旅游+低空文旅+旅游景区",
+   "confidence": "中",
+   "themes": [
+    "低空经济",
+    "文旅"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股旅游板块再度拉升，峨眉山A4连板，祥源文旅涨停，西安饮食此前6连板，桂林旅游、西域旅游、三峡旅游跟涨",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214587"
+    },
+    {
+     "kind": "盘面",
+     "text": "桂林旅游涨超9%，此前祥源文旅、西安饮食涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560968"
+    },
+    {
+     "kind": "盘面",
+     "text": "峨眉山A、祥源文旅触及涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-14/doc-inkeahet4694731.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "冰雪旅游+低空文旅+旅游景区",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“影视概念”（+0.25%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "冰雪旅游+低空文旅+旅游景区",
+   "written_by": "规则"
+  },
+  {
+   "code": "002010",
+   "name": "传化智联",
+   "boards": 1,
+   "first_time": "0940",
+   "industry": "物流",
+   "stat": "1天1板",
+   "reason": "物流+AI+机器人",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "机器人",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "物流+AI+机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“蚂蚁金服概念”（+0.52%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "物流+AI+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "300977",
+   "name": "深圳瑞捷",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "工程咨询",
+   "stat": "1天1板",
+   "reason": "收购升达康+AI PCB+华为客户",
+   "confidence": "中",
+   "themes": [
+    "人工智能"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "AI语料概念走强，深圳瑞捷涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-14/doc-inkeahen4051537.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "收购升达康+AI PCB+华为客户",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“PCB”概念（+0.26%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "收购升达康+AI PCB+华为客户",
+   "written_by": "规则"
+  },
+  {
+   "code": "000533",
+   "name": "顺钠股份",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "干式变压器+数据中心配电+股份回购",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电网设备板块再度拉升，顺钠股份涨停，新特电气、四方股份、望变电气此前封板，杭州柯林、双杰电气涨超10%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214601"
+    },
+    {
+     "kind": "盘面",
+     "text": "电网设备概念表现活跃，四方股份触及涨停，新特电气、金盘科技、西典新能、顺钠股份跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560945"
+    },
+    {
+     "kind": "盘面",
+     "text": "电网设备板块短线拉升，顺钠股份、四方股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682833415.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "干式变压器+数据中心配电+股份回购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“参股保险”概念（+0.65%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "干式变压器+数据中心配电+股份回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "000572",
+   "name": "海马汽车",
+   "boards": 1,
+   "first_time": "0951",
+   "industry": "乘用车",
+   "stat": "1天1板",
+   "reason": "汽车整车+氢能汽车+海南自贸港",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "汽车整车板块再度拉升 海马汽车直线涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954500651.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "汽车整车板块拉升，长城汽车，海马汽车涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "盘面",
+     "text": "汽车整车板块震荡拉升，长城汽车、海马汽车双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "同花顺",
+     "text": "汽车整车+氢能汽车+海南自贸港",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“海南自贸”概念（+0.64%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：法拉第未来：计划整体出售整车业务和相关资产 正式退出整车制造业务",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560862"
+    }
+   ],
+   "ths_reason": "汽车整车+氢能汽车+海南自贸港",
+   "written_by": "规则"
+  },
+  {
+   "code": "603595",
+   "name": "东尼电子",
+   "boards": 1,
+   "first_time": "0953",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "碳化硅衬底+消费电子+摘帽",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "消费电子板块短线拉升，东尼电子涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682834014.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "碳化硅衬底+消费电子+摘帽",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“无线耳机”概念（+0.33%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "碳化硅衬底+消费电子+摘帽",
+   "written_by": "规则"
+  },
+  {
+   "code": "600475",
+   "name": "华光环能",
+   "boards": 1,
+   "first_time": "0954",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "算力+氢能+微电网+无锡国资",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "电力",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘电力板块延续上周强势，大连热电、华电辽能走出2连板，廊坊发展、杭州热电、华光环能、豫能控股、华电能源跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560947"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力板块走强，大连热电、华电辽能、杭州热电2连板，华光环能、金开新能、豫能控股、华电能源、闽东电力涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力+氢能+微电网+无锡国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“保险重仓”概念（+0.79%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力+氢能+微电网+无锡国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "boards": 1,
+   "first_time": "1000",
+   "industry": "农产品加",
+   "stat": "1天1板",
+   "reason": "海洋养殖+大健康+董事会换届+“羊”字辈（公司提示：股票交易异常波动暨风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002086&announcementId=1225719120&orgId=9900001344&announcementTime=2026-12-11"
+    },
+    {
+     "kind": "公司",
+     "text": "水产概念震荡反弹 东方海洋触及涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954507324.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "五洲新春、天孚通信、东方海洋主力资金净流入居前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-14/doc-inkeasum3000766.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "天孚通信、五洲新春、东方海洋主力资金净流入居前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-14/doc-inkeahei1773059.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海洋养殖+大健康+董事会换届+“羊”字辈",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“食品安全”概念（+0.83%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "海洋养殖+大健康+董事会换届+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "600821",
+   "name": "金开新能",
+   "boards": 1,
+   "first_time": "1000",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "算力租赁+回购注销+天津国资",
+   "confidence": "高",
+   "themes": [
+    "算力",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：关于间接控股股东变更部分承诺事项履行期限的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600821&announcementId=1225720268&orgId=gssh0600821&announcementTime=2026-12-12"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力板块走强，大连热电、华电辽能、杭州热电2连板，华光环能、金开新能、豫能控股、华电能源、闽东电力涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力板块走强，大连热电、华电辽能、杭州热电2连板，华光环能、金开新能、豫能控股、华电能源涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561067"
+    },
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+回购注销+天津国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“滨海新区”概念（+1.88%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力租赁+回购注销+天津国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "001896",
+   "name": "豫能控股",
+   "boards": 1,
+   "first_time": "1002",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "电力+算力+抽水蓄能",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "午间涨跌停股分析：46只涨停股、12只跌停股，水电概念活跃，豫能控股、西昌电力涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954560671.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后电力板块持续走高，闽东电力封涨停，此前大连热电、杭州热电、华电辽能、豫能控股等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561150"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘电力板块延续上周强势，大连热电、华电辽能走出2连板，廊坊发展、杭州热电、华光环能、豫能控股、华电能源跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560947"
+    },
+    {
+     "kind": "同花顺",
+     "text": "电力+算力+抽水蓄能",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“抽水蓄能”概念（+2.07%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "电力+算力+抽水蓄能",
+   "written_by": "规则"
+  },
+  {
+   "code": "301120",
+   "name": "新特电气",
+   "boards": 1,
+   "first_time": "1003",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "固态变压器+数据中心+电网设备",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电网设备板块再度拉升，顺钠股份涨停，新特电气、四方股份、望变电气此前封板，杭州柯林、双杰电气涨超10%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214601"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力、电网股集体走强，华电辽能、闽东电力、大连热电、新特电气等十余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "盘面",
+     "text": "电网设备概念表现活跃，四方股份触及涨停，新特电气、金盘科技、西典新能、顺钠股份跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560945"
+    },
+    {
+     "kind": "同花顺",
+     "text": "固态变压器+数据中心+电网设备",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“柔性直流输电”概念（+2.35%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "固态变压器+数据中心+电网设备",
+   "written_by": "规则"
+  },
+  {
+   "code": "002248",
+   "name": "华东数控",
+   "boards": 1,
+   "first_time": "1016",
+   "industry": "通用设备",
+   "stat": "3天2板",
+   "reason": "工业母机+半导体设备+高精度磨床",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "工业母机+半导体设备+高精度磨床",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“工业母机”概念（+0.59%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560409"
+    }
+   ],
+   "ths_reason": "工业母机+半导体设备+高精度磨床",
+   "written_by": "规则"
+  },
+  {
+   "code": "600726",
+   "name": "华电能源",
+   "boards": 1,
+   "first_time": "1017",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "热电联产+煤炭+新能源转型+央企",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "煤炭"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "本周两融余额增幅最大：华电能源两融余额：0.42亿元，余额增幅：177.52%，融资买入额：0.39亿元，融券卖出量：3…",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘电力板块延续上周强势，大连热电、华电辽能走出2连板，廊坊发展、杭州热电、华光环能、豫能控股、华电能源跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560947"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力板块走强，大连热电、华电辽能、杭州热电2连板，华光环能、金开新能、豫能控股、华电能源、闽东电力涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "同花顺",
+     "text": "热电联产+煤炭+新能源转型+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“AB股”概念（+0.97%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：A股三大指数收涨 乘用车、电网设备与电力板块涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954645620.html"
+    }
+   ],
+   "ths_reason": "热电联产+煤炭+新能源转型+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "300258",
+   "name": "精锻科技",
+   "boards": 1,
+   "first_time": "1024",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人零部件+北美客户+精锻齿轮",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "人形机器人概念持续走高 精锻科技等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560984"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念表现活跃，五洲新春、国茂股份、精锻科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "盘面",
+     "text": "减速器板块拉升，国茂股份、五洲新春、浙江荣泰、精锻科技涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261214/c682835375.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人零部件+北美客户+精锻齿轮",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“农机”概念（+1.44%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "机器人零部件+北美客户+精锻齿轮",
+   "written_by": "规则"
+  },
+  {
+   "code": "605068",
+   "name": "明新旭腾",
+   "boards": 1,
+   "first_time": "1030",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人柔性材料+汽车内饰+明新转债",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人柔性材料+汽车内饰+明新转债",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“减持计划”概念（+0.79%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "机器人柔性材料+汽车内饰+明新转债",
+   "written_by": "规则"
+  },
+  {
+   "code": "600223",
+   "name": "福瑞达",
+   "boards": 1,
+   "first_time": "1047",
+   "industry": "化妆品",
+   "stat": "1天1板",
+   "reason": "化妆品+重组胶原蛋白+合成生物",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "化妆品+重组胶原蛋白+合成生物",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“零售概念”（+0.61%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "化妆品+重组胶原蛋白+合成生物",
+   "written_by": "规则"
+  },
+  {
+   "code": "603307",
+   "name": "扬州金泉",
+   "boards": 1,
+   "first_time": "1055",
+   "industry": "服装家纺",
+   "stat": "1天1板",
+   "reason": "户外用品+体育产业+外销",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "户外用品+体育产业+外销",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“即将解禁”概念（+0.20%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "户外用品+体育产业+外销",
+   "written_by": "规则"
+  },
+  {
+   "code": "002467",
+   "name": "二六三",
+   "boards": 1,
+   "first_time": "1100",
+   "industry": "通信服务",
+   "stat": "5天4板",
+   "reason": "网络安全+海缆+数据中心（公司提示：关于公司股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002467&announcementId=1225719099&orgId=9900014250&announcementTime=2026-12-11"
+    },
+    {
+     "kind": "公司",
+     "text": "12月14日涨停复盘：51只股涨停 二六三5天4板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954735314.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "虚拟人概念股二六三5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561337"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+海缆+数据中心",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“虚拟现实”概念（+0.08%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+海缆+数据中心",
+   "written_by": "规则"
+  },
+  {
+   "code": "600173",
+   "name": "卧龙新能",
+   "boards": 1,
+   "first_time": "1302",
+   "industry": "房地产开",
+   "stat": "5天3板",
+   "reason": "风光储氢+储能并网+氢能+机器人概念",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "叠加电力属性的卧龙新能5天3板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561371"
+    },
+    {
+     "kind": "同花顺",
+     "text": "风光储氢+储能并网+氢能+机器人概念",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“游戏概念”（+0.46%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "风光储氢+储能并网+氢能+机器人概念",
+   "written_by": "规则"
+  },
+  {
+   "code": "002838",
+   "name": "道恩股份",
+   "boards": 1,
+   "first_time": "1308",
+   "industry": "塑料",
+   "stat": "1天1板",
+   "reason": "机器人材料+DVA产业化+资产出售",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念反复活跃，五洲新春、国茂股份、道恩股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人材料+DVA产业化+资产出售",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“新材料”概念（+0.70%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：贾跃亭：不再造车了 专注于具身机器人",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954492044.html"
+    }
+   ],
+   "ths_reason": "机器人材料+DVA产业化+资产出售",
+   "written_by": "规则"
+  },
+  {
+   "code": "000993",
+   "name": "闽东电力",
+   "boards": 1,
+   "first_time": "1312",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "水电+绿电交易+福建国资",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电力板块持续走高 闽东电力等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561150"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力、电网股集体走强，华电辽能、闽东电力、大连热电、新特电气等十余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3214693"
+    },
+    {
+     "kind": "盘面",
+     "text": "电力板块走强，大连热电、华电辽能、杭州热电2连板，华光环能、金开新能、豫能控股、华电能源、闽东电力涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2561306"
+    },
+    {
+     "kind": "同花顺",
+     "text": "水电+绿电交易+福建国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股东户数增加”概念（+0.61%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：A股三大指数收涨 乘用车、电网设备与电力板块涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612143954645620.html"
+    }
+   ],
+   "ths_reason": "水电+绿电交易+福建国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002992",
+   "name": "宝明科技",
+   "boards": 1,
+   "first_time": "1356",
+   "industry": "光学光电",
+   "stat": "1天1板",
+   "reason": "复合铜箔+铜箔订单提升+HVLP5送样+固态电池",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "复合铜箔+铜箔订单提升+HVLP5送样+固态电池",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“AI眼镜”概念（+0.27%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "复合铜箔+铜箔订单提升+HVLP5送样+固态电池",
+   "written_by": "规则"
+  },
+  {
+   "code": "001212",
+   "name": "中旗新材",
+   "boards": 1,
+   "first_time": "1418",
+   "industry": "装修建材",
+   "stat": "4天2板",
+   "reason": "半导体材料+高纯石英砂+先进封装",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "半导体材料+高纯石英砂+先进封装",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股权转让”概念（+0.78%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华为轮值董事长徐直军：2026年昇腾发货量突破百万 未来5年昇腾有望取得10倍增",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2560409"
+    }
+   ],
+   "ths_reason": "半导体材料+高纯石英砂+先进封装",
+   "written_by": "规则"
+  },
+  {
+   "code": "603448",
+   "name": "天博智能",
+   "boards": 1,
+   "first_time": "1425",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人+六维力传感器+液冷+次新股",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人+六维力传感器+液冷+次新股",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“液冷服务器”概念（+0.83%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人+六维力传感器+液冷+次新股",
+   "written_by": "规则"
+  },
+  {
+   "code": "603158",
+   "name": "腾龙股份",
+   "boards": 1,
+   "first_time": "1444",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "液冷收购+汽车热管理+数据中心液冷",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "液冷收购+汽车热管理+数据中心液冷",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“汽车电子”概念（+0.62%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "液冷收购+汽车热管理+数据中心液冷",
+   "written_by": "规则"
+  }
+ ]
+}
