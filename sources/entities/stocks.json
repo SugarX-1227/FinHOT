@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14T17:34:15+08:00",
+"updated": "2026-12-15T12:05:20+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -13101,7 +13101,7 @@
 },
 {
 "code": "002305",
-"name": "*ST南置",
+"name": "ST南置",
 "exchange": "SZ",
 "org_id": "9900008690",
 "pinyin": "stnz",
@@ -43448,6 +43448,20 @@
 "aliases": []
 },
 {
+"code": "301698",
+"name": "宇隆科技",
+"exchange": "SZ",
+"org_id": "9900057488",
+"pinyin": "ylkj",
+"industry": "",
+"former": [],
+"st": false,
+"status": "listed",
+"hk": "",
+"us": "",
+"aliases": []
+},
+{
 "code": "301699",
 "name": "洛轴股份",
 "exchange": "SZ",
@@ -71301,13 +71315,15 @@
 },
 {
 "code": "688130",
-"name": "晶华微",
+"name": "*ST晶华",
 "exchange": "SH",
 "org_id": "9900048061",
-"pinyin": "jhw",
+"pinyin": "stjh",
 "industry": "半导体",
-"former": [],
-"st": false,
+"former": [
+"晶华微"
+],
+"st": true,
 "status": "listed",
 "hk": "",
 "us": "",
@@ -84398,6 +84414,20 @@
 "org_id": "9900046762",
 "pinyin": "jlgf",
 "industry": "饮料乳品",
+"former": [],
+"st": false,
+"status": "listed",
+"hk": "",
+"us": "",
+"aliases": []
+},
+{
+"code": "920316",
+"name": "鑫巨宏",
+"exchange": "BJ",
+"org_id": "gfbj0874885",
+"pinyin": "xjh",
+"industry": "",
 "former": [],
 "st": false,
 "status": "listed",
