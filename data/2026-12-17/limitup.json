@@ -1,0 +1,1041 @@
+{
+ "trade_date": "2026-12-17",
+ "coverage": 100.0,
+ "announced": 6,
+ "stocks": [
+  {
+   "code": "600376",
+   "name": "首开股份",
+   "boards": 4,
+   "first_time": "0925",
+   "industry": "房地产开",
+   "stat": "4天4板",
+   "reason": "人形机器人+间接持股宇树+北京国资（公司提示：股票交易风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600376&announcementId=1225730173&orgId=gssh0600376&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：首开股份股票交易风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600376/AN202612161832792471.html"
+    },
+    {
+     "kind": "公司",
+     "text": "首开股份涨停走出4连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103494292.html"
+    },
+    {
+     "kind": "公司",
+     "text": "人形机器人概念反复活跃 首开股份3连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2563320"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念股首开股份（3板）竞价涨停、铁流股份（2板）高开5.02%、广宇集团（2板）低开7.22%、兆威机电（2板）高开1.03%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564447"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念延续强势，秦安股份、北特科技双双涨停，首开股份4连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564456"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+间接持股宇树+北京国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“高市净率”概念（+0.16%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "人形机器人+间接持股宇树+北京国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "600877",
+   "name": "电科芯片",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "半导体",
+   "stat": "3天3板",
+   "reason": "硅基模拟芯片+卫星通信+北斗导航+中电科（公司提示：中电科芯片技术股份有限公司关于股票交…）",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "通信",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：中电科芯片技术股份有限公司关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600877&announcementId=1225730533&orgId=gssh0600877&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "公司",
+     "text": "半导体板块高开 电科芯片3连板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612173957566176.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "商业航天概念股电科芯片（2板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564447"
+    },
+    {
+     "kind": "盘面",
+     "text": "半导体电科芯片2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2563653"
+    },
+    {
+     "kind": "同花顺",
+     "text": "硅基模拟芯片+卫星通信+北斗导航+中电科",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股东户数减少”概念（+0.14%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "硅基模拟芯片+卫星通信+北斗导航+中电科",
+   "written_by": "规则"
+  },
+  {
+   "code": "000586",
+   "name": "汇源通信",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "通信设备",
+   "stat": "2天2板",
+   "reason": "光通信+电力光缆+在线监测",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "光通信+电力光缆+在线监测",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“连续亏损”概念（+0.06%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：美光：与苹果将共同为苹果5G调制解调器开发内存解决方案",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216301"
+    }
+   ],
+   "ths_reason": "光通信+电力光缆+在线监测",
+   "written_by": "规则"
+  },
+  {
+   "code": "601777",
+   "name": "千里科技",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "乘用车",
+   "stat": "2天2板",
+   "reason": "智能驾驶+主驾无人路测+政府补助",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "千里科技：获得政府补助1000万元",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103493803.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "智能驾驶+主驾无人路测+政府补助",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“题材股”概念（+0.09%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：特斯拉股价自一年前创下历史新高以来重挫25%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216305"
+    }
+   ],
+   "ths_reason": "智能驾驶+主驾无人路测+政府补助",
+   "written_by": "规则"
+  },
+  {
+   "code": "300608",
+   "name": "思特奇",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "2天2板",
+   "reason": "AI及物联网+算力调度+AI大模型",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "思特奇等成立科技新公司，含AI及物联网业务",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4384680.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI及物联网+算力调度+AI大模型",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“互联网金融”概念（+0.06%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI及物联网+算力调度+AI大模型",
+   "written_by": "规则"
+  },
+  {
+   "code": "002045",
+   "name": "国光电器",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "消费电子",
+   "stat": "8天4板",
+   "reason": "AI眼镜+端侧AI+股权激励",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "消费电子板块延续强势 国光电器8天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564453"
+    },
+    {
+     "kind": "公司",
+     "text": "消费电子板块短线拉升，国光电器、惠威科技涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261217/c682974313.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "端侧AI概念股国光电器（4天2板）高开4.22%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564447"
+    },
+    {
+     "kind": "盘面",
+     "text": "端侧AI国光电器4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2563653"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI眼镜+端侧AI+股权激励",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“破增发价股”概念（+0.13%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI眼镜+端侧AI+股权激励",
+   "written_by": "规则"
+  },
+  {
+   "code": "000546",
+   "name": "金圆股份",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "环境治理",
+   "stat": "2天2板",
+   "reason": "盐湖提锂+锂矿布局+固废资源化",
+   "confidence": "中",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "锂矿概念反复活跃 金圆股份2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564452"
+    },
+    {
+     "kind": "公司",
+     "text": "金圆股份涨停，走出2连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103494349.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "锂电池板块走强，金圆股份、永杉锂业、华控赛格涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2563653"
+    },
+    {
+     "kind": "同花顺",
+     "text": "盐湖提锂+锂矿布局+固废资源化",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“金属回收”概念（+0.05%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "盐湖提锂+锂矿布局+固废资源化",
+   "written_by": "规则"
+  },
+  {
+   "code": "603728",
+   "name": "鸣志电器",
+   "boards": 2,
+   "first_time": "0932",
+   "industry": "电机Ⅱ",
+   "stat": "2天2板",
+   "reason": "人形机器人+空心杯电机+运动控制",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "人形机器人板块快速拉升 北特科技、鸣志电器涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4384704.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人板块直线拉升，北特科技涨停，广和通涨超10%，鸣志电器、艾芬达、爱仕达、沐曦股份、力星股份跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612173957575022.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人首开股份3连板，广宇集团2连板，鸣志电器、天奇股份、龙溪股份、维宏股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2563653"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+空心杯电机+运动控制",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“参股新三板”概念（+0.11%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "人形机器人+空心杯电机+运动控制",
+   "written_by": "规则"
+  },
+  {
+   "code": "000818",
+   "name": "航锦科技",
+   "boards": 2,
+   "first_time": "0946",
+   "industry": "化学原料",
+   "stat": "5天4板",
+   "reason": "算力租赁走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000818&announcementId=1225724245&orgId=gssz0000818&announcementTime=2026-12-15"
+    },
+    {
+     "kind": "盘面",
+     "text": "算力租赁概念股航锦科技（4天3板）高开4.06%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564447"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“环氧丙烷”概念（+0.12%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603758",
+   "name": "秦安股份",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车零部件+真空镀膜+汽车零部件ETF七连涨",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "人形机器人概念延续强势 秦安股份、北特科技双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564456"
+    },
+    {
+     "kind": "同花顺",
+     "text": "汽车零部件+真空镀膜+汽车零部件ETF七连涨",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“外资背景”概念（+0.77%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：特斯拉股价自一年前创下历史新高以来重挫25%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216305"
+    }
+   ],
+   "ths_reason": "汽车零部件+真空镀膜+汽车零部件ETF七连涨",
+   "written_by": "规则"
+  },
+  {
+   "code": "603009",
+   "name": "北特科技",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "人形机器人+丝杠+昆山基地投产",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "人形机器人板块直线拉升 北特科技涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612173957575022.html"
+    },
+    {
+     "kind": "公司",
+     "text": "人形机器人概念延续强势 秦安股份、北特科技双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564456"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+丝杠+昆山基地投产",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“趋势股”概念（+0.34%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "人形机器人+丝杠+昆山基地投产",
+   "written_by": "规则"
+  },
+  {
+   "code": "002888",
+   "name": "惠威科技",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "华为HiPlay+星闪+智能音箱",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "消费电子板块短线拉升，国光电器、惠威科技涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261217/c682974313.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘消费电子板块延续昨日强势，国光电器走出8天4板，天键股份、慧为智能涨超10%，惠威科技、美格智能、瀛通通讯、格林精密等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564453"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为HiPlay+星闪+智能音箱",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费电子：头显需求枯竭后，苹果缩减Vision Pro销售规模，员工说“就像一款死掉的产品",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216402"
+    }
+   ],
+   "ths_reason": "华为HiPlay+星闪+智能音箱",
+   "written_by": "规则"
+  },
+  {
+   "code": "001208",
+   "name": "华菱线缆",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "拟收购鑫诠脑+特种柔性电路+人形机器人",
+   "confidence": "高",
+   "themes": [
+    "机器人",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：湖南华菱线缆股份有限公司关于拟投资特种柔性集成电子电路项目暨签署《落地协议》和《意向性协议》并设立控股子公司的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001208&announcementId=1225730640&orgId=9900023198&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "公司",
+     "text": "华菱线缆：拟投资特种柔性集成电子电路项目并收购FPC公司鑫诠脑控制权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564006"
+    },
+    {
+     "kind": "公司",
+     "text": "华菱线缆：拟投资特种柔性集成电子电路项目并收购鑫诠脑控制权",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103493716.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "拟收购鑫诠脑+特种柔性电路+人形机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“雅下水电概念”（+0.02%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "拟收购鑫诠脑+特种柔性电路+人形机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "603266",
+   "name": "天龙股份",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "人形机器人+4D毫米波雷达+汽车零部件",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+4D毫米波雷达+汽车零部件",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“IGBT概念”（+0.33%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "人形机器人+4D毫米波雷达+汽车零部件",
+   "written_by": "规则"
+  },
+  {
+   "code": "603516",
+   "name": "淳中科技",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "音视频处理ASIC芯片+显控系统+拟控股华腾清创",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "液冷服务器概念震荡走高 淳中科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564467"
+    },
+    {
+     "kind": "同花顺",
+     "text": "音视频处理ASIC芯片+显控系统+拟控股华腾清创",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“超清视频”概念（+0.77%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "音视频处理ASIC芯片+显控系统+拟控股华腾清创",
+   "written_by": "规则"
+  },
+  {
+   "code": "002881",
+   "name": "美格智能",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "端侧AI+人形机器人+高算力模组",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "消费电子"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘消费电子板块延续昨日强势，国光电器走出8天4板，天键股份、慧为智能涨超10%，惠威科技、美格智能、瀛通通讯、格林精密等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564453"
+    },
+    {
+     "kind": "盘面",
+     "text": "美格智能、正海磁材、鹿山新材跟涨",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4384704.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "端侧AI+人形机器人+高算力模组",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“回购计划”概念（+0.40%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "端侧AI+人形机器人+高算力模组",
+   "written_by": "规则"
+  },
+  {
+   "code": "301383",
+   "name": "天键股份",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "AI眼镜+智能戒指+声学ODM",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "​智能穿戴概念持续走强，天键股份20%涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4384714.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘消费电子板块延续昨日强势，国光电器走出8天4板，天键股份、慧为智能涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564453"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费电子板块短线拉升，国光电器、惠威科技涨停，天键股份、慧为智能涨超10%",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261217/c682974313.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI眼镜+智能戒指+声学ODM",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“近期解禁”概念（+0.71%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI眼镜+智能戒指+声学ODM",
+   "written_by": "规则"
+  },
+  {
+   "code": "300638",
+   "name": "广和通",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人板块直线拉升，北特科技涨停，广和通涨超10%",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612173957575022.html"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“智能电网”概念（+0.26%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002369",
+   "name": "卓翼科技",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "智能穿戴走强",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于全资子公司银行账户部分资金解除冻结的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002369&announcementId=1225728052&orgId=9900011030&announcementTime=2026-12-16"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：关于全资子公司银行账户部分资金解除冻结的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002369/AN202612151832743122.html"
+    },
+    {
+     "kind": "公司",
+     "text": "卓翼科技：公司及子公司起诉河源高新区管委会追讨租金补贴4891.15万元",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261215/c682909161.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "智能穿戴概念持续走强，天键股份20%涨停，卓翼科技涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4384714.html"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股权分散”概念（+0.17%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费电子：头显需求枯竭后，苹果缩减Vision Pro销售规模，员工说“就像一款死掉的产品",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216402"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002969",
+   "name": "嘉美包装",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "控制权变更概念领涨",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "包装印刷概念短线拉升，嘉美包装涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-17/doc-inkekxiu6617806.shtml"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“控制权变更”概念（+0.14%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603578",
+   "name": "三星新材",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "家电零部",
+   "stat": "1天1板",
+   "reason": "定增破发概念领涨",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "板块",
+     "text": "领涨“定增破发”概念（+0.60%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：消费电子板块延续强势 国光电器8天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564453"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "920876",
+   "name": "慧为智能",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "消费电子走强",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘消费电子板块延续昨日强势，国光电器走出8天4板，天键股份、慧为智能涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2564453"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费电子板块短线拉升，国光电器、惠威科技涨停，天键股份、慧为智能涨超10%",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261217/c682974313.shtml"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“跨境电商”概念（+0.48%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费电子：头显需求枯竭后，苹果缩减Vision Pro销售规模，员工说“就像一款死掉的产品",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216402"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002426",
+   "name": "胜利精密",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "智能穿戴走强",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "智能穿戴概念持续走强，天键股份20%涨停，卓翼科技涨停，胜利精密、炬芯科技、恒玄科技、乐鑫科技等跟涨",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4384714.html"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“股东户数增加”概念（+0.03%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费电子：头显需求枯竭后，苹果缩减Vision Pro销售规模，员工说“就像一款死掉的产品",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3216402"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603893",
+   "name": "瑞芯微",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "福建自贸区概念领涨",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "板块",
+     "text": "领涨“福建自贸区”概念（+0.27%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002432",
+   "name": "九安医疗",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "医疗器械",
+   "stat": "5天3板",
+   "reason": "DeepSeek走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002432&announcementId=1225724917&orgId=9900012876&announcementTime=2026-12-15"
+    },
+    {
+     "kind": "公司",
+     "text": "医疗设备板块短线拉升，九安医疗涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261217/c682974957.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "DeepSeek概念股九安医疗（2板）平开、杭钢股份（2板）高开0.31%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2562166"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“低市盈率”概念（+0.17%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
