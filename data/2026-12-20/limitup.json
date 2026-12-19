@@ -1,0 +1,1781 @@
+{
+ "trade_date": "2026-12-18",
+ "coverage": 100.0,
+ "announced": 15,
+ "stocks": [
+  {
+   "code": "002045",
+   "name": "国光电器",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "消费电子",
+   "stat": "9天5板",
+   "reason": "AI智能硬件+端侧AI+股权激励（公司提示：关于股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002045&announcementId=1225732738&orgId=gssz0002045&announcementTime=2026-12-18"
+    },
+    {
+     "kind": "公司",
+     "text": "股价两连板 国光电器回应",
+     "source": "金十数据",
+     "url": "https://zzb.jddglobal.com/html/details/Information-details.html?infoId=141113&infoType=1"
+    },
+    {
+     "kind": "盘面",
+     "text": "端侧AI概念股国光电器（8天4板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565638"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI智能硬件+端侧AI+股权激励",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI智能硬件+端侧AI+股权激励",
+   "written_by": "规则"
+  },
+  {
+   "code": "000586",
+   "name": "汇源通信",
+   "boards": 3,
+   "first_time": "0930",
+   "industry": "通信设备",
+   "stat": "3天3板",
+   "reason": "光纤概念+电力光缆+在线监测（公司提示：四川汇源光通信股份有限公司股票交易异…）",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：四川汇源光通信股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000586&announcementId=1225731538&orgId=gssz0000586&announcementTime=2026-12-18"
+    },
+    {
+     "kind": "盘面",
+     "text": "光纤概念股汇源通信（2板）高开9.95%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565638"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光纤概念+电力光缆+在线监测",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：中国联通：2027年将强“算力” 推进重资产轻量化新运营",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566865"
+    }
+   ],
+   "ths_reason": "光纤概念+电力光缆+在线监测",
+   "written_by": "规则"
+  },
+  {
+   "code": "002583",
+   "name": "海能达",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "通信设备",
+   "stat": "2天2板",
+   "reason": "量子科技+应急通信+AI专网+机器人（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "通信",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002583&announcementId=1225735190&orgId=9900019838&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002583/AN202612181832883104.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+应急通信+AI专网+机器人",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子科技+应急通信+AI专网+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "002660",
+   "name": "茂硕电源",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "消费电子",
+   "stat": "2天2板",
+   "reason": "国资无偿划转+机器人电源+LED驱动电源+消费电子（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "机器人",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002660&announcementId=1225734699&orgId=9900022169&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002660/AN202612181832881369.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "国资无偿划转+机器人电源+LED驱动电源+消费电子",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "国资无偿划转+机器人电源+LED驱动电源+消费电子",
+   "written_by": "规则"
+  },
+  {
+   "code": "000573",
+   "name": "粤宏远Ａ",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "房地产开",
+   "stat": "2天2板",
+   "reason": "人形机器人+精密传动+股权收购完成+房地产（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000573&announcementId=1225735161&orgId=gssz0000573&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：粤宏远Ａ:股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000573/AN202612181832882954.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+精密传动+股权收购完成+房地产",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：北京人形发布最新款轮式人形机器人天轶 3.0",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566860"
+    }
+   ],
+   "ths_reason": "人形机器人+精密传动+股权收购完成+房地产",
+   "written_by": "规则"
+  },
+  {
+   "code": "000881",
+   "name": "中广核技",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "化学制品",
+   "stat": "2天2板",
+   "reason": "核电材料+质子治疗+中广核旗下+央企（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000881&announcementId=1225734751&orgId=gssz0000881&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000881/AN202612181832880981.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "核电材料+质子治疗+中广核旗下+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“核污防治”概念（+0.27%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217894"
+    }
+   ],
+   "ths_reason": "核电材料+质子治疗+中广核旗下+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "002724",
+   "name": "海洋王",
+   "boards": 2,
+   "first_time": "0937",
+   "industry": "照明设备",
+   "stat": "2天2板",
+   "reason": "专业照明+海洋工程照明+珠海航展+“羊”字辈（公司提示：关于股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002724&announcementId=1225735242&orgId=9900023121&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002724/AN202612181832883387.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "该营业部就现身二六三、东信和平、海洋王等热门个股",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612193959703384.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "专业照明+海洋工程照明+珠海航展+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "603578",
+   "name": "三星新材",
+   "boards": 2,
+   "first_time": "0948",
+   "industry": "家电零部",
+   "stat": "2天2板",
+   "reason": "光伏玻璃关停+低温储藏玻璃门体+超卖反弹（公司提示：关于公司股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "光伏",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603578&announcementId=1225734676&orgId=gfbj0831645&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603578/AN202612181832879989.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光伏玻璃关停+低温储藏玻璃门体+超卖反弹",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光伏玻璃关停+低温储藏玻璃门体+超卖反弹",
+   "written_by": "规则"
+  },
+  {
+   "code": "001317",
+   "name": "三羊马",
+   "boards": 2,
+   "first_time": "1024",
+   "industry": "物流",
+   "stat": "2天2板",
+   "reason": "汽车物流+“羊”字辈+三季报扭亏（公司提示：股票交易异常波动暨风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001317&announcementId=1225733721&orgId=gfbj0838107&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/001317/AN202612181832879006.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "汽车物流+“羊”字辈+三季报扭亏",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "汽车物流+“羊”字辈+三季报扭亏",
+   "written_by": "规则"
+  },
+  {
+   "code": "002368",
+   "name": "太极股份",
+   "boards": 2,
+   "first_time": "1050",
+   "industry": "IT服务Ⅱ",
+   "stat": "2天2板",
+   "reason": "算力网+数据安全+国资云+数据要素",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "算力网+数据安全+国资云+数据要素",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力网+数据安全+国资云+数据要素",
+   "written_by": "规则"
+  },
+  {
+   "code": "603069",
+   "name": "海汽集团",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "铁路公路",
+   "stat": "1天1板",
+   "reason": "海南国资+免税重组+道路客运",
+   "confidence": "高",
+   "themes": [
+    "汽车",
+    "消费",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重组并购：关于重大资产重组事项的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603069&announcementId=1225733084&orgId=9900024949&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "重组并购：海汽集团关于重大资产重组事项的进展公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603069/AN202612181832871347.html"
+    },
+    {
+     "kind": "公司",
+     "text": "海汽集团：海旅免税未来业绩能否好转存在较大不确定性 本次重组存在重大障碍",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612183959019867.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南国资+免税重组+道路客运",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南国资+免税重组+道路客运",
+   "written_by": "规则"
+  },
+  {
+   "code": "000796",
+   "name": "凯撒旅业",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "旅游及景",
+   "stat": "1天1板",
+   "reason": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "消费",
+    "文旅"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "旅游及酒店板块延续活跃，凯撒旅业、西安饮食、峨眉山A涨…",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“陕甘宁”概念（+0.57%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸港+控股股东增持+海洋文旅+青岛国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002617",
+   "name": "露笑科技",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "碳化硅衬底+8英寸销售+人形机器人",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "碳化硅衬底+8英寸销售+人形机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“本月解禁”概念（+0.40%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：北京人形发布最新款轮式人形机器人天轶 3.0",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566860"
+    }
+   ],
+   "ths_reason": "碳化硅衬底+8英寸销售+人形机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "002163",
+   "name": "海南发展",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "装修装饰",
+   "stat": "1天1板",
+   "reason": "海南自贸港+国企改革+BIPV幕墙",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸港+国企改革+BIPV幕墙",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“建筑节能”概念（+0.37%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸港+国企改革+BIPV幕墙",
+   "written_by": "规则"
+  },
+  {
+   "code": "300078",
+   "name": "思创智联",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "物联网+RFID+资产回购",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "物联网+RFID+资产回购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“安防服务”概念（+0.26%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：国家级物流大数据平台“物流有数”发布",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566842"
+    }
+   ],
+   "ths_reason": "物联网+RFID+资产回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "000888",
+   "name": "峨眉山Ａ",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "旅游及景",
+   "stat": "8天4板",
+   "reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+   "confidence": "中",
+   "themes": [
+    "文旅"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "文旅：国产大飞机新开沪澳航线 首航由全球首架空地互联版C919执飞",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566791"
+    }
+   ],
+   "ths_reason": "综艺+冰雪旅游+乐山机场通航+文旅产业",
+   "written_by": "规则"
+  },
+  {
+   "code": "605188",
+   "name": "国光连锁",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "一般零售",
+   "stat": "1天1板",
+   "reason": "零售主业+大消费+商业综合体",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "零售主业+大消费+商业综合体",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中国汽车工业协会：吸取经验教训 做好消费者权益保障",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkermqu8916096.shtml"
+    }
+   ],
+   "ths_reason": "零售主业+大消费+商业综合体",
+   "written_by": "规则"
+  },
+  {
+   "code": "002255",
+   "name": "海陆重工",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "其他电源",
+   "stat": "1天1板",
+   "reason": "可控核聚变+核电设备+余热锅炉",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "可控核聚变+核电设备+余热锅炉",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“固废处理”概念（+0.13%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217894"
+    }
+   ],
+   "ths_reason": "可控核聚变+核电设备+余热锅炉",
+   "written_by": "规则"
+  },
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "酒店餐饮",
+   "stat": "13天8板",
+   "reason": "餐饮+资产出售+中华老字号+国企改革",
+   "confidence": "中",
+   "themes": [
+    "消费",
+    "文旅"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是东信和平、西安饮食、顺灏股份等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103497771.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "旅游及酒店板块延续活跃，凯撒旅业、西安饮食、峨眉山A涨…",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "餐饮+资产出售+中华老字号+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“白酒概念”（+1.49%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中国汽车工业协会：吸取经验教训 做好消费者权益保障",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkermqu8916096.shtml"
+    }
+   ],
+   "ths_reason": "餐饮+资产出售+中华老字号+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "603668",
+   "name": "天马科技",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "饲料",
+   "stat": "1天1板",
+   "reason": "鳗苗配额+鳗鱼全产业链+饲料",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于新增累计诉讼、仲裁及债务逾期暨控股股东、实际控制人股份被轮候冻结的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603668&announcementId=1225734665&orgId=9900029592&announcementTime=2026-12-19"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：天马科技关于新增累计诉讼、仲裁及债务逾期暨控股股东、实际控制人股份被轮候冻结的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603668/AN202612181832879991.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "鳗苗配额+鳗鱼全产业链+饲料",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "鳗苗配额+鳗鱼全产业链+饲料",
+   "written_by": "规则"
+  },
+  {
+   "code": "603163",
+   "name": "圣晖集成",
+   "boards": 1,
+   "first_time": "0940",
+   "industry": "专业工程",
+   "stat": "1天1板",
+   "reason": "洁净室+半导体订单+可转债上市",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "午后芯片产业链再度异动拉升，至纯科技、诚邦股份涨停，此前圣晖集成、康强电子、百傲化学涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565884"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘半导体设备震荡走高，百傲化学、圣晖集成、华东数控涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565669"
+    },
+    {
+     "kind": "同花顺",
+     "text": "洁净室+半导体订单+可转债上市",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "洁净室+半导体订单+可转债上市",
+   "written_by": "规则"
+  },
+  {
+   "code": "002031",
+   "name": "巨轮智能",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "专用设备",
+   "stat": "4天2板",
+   "reason": "人形机器人+减速器+轮胎装备",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+减速器+轮胎装备",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：北京人形发布最新款轮式人形机器人天轶 3.0",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566860"
+    }
+   ],
+   "ths_reason": "人形机器人+减速器+轮胎装备",
+   "written_by": "规则"
+  },
+  {
+   "code": "603109",
+   "name": "神驰机电",
+   "boards": 1,
+   "first_time": "0947",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "机器人合作+小型发电机+储能",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人合作+小型发电机+储能",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：北京人形发布最新款轮式人形机器人天轶 3.0",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566860"
+    }
+   ],
+   "ths_reason": "机器人合作+小型发电机+储能",
+   "written_by": "规则"
+  },
+  {
+   "code": "002248",
+   "name": "华东数控",
+   "boards": 1,
+   "first_time": "0950",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "工业母机+谐波减速器+半导体设备",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘半导体设备震荡走高，百傲化学、圣晖集成、华东数控涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565669"
+    },
+    {
+     "kind": "同花顺",
+     "text": "工业母机+谐波减速器+半导体设备",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "工业母机+谐波减速器+半导体设备",
+   "written_by": "规则"
+  },
+  {
+   "code": "002696",
+   "name": "百洋股份",
+   "boards": 1,
+   "first_time": "0951",
+   "industry": "饲料",
+   "stat": "1天1板",
+   "reason": "水产加工+鱼粉涨价+青岛国资+“羊”字辈",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "水产加工+鱼粉涨价+青岛国资+“羊”字辈",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“水产品”概念（+1.04%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "水产加工+鱼粉涨价+青岛国资+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "002320",
+   "name": "海峡股份",
+   "boards": 1,
+   "first_time": "0951",
+   "industry": "航运港口",
+   "stat": "1天1板",
+   "reason": "海南自贸区+客滚运输+封关红利",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸区+客滚运输+封关红利",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“三沙概念”（+3.05%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸区+客滚运输+封关红利",
+   "written_by": "规则"
+  },
+  {
+   "code": "300086",
+   "name": "康芝药业",
+   "boards": 1,
+   "first_time": "0952",
+   "industry": "化学制药",
+   "stat": "1天1板",
+   "reason": "儿童药+海南自贸港+控股股东质押",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于公司控股股东部分股份质押的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300086&announcementId=1225731488&orgId=9900011987&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "儿童药+海南自贸港+控股股东质押",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“仿制药”概念（+0.54%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "儿童药+海南自贸港+控股股东质押",
+   "written_by": "规则"
+  },
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "boards": 1,
+   "first_time": "0953",
+   "industry": "农化制品",
+   "stat": "1天1板",
+   "reason": "光刻机+半导体设备+混合键合+工业杀菌剂（公司提示：大连百傲化学股份有限公司关于持股5%…）",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：大连百傲化学股份有限公司关于持股5%以上股东股份解除质押、解除冻结及冻结的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603360&announcementId=1225729559&orgId=9900030005&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：大连百傲化学股份有限公司关于持股5%以上股东部分股份被司法强制卖出暨权益变动触及1%刻度的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603360&announcementId=1225729548&orgId=9900030005&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "公司",
+     "text": "半导体设备震荡走高 百傲化学等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565669"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后芯片产业链再度异动拉升，至纯科技、诚邦股份涨停，此前圣晖集成、康强电子、百傲化学涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565884"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻机+半导体设备+混合键合+工业杀菌剂",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光刻机+半导体设备+混合键合+工业杀菌剂",
+   "written_by": "规则"
+  },
+  {
+   "code": "000566",
+   "name": "海南海药",
+   "boards": 1,
+   "first_time": "0953",
+   "industry": "化学制药",
+   "stat": "1天1板",
+   "reason": "海南自贸区+永续债+创新药+国企",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸区+永续债+创新药+国企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“抗癌”概念（+0.24%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸区+永续债+创新药+国企",
+   "written_by": "规则"
+  },
+  {
+   "code": "000572",
+   "name": "海马汽车",
+   "boards": 1,
+   "first_time": "0955",
+   "industry": "乘用车",
+   "stat": "5天3板",
+   "reason": "海南自贸港+氢能汽车+出口基地",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸港+氢能汽车+出口基地",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸港+氢能汽车+出口基地",
+   "written_by": "规则"
+  },
+  {
+   "code": "002682",
+   "name": "龙洲股份",
+   "boards": 1,
+   "first_time": "0955",
+   "industry": "物流",
+   "stat": "1天1板",
+   "reason": "宁德时代换电+排水机器人+沥青物流+龙岩国资",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "宁德时代换电+排水机器人+沥青物流+龙岩国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：北京人形发布最新款轮式人形机器人天轶 3.0",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566860"
+    }
+   ],
+   "ths_reason": "宁德时代换电+排水机器人+沥青物流+龙岩国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "603307",
+   "name": "扬州金泉",
+   "boards": 1,
+   "first_time": "0959",
+   "industry": "服装家纺",
+   "stat": "1天1板",
+   "reason": "户外用品+体育产业+外销",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "户外用品+体育产业+外销",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "户外用品+体育产业+外销",
+   "written_by": "规则"
+  },
+  {
+   "code": "000955",
+   "name": "欣龙控股",
+   "boards": 1,
+   "first_time": "1008",
+   "industry": "纺织制造",
+   "stat": "1天1板",
+   "reason": "海南自贸港+非织造材料",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸港+非织造材料",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸港+非织造材料",
+   "written_by": "规则"
+  },
+  {
+   "code": "002693",
+   "name": "双成药业",
+   "boards": 1,
+   "first_time": "1008",
+   "industry": "化学制药",
+   "stat": "1天1板",
+   "reason": "海南自贸区+药品出海+辅助生殖+受托生产",
+   "confidence": "中",
+   "themes": [
+    "汽车",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "海南自贸区板块全天强势，海峡股份、海马汽车、双成药业、欣龙控股、海南海药、海汽集团、康芝药业、凯撒旅业、海南发展涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261218/c683034302.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海南自贸区+药品出海+辅助生殖+受托生产",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：三部门联合调查组发布“尊界V800事件”调查结果",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2566714"
+    }
+   ],
+   "ths_reason": "海南自贸区+药品出海+辅助生殖+受托生产",
+   "written_by": "规则"
+  },
+  {
+   "code": "002119",
+   "name": "康强电子",
+   "boards": 1,
+   "first_time": "1013",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "存储芯片+引线框架满产+半导体封装材料",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "净买入的有荣联科技、康强电子、顺灏股份等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103497767.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "午后芯片产业链再度异动拉升，至纯科技、诚邦股份涨停，此前圣晖集成、康强电子、百傲化学涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565884"
+    },
+    {
+     "kind": "同花顺",
+     "text": "存储芯片+引线框架满产+半导体封装材料",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "存储芯片+引线框架满产+半导体封装材料",
+   "written_by": "规则"
+  },
+  {
+   "code": "002258",
+   "name": "利尔化学",
+   "boards": 1,
+   "first_time": "1024",
+   "industry": "农化制品",
+   "stat": "1天1板",
+   "reason": "控股权变更+精草铵膦+草铵膦",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于公司控股股东及其一致行动人通过公开征集转让方式转让公司部分股份签署附生效条件的《股份转让协议》的进展公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002258&announcementId=1225732135&orgId=9900004975&announcementTime=2026-12-18"
+    },
+    {
+     "kind": "同花顺",
+     "text": "控股权变更+精草铵膦+草铵膦",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "控股权变更+精草铵膦+草铵膦",
+   "written_by": "规则"
+  },
+  {
+   "code": "002609",
+   "name": "捷顺科技",
+   "boards": 1,
+   "first_time": "1027",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "生态合作+AI停车+鸿蒙通行",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "生态合作+AI停车+鸿蒙通行",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“电子支付”概念（+0.54%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "生态合作+AI停车+鸿蒙通行",
+   "written_by": "规则"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "boards": 1,
+   "first_time": "1045",
+   "industry": "通信设备",
+   "stat": "8天4板",
+   "reason": "后量子密码+数字身份安全+央企",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "量子科技概念震荡回升 东信和平涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565733"
+    },
+    {
+     "kind": "盘面",
+     "text": "该营业部就现身二六三、东信和平、海洋王等热门个股",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612193959703384.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是东信和平、西安饮食、顺灏股份等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103497771.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "后量子密码+数字身份安全+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“电商概念”（+0.35%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "后量子密码+数字身份安全+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "002565",
+   "name": "顺灏股份",
+   "boards": 1,
+   "first_time": "1102",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "太空算力+商业航天+特种防伪环保纸",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是东信和平、西安饮食、顺灏股份等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103497771.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "净买入的有荣联科技、康强电子、顺灏股份等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103497767.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "太空算力+商业航天+特种防伪环保纸",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "太空算力+商业航天+特种防伪环保纸",
+   "written_by": "规则"
+  },
+  {
+   "code": "600868",
+   "name": "梅雁吉祥",
+   "boards": 1,
+   "first_time": "1105",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "水电+锑银矿+BPO",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "水电+锑银矿+BPO",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217894"
+    }
+   ],
+   "ths_reason": "水电+锑银矿+BPO",
+   "written_by": "规则"
+  },
+  {
+   "code": "600396",
+   "name": "华电辽能",
+   "boards": 1,
+   "first_time": "1114",
+   "industry": "电力",
+   "stat": "6天3板",
+   "reason": "电力+绿电+央企改革",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "电力+绿电+央企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217894"
+    }
+   ],
+   "ths_reason": "电力+绿电+央企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "600719",
+   "name": "大连热电",
+   "boards": 1,
+   "first_time": "1118",
+   "industry": "电力",
+   "stat": "6天4板",
+   "reason": "电力+寒潮+热电联产+大连国资",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "电力+寒潮+热电联产+大连国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“整体上市”概念（+0.26%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "电力：亚马逊计划投资Vistra在宾夕法尼亚州的核电项目",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217894"
+    }
+   ],
+   "ths_reason": "电力+寒潮+热电联产+大连国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002642",
+   "name": "荣联科技",
+   "boards": 1,
+   "first_time": "1124",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "华为昇腾+存储设备集采+算力服务+网络安全（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "半导体",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002642&announcementId=1225730058&orgId=9900021847&announcementTime=2026-12-17"
+    },
+    {
+     "kind": "盘面",
+     "text": "净买入的有荣联科技、康强电子、顺灏股份等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103497767.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "华为昇腾+存储设备集采+算力服务+网络安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“基因测序”概念（+0.65%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "华为昇腾+存储设备集采+算力服务+网络安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "600658",
+   "name": "电子城",
+   "boards": 1,
+   "first_time": "1301",
+   "industry": "房地产开",
+   "stat": "7天4板",
+   "reason": "量子科技+空间数智化+北京国资",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "量子科技+空间数智化+北京国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子科技+空间数智化+北京国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "300056",
+   "name": "中创环保",
+   "boards": 1,
+   "first_time": "1342",
+   "industry": "环保设备",
+   "stat": "1天1板",
+   "reason": "算力租赁+过滤材料+股权转让",
+   "confidence": "中",
+   "themes": [
+    "算力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "算力租赁+过滤材料+股权转让",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "算力租赁+过滤材料+股权转让",
+   "written_by": "规则"
+  },
+  {
+   "code": "603316",
+   "name": "诚邦股份",
+   "boards": 1,
+   "first_time": "1345",
+   "industry": "半导体",
+   "stat": "9天5板",
+   "reason": "半导体存储+高端存储布局+出售环保资产",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "午后芯片产业链再度异动拉升，至纯科技、诚邦股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565884"
+    },
+    {
+     "kind": "同花顺",
+     "text": "半导体存储+高端存储布局+出售环保资产",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "半导体存储+高端存储布局+出售环保资产",
+   "written_by": "规则"
+  },
+  {
+   "code": "603690",
+   "name": "至纯科技",
+   "boards": 1,
+   "first_time": "1352",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "半导体设备+湿法清洗+在手订单",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股半导体设备板块短线拉升，至纯科技涨停，晶升股份、京仪装备、长川科技、微导纳米、北方华创等纷纷走高",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3217309"
+    },
+    {
+     "kind": "公司",
+     "text": "午后芯片产业链再度异动拉升 至纯科技等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2565884"
+    },
+    {
+     "kind": "同花顺",
+     "text": "半导体设备+湿法清洗+在手订单",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "半导体设备+湿法清洗+在手订单",
+   "written_by": "规则"
+  },
+  {
+   "code": "300518",
+   "name": "新迅达",
+   "boards": 1,
+   "first_time": "1405",
+   "industry": "互联网电",
+   "stat": "1天1板",
+   "reason": "半导体激光器芯片+电商直销+回购",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "半导体激光器芯片+电商直销+回购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "半导体激光器芯片+电商直销+回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "000635",
+   "name": "英 力 特",
+   "boards": 1,
+   "first_time": "1410",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "氯碱化工+拟购宝丰光伏+实控人拟变更",
+   "confidence": "中",
+   "themes": [
+    "光伏",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "氯碱化工+拟购宝丰光伏+实控人拟变更",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "氯碱化工+拟购宝丰光伏+实控人拟变更",
+   "written_by": "规则"
+  },
+  {
+   "code": "002005",
+   "name": "德豪润达",
+   "boards": 1,
+   "first_time": "1427",
+   "industry": "小家电",
+   "stat": "1天1板",
+   "reason": "小家电+LED封装+诉讼和解",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "小家电+LED封装+诉讼和解",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：中国汽车工业协会：吸取经验教训 做好消费者权益保障",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-19/doc-inkermqu8916096.shtml"
+    }
+   ],
+   "ths_reason": "小家电+LED封装+诉讼和解",
+   "written_by": "规则"
+  }
+ ]
+}
