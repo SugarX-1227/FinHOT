@@ -1,0 +1,1364 @@
+{
+ "trade_date": "2026-12-23",
+ "coverage": 100.0,
+ "announced": 9,
+ "stocks": [
+  {
+   "code": "000573",
+   "name": "粤宏远Ａ",
+   "boards": 5,
+   "first_time": "0930",
+   "industry": "房地产开",
+   "stat": "12天6板",
+   "reason": "人形机器人+精密传动+股权收购完成（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000573&announcementId=1225739673&orgId=gssz0000573&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：粤宏远Ａ:股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000573/AN202612221832996750.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+精密传动+股权收购完成",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "人形机器人+精密传动+股权收购完成",
+   "written_by": "规则"
+  },
+  {
+   "code": "000795",
+   "name": "英洛华",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "金属新材",
+   "stat": "2天2板",
+   "reason": "稀土永磁+磁材扩产+机器人（公司提示：公司产品在具身机器人领域业务尚处初期…）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "稀土"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000795/AN202612231833052047.html"
+    },
+    {
+     "kind": "公司",
+     "text": "2连板英洛华：公司产品在具身机器人领域业务尚处初期阶段",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103503901.html"
+    },
+    {
+     "kind": "公司",
+     "text": "稀土永磁概念反复活跃 英洛华2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569716"
+    },
+    {
+     "kind": "盘面",
+     "text": "公司应用到机器人、液冷行业的产品收入占比极低2连板英洛华",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4393641.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "稀土板块高开，英洛华实现2连板",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261223/c683177246.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "稀土永磁+磁材扩产+机器人",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "稀土永磁+磁材扩产+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "002918",
+   "name": "蒙娜丽莎",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "家居用品",
+   "stat": "2天2板",
+   "reason": "建筑陶瓷+珠海晶瓷+海外基地（公司提示：关于股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002918/AN202612231833045473.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "建筑陶瓷+珠海晶瓷+海外基地",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "建筑陶瓷+珠海晶瓷+海外基地",
+   "written_by": "规则"
+  },
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 2,
+   "first_time": "0934",
+   "industry": "汽车零部",
+   "stat": "2天2板",
+   "reason": "机器人关节模组壳体+低空经济+创新基金（公司提示：股票交易异常波动 公司不存在应披露而…）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "低空经济",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002101/AN202612231833052539.html"
+    },
+    {
+     "kind": "公司",
+     "text": "2连板广东鸿图：股票交易异常波动 公司不存在应披露而未披露重大事项",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962518016.html"
+    },
+    {
+     "kind": "公司",
+     "text": "一体压铸概念震荡走高 广东鸿图2连板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962130127.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘人形机器人概念探底回升，新疆火炬触及涨停，此前粤宏远A走出5连板，广东鸿图2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569767"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念仍有局部活跃，粤宏远A5连板，广东鸿图2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570268"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人关节模组壳体+低空经济+创新基金",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "机器人关节模组壳体+低空经济+创新基金",
+   "written_by": "规则"
+  },
+  {
+   "code": "603696",
+   "name": "安记食品",
+   "boards": 2,
+   "first_time": "1032",
+   "industry": "调味发酵",
+   "stat": "2天2板",
+   "reason": "复合调味品+沙县小吃+对台贸易（公司提示：安记食品股份有限公司关于公司股票交易…）",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：安记食品股份有限公司关于公司股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603696/AN202612231833047374.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费股局部活跃，安记食品、同庆楼、好当家等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "同花顺",
+     "text": "复合调味品+沙县小吃+对台贸易",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "复合调味品+沙县小吃+对台贸易",
+   "written_by": "规则"
+  },
+  {
+   "code": "002005",
+   "name": "德豪润达",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "小家电",
+   "stat": "4天2板",
+   "reason": "跨界算力+拟收购+小家电+LED封装",
+   "confidence": "高",
+   "themes": [
+    "算力",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：关于公司签署投资意向协议的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002005&announcementId=1225738584&orgId=gssz0002005&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "重大合同：关于公司签署投资意向协议的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002005/AN202612221832991572.html"
+    },
+    {
+     "kind": "公司",
+     "text": "德豪润达：拟现金收购临港元企51%股权并取得控制权",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261222173638684800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "跨界算力+拟收购+小家电+LED封装",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "跨界算力+拟收购+小家电+LED封装",
+   "written_by": "规则"
+  },
+  {
+   "code": "002969",
+   "name": "嘉美包装",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
+   "confidence": "高",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "京东官宣注资追觅，同实控人嘉美包装一字涨停 公司回应",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569868"
+    },
+    {
+     "kind": "公司",
+     "text": "京东官宣注资追觅，同实控人嘉美包装一字涨停，公司回应",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962170343.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "同实控人嘉美包装一字涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "京东注资追觅+实控人俞浩+金属包装+饮料灌装",
+   "written_by": "规则"
+  },
+  {
+   "code": "603221",
+   "name": "爱丽家居",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "家居用品",
+   "stat": "3天2板",
+   "reason": "存储测试+拟收欧康诺+PVC地板",
+   "confidence": "高",
+   "themes": [
+    "半导体",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570797"
+    },
+    {
+     "kind": "公司",
+     "text": "公告精选：北方稀土等多家公司股东抛增持计划；爱丽家居拟并购将业务拓展至存储测试设备领域",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4393641.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "爱丽家居股价直线拉升",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962176581.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "爱丽家居是今年存储概念大牛股",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962176581.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "存储测试+拟收欧康诺+PVC地板",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华海清科：科创半导体ETF华夏增持至6.13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570633"
+    }
+   ],
+   "ths_reason": "存储测试+拟收欧康诺+PVC地板",
+   "written_by": "规则"
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "通信设备",
+   "stat": "3天2板",
+   "reason": "量子科技+数字货币+数据安全+量子SIM",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "数字货币概念活跃 恒宝股份、证通电子涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962132330.html"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技概念午后再度拉升 恒宝股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2567623"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘量子科技概念震荡回升，东信和平4天2板，此前恒宝股份3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569753"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念震荡回升，东信和平4天2板，恒宝股份3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+数字货币+数据安全+量子SIM",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子科技+数字货币+数据安全+量子SIM",
+   "written_by": "规则"
+  },
+  {
+   "code": "605108",
+   "name": "同庆楼",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "酒店餐饮",
+   "stat": "1天1板",
+   "reason": "年夜饭预订+大消费+中华老字号",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费股局部活跃，安记食品、同庆楼、好当家等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "同花顺",
+     "text": "年夜饭预订+大消费+中华老字号",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "年夜饭预订+大消费+中华老字号",
+   "written_by": "规则"
+  },
+  {
+   "code": "002584",
+   "name": "西陇科学",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "电子化学",
+   "stat": "1天1板",
+   "reason": "光刻胶+化学试剂+电子化学品+湿电子化学品",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "光刻胶概念股涨幅扩大，西陇科学涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261223/c683172646.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "午间涨跌停股分析：29只涨停股、12只跌停股，光刻胶概念活跃，彤程新材、西陇科学涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962180452.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念盘中拉升，西陇科学、东方嘉盛、华亚智能等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻胶+化学试剂+电子化学品+湿电子化学品",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华海清科：科创半导体ETF华夏增持至6.13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570633"
+    }
+   ],
+   "ths_reason": "光刻胶+化学试剂+电子化学品+湿电子化学品",
+   "written_by": "规则"
+  },
+  {
+   "code": "002519",
+   "name": "银河电子",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "军工电子",
+   "stat": "1天1板",
+   "reason": "商业航天+军工装备+新能源结构件",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "稀土",
+    "军工"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "叠加稀土概念的英洛华2连板，银河电子、一彬科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570268"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念局部活跃，上工申贝、银河电子、东方嘉盛、维科技术等多股涨停",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfasia1589095.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "商业航天+军工装备+新能源结构件",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "商业航天+军工装备+新能源结构件",
+   "written_by": "规则"
+  },
+  {
+   "code": "003043",
+   "name": "华亚智能",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "半导体设备+精密金属结构件+增资扩产",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "半导体设备板块震荡回升 华亚智能、奥普光电双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569738"
+    },
+    {
+     "kind": "公司",
+     "text": "光刻机概念股盘初冲高 华亚智能触及涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962115069.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念盘中拉升，西陇科学、东方嘉盛、华亚智能等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "同花顺",
+     "text": "半导体设备+精密金属结构件+增资扩产",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华海清科：科创半导体ETF华夏增持至6.13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570633"
+    }
+   ],
+   "ths_reason": "半导体设备+精密金属结构件+增资扩产",
+   "written_by": "规则"
+  },
+  {
+   "code": "002197",
+   "name": "证通电子",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "IDC及云计算+算力租赁+金融支付安全",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "锂电储能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "华为算力概念局部异动 证通电子回封涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570057"
+    },
+    {
+     "kind": "公司",
+     "text": "数字货币概念活跃 恒宝股份、证通电子涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962132330.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "九阳股份、证通电子、东信和平、宁德时代获主力资金净流入居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "盘面",
+     "text": "净流入资金居前的还有证通电子、东信和平、宁德时代等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504109.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "IDC及云计算+算力租赁+金融支付安全",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "IDC及云计算+算力租赁+金融支付安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "603578",
+   "name": "三星新材",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "家电零部",
+   "stat": "5天4板",
+   "reason": "光伏玻璃关停+低温储藏玻璃门体（公司提示：关于公司股票交易风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "光伏",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603578&announcementId=1225735680&orgId=gfbj0831645&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "公司",
+     "text": "12月23日涨停复盘：35只股涨停 三星新材5天4板",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962286657.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "玻璃板块三星新材5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570200"
+    },
+    {
+     "kind": "盘面",
+     "text": "玻璃板块三星新材（3板）低开3.55%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568446"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光伏玻璃关停+低温储藏玻璃门体",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光伏玻璃关停+低温储藏玻璃门体",
+   "written_by": "规则"
+  },
+  {
+   "code": "301655",
+   "name": "绿控传动",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "新能源重卡电驱+拟投10亿扩产+次新股",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "新能源重卡电驱+拟投10亿扩产+次新股",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：问界成为北京首批智能网联汽车保险试点车企",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103502625.html"
+    }
+   ],
+   "ths_reason": "新能源重卡电驱+拟投10亿扩产+次新股",
+   "written_by": "规则"
+  },
+  {
+   "code": "002191",
+   "name": "劲嘉股份",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "新型烟草+烟标+复合集流体",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股烟草概念走高，劲嘉股份涨停，陕西金叶、恩捷股份、民丰特纸、顺灏股份等涨幅居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223095735894800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "新型烟草+烟标+复合集流体",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "新型烟草+烟标+复合集流体",
+   "written_by": "规则"
+  },
+  {
+   "code": "001296",
+   "name": "长江材料",
+   "boards": 1,
+   "first_time": "0943",
+   "industry": "非金属材",
+   "stat": "1天1板",
+   "reason": "一致行动协议+3D打印砂+油气勘探+覆膜砂",
+   "confidence": "中",
+   "themes": [
+    "油气"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "3D打印概念异动拉升 长江材料涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569747"
+    },
+    {
+     "kind": "盘面",
+     "text": "通源石油上涨6.13%，长江材料、神开股份涨超2%",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103502649.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "新锦动力、通源石油、长江材料、德石股份、神开股份跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261223/c683171443.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "一致行动协议+3D打印砂+油气勘探+覆膜砂",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "一致行动协议+3D打印砂+油气勘探+覆膜砂",
+   "written_by": "规则"
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "boards": 1,
+   "first_time": "0943",
+   "industry": "农产品加",
+   "stat": "1天1板",
+   "reason": "海洋养殖+大健康+董事会换届+“羊”字辈（公司提示：股票交易异常波动暨风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "消费",
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002086/AN202612231833048900.html"
+    },
+    {
+     "kind": "公司",
+     "text": "主力资金监控：东方海洋净买入超10亿",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962165136.html"
+    },
+    {
+     "kind": "公司",
+     "text": "秘鲁渔业紧急状态延长 水产概念走强 东方海洋、好当家双双涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962192236.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "东方海洋主力资金净流入11.63亿元居首位",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海洋养殖+大健康+董事会换届+“羊”字辈",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "海洋养殖+大健康+董事会换届+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "通信设备",
+   "stat": "4天2板",
+   "reason": "后量子密码+数字身份安全+央企",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "量子科技概念震荡回升 东信和平4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569753"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念震荡回升，东信和平4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "九阳股份、证通电子、东信和平、宁德时代获主力资金净流入居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "后量子密码+数字身份安全+央企",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "后量子密码+数字身份安全+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "603307",
+   "name": "扬州金泉",
+   "boards": 1,
+   "first_time": "0948",
+   "industry": "服装家纺",
+   "stat": "4天2板",
+   "reason": "户外用品+体育产业+外销（公司提示：扬州金泉股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：扬州金泉股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603307/AN202612231833044289.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "户外用品+体育产业+外销",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "户外用品+体育产业+外销",
+   "written_by": "规则"
+  },
+  {
+   "code": "002889",
+   "name": "东方嘉盛",
+   "boards": 1,
+   "first_time": "0957",
+   "industry": "物流",
+   "stat": "1天1板",
+   "reason": "光刻机保税维修+半导体供应链+智慧仓",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念盘中拉升，西陇科学、东方嘉盛、华亚智能等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻机保税维修+半导体供应链+智慧仓",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华海清科：科创半导体ETF华夏增持至6.13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570633"
+    }
+   ],
+   "ths_reason": "光刻机保税维修+半导体供应链+智慧仓",
+   "written_by": "规则"
+  },
+  {
+   "code": "603880",
+   "name": "南卫股份",
+   "boards": 1,
+   "first_time": "1004",
+   "industry": "医疗器械",
+   "stat": "1天1板",
+   "reason": "组织架构调整+创口贴+医疗器械",
+   "confidence": "高",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "南卫股份：实际控制人李平被检察机关批准逮捕",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261222191208007800"
+    },
+    {
+     "kind": "公司",
+     "text": "南卫股份：实控人李平被检察机关批准逮捕 此前因涉嫌内幕交易罪被刑事拘留",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569300"
+    },
+    {
+     "kind": "盘面",
+     "text": "南卫股份以8.58元/股低开后",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962188874.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "组织架构调整+创口贴+医疗器械",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“青蒿素”概念（+0.92%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "医药：AI进化速递丨6项智能化医疗器械国家标准发布",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103503917.html"
+    }
+   ],
+   "ths_reason": "组织架构调整+创口贴+医疗器械",
+   "written_by": "规则"
+  },
+  {
+   "code": "600467",
+   "name": "好当家",
+   "boards": 1,
+   "first_time": "1021",
+   "industry": "渔业",
+   "stat": "1天1板",
+   "reason": "海参全产业链+预制菜+白酒",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "水产概念表现活跃 好当家涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569805"
+    },
+    {
+     "kind": "公司",
+     "text": "国泰海通证券北京安贞门证券营业部买入好当家、九阳股份等",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfcifa7786558.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费股局部活跃，安记食品、同庆楼、好当家等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "同花顺",
+     "text": "海参全产业链+预制菜+白酒",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“中韩自贸区”概念（+1.10%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "消费：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "海参全产业链+预制菜+白酒",
+   "written_by": "规则"
+  },
+  {
+   "code": "603122",
+   "name": "合富中国",
+   "boards": 1,
+   "first_time": "1101",
+   "industry": "医药商业",
+   "stat": "1天1板",
+   "reason": "两岸医疗+AI医疗+医药流通",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "“美好寓意”方向的同庆楼、合富中国涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570268"
+    },
+    {
+     "kind": "同花顺",
+     "text": "两岸医疗+AI医疗+医药流通",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：Anthropic股价上涨9.5% 总市值再次站上2万亿美元",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570959"
+    }
+   ],
+   "ths_reason": "两岸医疗+AI医疗+医药流通",
+   "written_by": "规则"
+  },
+  {
+   "code": "001278",
+   "name": "一彬科技",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "半导体掩模基板+汽车零部件+智能激光除草机",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "汽车",
+    "稀土"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "叠加稀土概念的英洛华2连板，银河电子、一彬科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570268"
+    },
+    {
+     "kind": "同花顺",
+     "text": "半导体掩模基板+汽车零部件+智能激光除草机",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华海清科：科创半导体ETF华夏增持至6.13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570633"
+    }
+   ],
+   "ths_reason": "半导体掩模基板+汽车零部件+智能激光除草机",
+   "written_by": "规则"
+  },
+  {
+   "code": "003012",
+   "name": "东鹏控股",
+   "boards": 1,
+   "first_time": "1306",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "瓷砖卫浴+高股息+分红规划+财务总监变更",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "瓷砖卫浴+高股息+分红规划+财务总监变更",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "瓷砖卫浴+高股息+分红规划+财务总监变更",
+   "written_by": "规则"
+  },
+  {
+   "code": "002242",
+   "name": "九阳股份",
+   "boards": 1,
+   "first_time": "1322",
+   "industry": "小家电",
+   "stat": "1天1板",
+   "reason": "小家电+机器人投资+“羊”字辈",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "九阳股份午后震荡走高触及涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962210716.html"
+    },
+    {
+     "kind": "公司",
+     "text": "国泰海通证券北京安贞门证券营业部买入好当家、九阳股份等",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-23/doc-inkfcifa7786558.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "九阳股份、证通电子、东信和平、宁德时代获主力资金净流入居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是九阳股份、证通电子、东信和平等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504136.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "小家电+机器人投资+“羊”字辈",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：2026年消费品以旧换新累计带动相关商品销售额超2.4万亿元 惠及超3亿人次",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570084"
+    }
+   ],
+   "ths_reason": "小家电+机器人投资+“羊”字辈",
+   "written_by": "规则"
+  },
+  {
+   "code": "603335",
+   "name": "迪生力",
+   "boards": 1,
+   "first_time": "1407",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "存储芯片+汽车轮毂+解除质押",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "一体压铸概念震荡走高，广东鸿图2连板，迪生力、铭利达、永茂泰、万里扬等涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962130127.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "存储芯片+汽车轮毂+解除质押",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：华海清科：科创半导体ETF华夏增持至6.13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570633"
+    }
+   ],
+   "ths_reason": "存储芯片+汽车轮毂+解除质押",
+   "written_by": "规则"
+  },
+  {
+   "code": "003039",
+   "name": "顺控发展",
+   "boards": 1,
+   "first_time": "1430",
+   "industry": "环境治理",
+   "stat": "1天1板",
+   "reason": "水务+固废处理+佛山国资",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "水务+固废处理+佛山国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "水务+固废处理+佛山国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002696",
+   "name": "百洋股份",
+   "boards": 1,
+   "first_time": "1430",
+   "industry": "饲料",
+   "stat": "4天2板",
+   "reason": "鱼粉涨价+水产加工+青岛国资",
+   "confidence": "中",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "水产概念走强，截至午间收盘，东方海洋、好当家双双涨停，百洋股份、獐子岛、中水渔业等纷纷跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962192236.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "百洋股份走出4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570268"
+    },
+    {
+     "kind": "同花顺",
+     "text": "鱼粉涨价+水产加工+青岛国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "鱼粉涨价+水产加工+青岛国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "300056",
+   "name": "中创环保",
+   "boards": 1,
+   "first_time": "1440",
+   "industry": "环保设备",
+   "stat": "4天2板",
+   "reason": "股权转让+过滤材料+算力租赁",
+   "confidence": "中",
+   "themes": [
+    "算力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "股权转让+过滤材料+算力租赁",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "股权转让+过滤材料+算力租赁",
+   "written_by": "规则"
+  }
+ ]
+}
