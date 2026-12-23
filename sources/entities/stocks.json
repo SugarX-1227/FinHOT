@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T01:16:08+08:00",
+"updated": "2026-12-23T09:22:46+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -43366,6 +43366,20 @@
 "aliases": []
 },
 {
+"code": "301685",
+"name": "朗高科技",
+"exchange": "SZ",
+"org_id": "gfbj0874861",
+"pinyin": "lgkj",
+"industry": "",
+"former": [],
+"st": false,
+"status": "listed",
+"hk": "",
+"us": "",
+"aliases": []
+},
+{
 "code": "301686",
 "name": "中塑股份",
 "exchange": "SZ",
@@ -63507,13 +63521,15 @@
 },
 {
 "code": "603360",
-"name": "百傲化学",
+"name": "ST百傲",
 "exchange": "SH",
 "org_id": "9900030005",
-"pinyin": "bahx",
+"pinyin": "stba",
 "industry": "农化制品",
-"former": [],
-"st": false,
+"former": [
+"百傲化学"
+],
+"st": true,
 "status": "listed",
 "hk": "",
 "us": "",

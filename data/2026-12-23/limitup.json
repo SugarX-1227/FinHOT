@@ -1,0 +1,922 @@
+{
+ "trade_date": "2026-12-23",
+ "coverage": 71.9,
+ "announced": 15,
+ "stocks": [
+  {
+   "code": "000573",
+   "name": "粤宏远Ａ",
+   "boards": 4,
+   "first_time": "0925",
+   "industry": "房地产开",
+   "stat": "4天4板",
+   "reason": "房地产题材（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000573&announcementId=1225739673&orgId=gssz0000573&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：粤宏远Ａ:股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000573/AN202612221832996750.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000796",
+   "name": "凯撒旅业",
+   "boards": 3,
+   "first_time": "0930",
+   "industry": "旅游及景",
+   "stat": "3天3板",
+   "reason": "海南自贸走强（公司提示：关于股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "文旅"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000796&announcementId=1225737536&orgId=gssz0000796&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "盘面",
+     "text": "海南自贸概念回暖，海汽集团3天2板，凯撒旅业3连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    },
+    {
+     "kind": "盘面",
+     "text": "海南自贸概念逆势走强，海汽集团、凯撒旅业涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218915"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "boards": 2,
+   "first_time": "0000",
+   "industry": "农化制品",
+   "stat": "10天5板",
+   "reason": "2024年年报存在虚假记载被罚200万元",
+   "confidence": "高",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "停复牌：大连百傲化学股份有限公司关于实施其他风险警示暨停牌的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603360&announcementId=1225737099&orgId=9900030005&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：大连百傲化学股份有限公司关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603360&announcementId=1225736002&orgId=9900030005&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "公司",
+     "text": "10天5板百傲化学：2024年年报存在虚假记载被罚200万元 股票将被实施其他风险警示",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2567861"
+    },
+    {
+     "kind": "公司",
+     "text": "10天5板百傲化学：12月22日停牌 12月23日起实施其他风险警示",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2567989"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002482",
+   "name": "广田集团",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "装修装饰",
+   "stat": "2天2板",
+   "reason": "关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公…",
+   "confidence": "高",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002482&announcementId=1225737120&orgId=9900014775&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "公告",
+     "text": "增持：关于控股股东增持公司股份计划的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002482&announcementId=1225735498&orgId=9900014775&announcementTime=2026-12-21"
+    },
+    {
+     "kind": "公司",
+     "text": "广田集团：控股股东拟增持1.33亿元至2.66亿元股份",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2567013"
+    },
+    {
+     "kind": "公司",
+     "text": "广田集团：连续13个交易日股价低于1元 存终止上市风险",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-20/doc-inkeumtu9017253.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "605118",
+   "name": "力鼎光电",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "计算机设",
+   "stat": "2天2板",
+   "reason": "数字经济题材（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605118&announcementId=1225739297&orgId=9900039790&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：力鼎光电股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/605118/AN202612221832993719.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000736",
+   "name": "中交发展",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "房地产服",
+   "stat": "2天2板",
+   "reason": "房地产题材（公司提示：关于股票交易异常波动的公告）",
+   "confidence": "低",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000736&announcementId=1225738936&orgId=gssz0000736&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000736/AN202612221832992778.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603712",
+   "name": "七一二",
+   "boards": 2,
+   "first_time": "0937",
+   "industry": "军工电子",
+   "stat": "2天2板",
+   "reason": "军工走强（公司提示：天津七一二通信广播股份有限公司股票交…）",
+   "confidence": "中",
+   "themes": [
+    "军工"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：天津七一二通信广播股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603712&announcementId=1225738122&orgId=9900034448&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：天津七一二通信广播股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603712/AN202612221832989477.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "军工板块拉升，航发科技、海洋王、七一二等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218273"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603777",
+   "name": "来伊份",
+   "boards": 2,
+   "first_time": "1003",
+   "industry": "休闲食品",
+   "stat": "2天2板",
+   "reason": "消费走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603777&announcementId=1225738774&orgId=9900023222&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603777/AN202612221832991611.html"
+    },
+    {
+     "kind": "公司",
+     "text": "食品股短线冲高 来伊份、良品铺子涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612223961106170.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股走强，来伊份2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品等消费股表现活跃，来伊份、日辰股份、安记食品、良品铺子涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218915"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：秘鲁总统藤森表示，受气温持续升高、能源需求增加影响，秘鲁政府将宣布国家电力系统进",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223063005124800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000525",
+   "name": "红太阳",
+   "boards": 2,
+   "first_time": "1111",
+   "industry": "农化制品",
+   "stat": "2天2板",
+   "reason": "农化制品（公司提示：关于股票交易异常波动暨风险提示的公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动暨风险提示的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000525&announcementId=1225739366&orgId=gssz0000525&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动暨风险提示的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000525/AN202612221832995664.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603080",
+   "name": "新疆火炬",
+   "boards": 2,
+   "first_time": "1118",
+   "industry": "燃气Ⅱ",
+   "stat": "2天2板",
+   "reason": "燃气Ⅱ（公司提示：股票交易风险提示公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603080&announcementId=1225738425&orgId=gfbj0832099&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：新疆火炬股票交易风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603080/AN202612221832990338.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001325",
+   "name": "元创股份",
+   "boards": 2,
+   "first_time": "1306",
+   "industry": "橡胶",
+   "stat": "2天2板",
+   "reason": "橡胶（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001325&announcementId=1225739137&orgId=9900048038&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/001325/AN202612221832994166.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603293",
+   "name": "埃泰克",
+   "boards": 2,
+   "first_time": "1434",
+   "industry": "汽车零部",
+   "stat": "2天2板",
+   "reason": "汽车题材（同题材涨停 5 家）（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603293&announcementId=1225739234&orgId=9900063176&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603293/AN202612221832993258.html"
+    },
+    {
+     "kind": "题材",
+     "text": "汽车：中国汽车芯片联盟与RISC-V国际协会开启战略合作",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569651"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000908",
+   "name": "石药景峰",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "化学制药",
+   "stat": "1天1板",
+   "reason": "关于回购公司股份方案的公告",
+   "confidence": "高",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购公司股份方案的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000908&announcementId=1225736532&orgId=gssz0000908&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "公司",
+     "text": "石药景峰：拟以不低于5000万元且不超过1亿元回购股份，价格不超过6.92元/股，用于员工持股计划或股权激励",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218404"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603178",
+   "name": "圣龙股份",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念局部活跃，圣龙股份、铭利达涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "301268",
+   "name": "铭利达",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念局部活跃，圣龙股份、铭利达涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603677",
+   "name": "奇精机械",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "家电零部",
+   "stat": "1天1板",
+   "reason": "消费题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "消费：秘鲁总统藤森表示，受气温持续升高、能源需求增加影响，秘鲁政府将宣布国家电力系统进",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223063005124800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "003026",
+   "name": "中晶科技",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "半导体材料板块异动拉升 中晶科技直线涨停",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "半导体材料板块异动拉升 中晶科技直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568465"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：中国汽车芯片联盟与RISC-V国际协会开启战略合作",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569651"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000985",
+   "name": "大庆华科",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "炼化及贸",
+   "stat": "1天1板",
+   "reason": "油气题材",
+   "confidence": "低",
+   "themes": [
+    "油气"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002662",
+   "name": "峰璟股份",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：中国汽车芯片联盟与RISC-V国际协会开启战略合作",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569651"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603352",
+   "name": "至信股份",
+   "boards": 1,
+   "first_time": "0953",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：中国汽车芯片联盟与RISC-V国际协会开启战略合作",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569651"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603719",
+   "name": "良品铺子",
+   "boards": 1,
+   "first_time": "1002",
+   "industry": "休闲食品",
+   "stat": "1天1板",
+   "reason": "消费走强",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "食品股短线冲高 来伊份、良品铺子涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612223961106170.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股走强，来伊份2连板，良品铺子、安记食品涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品等消费股表现活跃，来伊份、日辰股份、安记食品、良品铺子涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218915"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：秘鲁总统藤森表示，受气温持续升高、能源需求增加影响，秘鲁政府将宣布国家电力系统进",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223063005124800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002918",
+   "name": "蒙娜丽莎",
+   "boards": 1,
+   "first_time": "1014",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "家居用品",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000795",
+   "name": "英洛华",
+   "boards": 1,
+   "first_time": "1017",
+   "industry": "金属新材",
+   "stat": "1天1板",
+   "reason": "稀土走强",
+   "confidence": "中",
+   "themes": [
+    "稀土"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "稀土英洛华涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002366",
+   "name": "融发核电",
+   "boards": 1,
+   "first_time": "1027",
+   "industry": "其他电源",
+   "stat": "1天1板",
+   "reason": "可控核聚变概念短线拉升 融发核电直线涨停",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念短线拉升 融发核电直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568527"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603069",
+   "name": "海汽集团",
+   "boards": 1,
+   "first_time": "1039",
+   "industry": "铁路公路",
+   "stat": "3天2板",
+   "reason": "海南自贸走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603069&announcementId=1225739228&orgId=9900024949&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：海汽集团股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603069/AN202612221832993236.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "海南自贸概念回暖，海汽集团3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    },
+    {
+     "kind": "盘面",
+     "text": "海南自贸概念逆势走强，海汽集团、凯撒旅业涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218915"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603696",
+   "name": "安记食品",
+   "boards": 1,
+   "first_time": "1053",
+   "industry": "调味发酵",
+   "stat": "1天1板",
+   "reason": "消费走强",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "食品股走强，来伊份2连板，良品铺子、安记食品涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品等消费股表现活跃，来伊份、日辰股份、安记食品、良品铺子涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218915"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：秘鲁总统藤森表示，受气温持续升高、能源需求增加影响，秘鲁政府将宣布国家电力系统进",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223063005124800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603395",
+   "name": "红四方",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "农化制品",
+   "stat": "1天1板",
+   "reason": "农化制品",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002642",
+   "name": "荣联科技",
+   "boards": 1,
+   "first_time": "1317",
+   "industry": "IT服务Ⅱ",
+   "stat": "3天2板",
+   "reason": "系统集成项目尚未签署正式合同，未开展国产芯片设计生产业务",
+   "confidence": "高",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002642&announcementId=1225739491&orgId=9900021847&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002642/AN202612221832995776.html"
+    },
+    {
+     "kind": "公司",
+     "text": "三天两板荣联科技：系统集成项目尚未签署正式合同，未开展国产芯片设计生产业务",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261222194856710800"
+    },
+    {
+     "kind": "公司",
+     "text": "华为算力概念局部异动 荣联科技3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568687"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002406",
+   "name": "远东传动",
+   "boards": 1,
+   "first_time": "1330",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：中国汽车芯片联盟与RISC-V国际协会开启战略合作",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569651"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603755",
+   "name": "日辰股份",
+   "boards": 1,
+   "first_time": "1352",
+   "industry": "调味发酵",
+   "stat": "1天1板",
+   "reason": "消费走强",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "食品等消费股表现活跃，来伊份、日辰股份、安记食品、良品铺子涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3218915"
+    },
+    {
+     "kind": "盘面",
+     "text": "元祖股份、甘源食品、三只松鼠、西麦食品、日辰股份跟涨",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612223961106170.html"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：秘鲁总统藤森表示，受气温持续升高、能源需求增加影响，秘鲁政府将宣布国家电力系统进",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223063005124800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603196",
+   "name": "璞源材料",
+   "boards": 1,
+   "first_time": "1414",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "锂电储能题材",
+   "confidence": "低",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
