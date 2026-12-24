@@ -1,0 +1,913 @@
+{
+ "trade_date": "2026-12-24",
+ "coverage": 65.6,
+ "announced": 9,
+ "stocks": [
+  {
+   "code": "000573",
+   "name": "粤宏远Ａ",
+   "boards": 5,
+   "first_time": "0930",
+   "industry": "房地产开",
+   "stat": "12天6板",
+   "reason": "房地产题材（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000573&announcementId=1225739673&orgId=gssz0000573&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：粤宏远Ａ:股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000573/AN202612221832996750.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000795",
+   "name": "英洛华",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "金属新材",
+   "stat": "2天2板",
+   "reason": "算力走强（公司提示：关于股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "机器人",
+    "稀土"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000795&announcementId=1225741611&orgId=gssz0000795&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000795/AN202612231833052047.html"
+    },
+    {
+     "kind": "公司",
+     "text": "稀土永磁概念反复活跃 英洛华2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569716"
+    },
+    {
+     "kind": "盘面",
+     "text": "公司应用到机器人、液冷行业的产品收入占比极低2连板英洛华",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4393641.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "稀土英洛华涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568853"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002918",
+   "name": "蒙娜丽莎",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "家居用品",
+   "stat": "2天2板",
+   "reason": "家居用品（公司提示：关于股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002918&announcementId=1225740304&orgId=9900033052&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002918/AN202612231833045473.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 2,
+   "first_time": "0934",
+   "industry": "汽车零部",
+   "stat": "2天2板",
+   "reason": "人形机器人走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002101&announcementId=1225741735&orgId=9900001761&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002101/AN202612231833052539.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘人形机器人概念探底回升，新疆火炬触及涨停，此前粤宏远A走出5连板，广东鸿图2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569767"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603696",
+   "name": "安记食品",
+   "boards": 2,
+   "first_time": "1032",
+   "industry": "调味发酵",
+   "stat": "2天2板",
+   "reason": "消费走强（公司提示：股份有限公司关于公司股票交易异常波动…）",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603696&announcementId=1225740702&orgId=9900023456&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：安记食品股份有限公司关于公司股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603696/AN202612231833047374.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费股局部活跃，安记食品、同庆楼、好当家等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：兆易创新发布NORD工艺SPI NOR Flash新品",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504280.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002005",
+   "name": "德豪润达",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "小家电",
+   "stat": "4天2板",
+   "reason": "关于公司签署投资意向协议的公告",
+   "confidence": "高",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：关于公司签署投资意向协议的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002005&announcementId=1225738584&orgId=gssz0002005&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "重大合同：关于公司签署投资意向协议的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002005/AN202612221832991572.html"
+    },
+    {
+     "kind": "公司",
+     "text": "德豪润达：拟现金收购临港元企51%股权并取得控制权",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261222173638684800"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：兆易创新发布NORD工艺SPI NOR Flash新品",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504280.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002969",
+   "name": "嘉美包装",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "包装印刷",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603221",
+   "name": "爱丽家居",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "家居用品",
+   "stat": "3天2板",
+   "reason": "爱丽家居拟收购欧康诺92.27%股权 切入存储测试设备领域",
+   "confidence": "高",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "爱丽家居拟收购欧康诺92.27%股权 切入存储测试设备领域",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962655819.html"
+    },
+    {
+     "kind": "公司",
+     "text": "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570797"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "通信设备",
+   "stat": "3天2板",
+   "reason": "量子科技走强",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "量子科技概念午后再度拉升 恒宝股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2567623"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘量子科技概念震荡回升，东信和平4天2板，此前恒宝股份3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569753"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念震荡回升，东信和平4天2板，恒宝股份3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "605108",
+   "name": "同庆楼",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "酒店餐饮",
+   "stat": "1天1板",
+   "reason": "消费走强",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费股局部活跃，安记食品、同庆楼、好当家等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：兆易创新发布NORD工艺SPI NOR Flash新品",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504280.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002584",
+   "name": "西陇科学",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "电子化学",
+   "stat": "1天1板",
+   "reason": "光刻机、光刻胶走强",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念盘中拉升，西陇科学、东方嘉盛、华亚智能等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002519",
+   "name": "银河电子",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "军工电子",
+   "stat": "1天1板",
+   "reason": "军工题材",
+   "confidence": "低",
+   "themes": [
+    "军工"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "003043",
+   "name": "华亚智能",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "光刻机、光刻胶走强",
+   "confidence": "中",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "半导体设备板块震荡回升 华亚智能、奥普光电双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569738"
+    },
+    {
+     "kind": "公司",
+     "text": "光刻机概念股盘初冲高 华亚智能触及涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962115069.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念盘中拉升，西陇科学、东方嘉盛、华亚智能等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002197",
+   "name": "证通电子",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "锂电储能走强",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "华为算力概念局部异动 证通电子回封涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570057"
+    },
+    {
+     "kind": "盘面",
+     "text": "九阳股份、证通电子、东信和平、宁德时代获主力资金净流入居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603578",
+   "name": "三星新材",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "家电零部",
+   "stat": "5天4板",
+   "reason": "玻璃走强（公司提示：关于公司股票交易风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603578&announcementId=1225735680&orgId=gfbj0831645&announcementTime=2026-12-22"
+    },
+    {
+     "kind": "盘面",
+     "text": "玻璃板块三星新材（3板）低开3.55%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2568446"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：兆易创新发布NORD工艺SPI NOR Flash新品",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504280.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "301655",
+   "name": "绿控传动",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 3 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：特斯拉首次向个人客户交付Cybercab 美国安全合规调查仍未结束",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612243962684496.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002191",
+   "name": "劲嘉股份",
+   "boards": 1,
+   "first_time": "0942",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "包装印刷",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001296",
+   "name": "长江材料",
+   "boards": 1,
+   "first_time": "0943",
+   "industry": "非金属材",
+   "stat": "1天1板",
+   "reason": "3D打印概念异动拉升 长江材料涨停",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "3D打印概念异动拉升 长江材料涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569747"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "boards": 1,
+   "first_time": "0943",
+   "industry": "农产品加",
+   "stat": "1天1板",
+   "reason": "消费走强（公司提示：股票交易异常波动暨风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "消费",
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002086&announcementId=1225740934&orgId=9900001344&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002086/AN202612231833048900.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "东方海洋主力资金净流入11.63亿元居首位",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：兆易创新发布NORD工艺SPI NOR Flash新品",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504280.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "通信设备",
+   "stat": "4天2板",
+   "reason": "量子科技走强",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "量子科技概念震荡回升 东信和平4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569753"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念震荡回升，东信和平4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "九阳股份、证通电子、东信和平、宁德时代获主力资金净流入居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603307",
+   "name": "扬州金泉",
+   "boards": 1,
+   "first_time": "0948",
+   "industry": "服装家纺",
+   "stat": "4天2板",
+   "reason": "服装家纺（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603307&announcementId=1225740298&orgId=9900046649&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：扬州金泉股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603307/AN202612231833044289.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002889",
+   "name": "东方嘉盛",
+   "boards": 1,
+   "first_time": "0957",
+   "industry": "物流",
+   "stat": "1天1板",
+   "reason": "光刻机、光刻胶走强",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念表现活跃，东方嘉盛、西陇科学、华亚智能涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机、光刻胶概念盘中拉升，西陇科学、东方嘉盛、华亚智能等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603880",
+   "name": "南卫股份",
+   "boards": 1,
+   "first_time": "1004",
+   "industry": "医疗器械",
+   "stat": "1天1板",
+   "reason": "实际控制人李平被检察机关批准逮捕",
+   "confidence": "高",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "南卫股份：实际控制人李平被检察机关批准逮捕",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261222191208007800"
+    },
+    {
+     "kind": "公司",
+     "text": "南卫股份：实控人李平被检察机关批准逮捕 此前因涉嫌内幕交易罪被刑事拘留",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569300"
+    },
+    {
+     "kind": "盘面",
+     "text": "南卫股份开盘后迅速拉升",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962642670.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600467",
+   "name": "好当家",
+   "boards": 1,
+   "first_time": "1021",
+   "industry": "渔业",
+   "stat": "1天1板",
+   "reason": "消费走强",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "食品股反复活跃，安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "消费股局部活跃，安记食品、同庆楼、好当家等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3219553"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：兆易创新发布NORD工艺SPI NOR Flash新品",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103504280.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603122",
+   "name": "合富中国",
+   "boards": 1,
+   "first_time": "1101",
+   "industry": "医药商业",
+   "stat": "1天1板",
+   "reason": "医药题材",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001278",
+   "name": "一彬科技",
+   "boards": 1,
+   "first_time": "1300",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 3 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：特斯拉首次向个人客户交付Cybercab 美国安全合规调查仍未结束",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612243962684496.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "003012",
+   "name": "东鹏控股",
+   "boards": 1,
+   "first_time": "1306",
+   "industry": "家居用品",
+   "stat": "1天1板",
+   "reason": "家居用品",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002242",
+   "name": "九阳股份",
+   "boards": 1,
+   "first_time": "1322",
+   "industry": "小家电",
+   "stat": "1天1板",
+   "reason": "锂电储能走强",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "九阳股份、证通电子、东信和平、宁德时代获主力资金净流入居前",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603335",
+   "name": "迪生力",
+   "boards": 1,
+   "first_time": "1407",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 3 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：特斯拉首次向个人客户交付Cybercab 美国安全合规调查仍未结束",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612243962684496.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "003039",
+   "name": "顺控发展",
+   "boards": 1,
+   "first_time": "1430",
+   "industry": "环境治理",
+   "stat": "1天1板",
+   "reason": "环境治理",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002696",
+   "name": "百洋股份",
+   "boards": 1,
+   "first_time": "1430",
+   "industry": "饲料",
+   "stat": "4天2板",
+   "reason": "农业题材",
+   "confidence": "低",
+   "themes": [
+    "农业"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "300056",
+   "name": "中创环保",
+   "boards": 1,
+   "first_time": "1440",
+   "industry": "环保设备",
+   "stat": "4天2板",
+   "reason": "环保设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
