@@ -1,0 +1,1659 @@
+{
+ "trade_date": "2026-12-25",
+ "coverage": 56.5,
+ "announced": 17,
+ "stocks": [
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 3,
+   "first_time": "0931",
+   "industry": "汽车零部",
+   "stat": "3天3板",
+   "reason": "机器人走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002101&announcementId=1225741735&orgId=9900001761&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002101/AN202612231833052539.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念股广东鸿图（2板）高开5.56%、英洛华（2板）低开5.75%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571201"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘人形机器人概念探底回升，新疆火炬触及涨停，此前粤宏远A走出5连板，广东鸿图2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569767"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002969",
+   "name": "嘉美包装",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "包装印刷",
+   "stat": "6天3板",
+   "reason": "包装印刷（公司提示：不涉及俞浩关联企业经营的机器人）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002969&announcementId=1225743851&orgId=9900037304&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002969/AN202612241833099530.html"
+    },
+    {
+     "kind": "公司",
+     "text": "6天3板嘉美包装：不涉及俞浩关联企业经营的机器人、扫地机器人等相关业务",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572067"
+    },
+    {
+     "kind": "盘面",
+     "text": "由俞浩间接控股的嘉美包装连续两个交易日涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612253963700330.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "通信设备",
+   "stat": "4天3板",
+   "reason": "网络安全、量子科技走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002104&announcementId=1225744096&orgId=9900001841&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002104/AN202612241833100012.html"
+    },
+    {
+     "kind": "公司",
+     "text": "恒宝股份“4天3板”后提示风险：抗量子密码尚无收入 前三季度亏损逾7100万元",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612253963917195.html"
+    },
+    {
+     "kind": "公司",
+     "text": "12月25日投资避雷针：人气股东信和平、恒宝股份提示风险 尚无量子密码领域收入",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612253963958442.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "AI应用分支数据安全板块同样大涨，东信和平、恒宝股份2连板",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念反复活跃，启明信息、东信和平、天融信、恒宝股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603221",
+   "name": "爱丽家居",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "家居用品",
+   "stat": "4天3板",
+   "reason": "爱丽家居拟收购欧康诺92.27%股权 切入存储测试设备领域",
+   "confidence": "高",
+   "themes": [
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603221&announcementId=1225744127&orgId=9900038307&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：爱丽家居科技股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603221/AN202612241833099730.html"
+    },
+    {
+     "kind": "公司",
+     "text": "爱丽家居拟收购欧康诺92.27%股权 切入存储测试设备领域",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962655819.html"
+    },
+    {
+     "kind": "公司",
+     "text": "3天2板爱丽家居：拟5.997亿元收购存储测试设备公司欧康诺92.27%股权",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570797"
+    },
+    {
+     "kind": "盘面",
+     "text": "芯片产业链的蒙娜丽莎（2板）竞价涨停、爱丽家居（3天2板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571201"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002005",
+   "name": "德豪润达",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "小家电",
+   "stat": "5天3板",
+   "reason": "关于公司签署投资意向协议的公告",
+   "confidence": "高",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：关于公司签署投资意向协议的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002005&announcementId=1225738584&orgId=gssz0002005&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动暨风险提示的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002005&announcementId=1225743717&orgId=gssz0002005&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：家电行业以旧换新政策迎来重要窗口期",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220616"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603122",
+   "name": "合富中国",
+   "boards": 2,
+   "first_time": "0934",
+   "industry": "医药商业",
+   "stat": "2天2板",
+   "reason": "医药题材（同题材涨停 6 家）（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603122&announcementId=1225743252&orgId=nssc1000089&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：合富中国股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603122/AN202612241833093309.html"
+    },
+    {
+     "kind": "题材",
+     "text": "医药：对外授权交易规模再创新高，创新药产业国际化能力逐步提升",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220577"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002017",
+   "name": "东信和平",
+   "boards": 2,
+   "first_time": "0958",
+   "industry": "通信设备",
+   "stat": "12天6板",
+   "reason": "网络安全、量子科技走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002017&announcementId=1225743802&orgId=gssz0002017&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002017/AN202612241833098389.html"
+    },
+    {
+     "kind": "公司",
+     "text": "12月25日投资避雷针：人气股东信和平、恒宝股份提示风险 尚无量子密码领域收入",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612253963958442.html"
+    },
+    {
+     "kind": "公司",
+     "text": "十二天六板东信和平：截至目前尚未产生后量子密码领域相关收入",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261224184951983800"
+    },
+    {
+     "kind": "盘面",
+     "text": "AI应用分支数据安全板块同样大涨，东信和平、恒宝股份2连板",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念反复活跃，启明信息、东信和平、天融信、恒宝股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002086",
+   "name": "东方海洋",
+   "boards": 2,
+   "first_time": "1402",
+   "industry": "农产品加",
+   "stat": "2天2板",
+   "reason": "消费走强（公司提示：股票交易异常波动暨风险提示公告）",
+   "confidence": "中",
+   "themes": [
+    "消费",
+    "农业"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002086&announcementId=1225740934&orgId=9900001344&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动暨风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002086/AN202612231833048900.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "安记食品2连板，同庆楼、好当家、东方海洋涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570163"
+    },
+    {
+     "kind": "盘面",
+     "text": "东方海洋主力资金净流入11.63亿元居首位",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223153009371800"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：家电行业以旧换新政策迎来重要窗口期",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220616"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002212",
+   "name": "天融信",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "软件开发",
+   "stat": "4天2板",
+   "reason": "网络安全、量子科技走强",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "天融信：公司已做好后量子密码业务布局",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4393729.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念反复活跃，启明信息、东信和平、天融信、恒宝股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念走强，恒宝股份4天3板，东信和平5天3板，天融信、楚天龙涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：证券时报：AI时代，网络安全要防在事发之前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfk7129908.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "601777",
+   "name": "千里科技",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "乘用车",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572267"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600293",
+   "name": "三峡新材",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "玻璃玻纤",
+   "stat": "1天1板",
+   "reason": "调整重组方案并增加配套募资至12亿元",
+   "confidence": "高",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重组并购：湖北三峡新型建材股份有限公司董事会关于本次交易是否构成重大资产重组、关联交易及重组上市的说明",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600293&announcementId=1225741956&orgId=gssh0600293&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "重组并购：湖北三峡新型建材股份有限公司董事会关于重组履行法定程序的完备性、合规性及提交的法律文件的有效性的说明",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600293&announcementId=1225741955&orgId=gssh0600293&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公司",
+     "text": "三峡新材：调整重组方案并增加配套募资至12亿元",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570855"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603284",
+   "name": "林平发展",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "造纸",
+   "stat": "1天1板",
+   "reason": "造纸",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603106",
+   "name": "恒银科技",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "人工智能走强",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "AI应用分支数据安全板块同样大涨，东信和平、恒宝股份2连板，恒银科技、启明信息等股封…",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001326",
+   "name": "联域股份",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "照明设备",
+   "stat": "4天2板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念日内涨势扩大，斯菱智驱、恒工精密20cm涨停，此前秦川机床、光洋股份、杰克科技、联域股份等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603348",
+   "name": "文灿股份",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念股集体爆发，斯菱智驱、文灿股份、宁波东力、双环传动等20余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002903",
+   "name": "宇环数控",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "通用设备",
+   "stat": "4天2板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002292",
+   "name": "奥飞娱乐",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "文娱用品",
+   "stat": "1天1板",
+   "reason": "AI漫剧概念局部活跃 奥飞娱乐直线涨停",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "AI漫剧概念局部活跃 奥飞娱乐直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571215"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000837",
+   "name": "秦川机床",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念日内涨势扩大，斯菱智驱、恒工精密20cm涨停，此前秦川机床、光洋股份、杰克科技、联域股份等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002347",
+   "name": "泰尔股份",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "通用设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603926",
+   "name": "铁流股份",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "汽车零部",
+   "stat": "8天4板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "003040",
+   "name": "楚天龙",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "网络安全走强",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于控股股东部分股份解除质押的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=003040&announcementId=1225742372&orgId=9900041451&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：关于控股股东部分股份解除质押的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/003040/AN202612241833089334.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念走强，恒宝股份4天3板，东信和平5天3板，天融信、楚天龙涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘量子科技概念震荡回升，东信和平4天2板，此前恒宝股份3天2板，楚天龙、安妮股份、电科网安、雄帝科技等冲高",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2569753"
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：证券时报：AI时代，网络安全要防在事发之前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfk7129908.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000026",
+   "name": "飞亚达",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "饰品",
+   "stat": "1天1板",
+   "reason": "饰品",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002708",
+   "name": "光洋股份",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念日内涨势扩大，斯菱智驱、恒工精密20cm涨停，此前秦川机床、光洋股份、杰克科技、联域股份等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603028",
+   "name": "赛福天",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "通用设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603626",
+   "name": "科森科技",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "消费电子题材",
+   "confidence": "低",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001339",
+   "name": "智微智能",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "关于2026年度向特定对象发行股票申请获得深圳证券交易所上市…",
+   "confidence": "高",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "融资：关于2026年度向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001339&announcementId=1225740257&orgId=9900049006&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "融资：关于2026年度向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/001339/AN202612231833045228.html"
+    },
+    {
+     "kind": "公司",
+     "text": "智微智能：向特定对象发行股票申请获深交所审核通过",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261223170550812800"
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：证券时报：AI时代，网络安全要防在事发之前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfk7129908.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "301119",
+   "name": "正强股份",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572267"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002472",
+   "name": "双环传动",
+   "boards": 1,
+   "first_time": "0948",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念股集体爆发，斯菱智驱、文灿股份、宁波东力、双环传动等20余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603270",
+   "name": "金帝股份",
+   "boards": 1,
+   "first_time": "0950",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "通用设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002126",
+   "name": "银轮股份",
+   "boards": 1,
+   "first_time": "0954",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572267"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603337",
+   "name": "杰克科技",
+   "boards": 1,
+   "first_time": "0956",
+   "industry": "专用设备",
+   "stat": "1天1板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念日内涨势扩大，斯菱智驱、恒工精密20cm涨停，此前秦川机床、光洋股份、杰克科技、联域股份等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002164",
+   "name": "宁波东力",
+   "boards": 1,
+   "first_time": "1000",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念股集体爆发，斯菱智驱、文灿股份、宁波东力、双环传动等20余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念震荡回落，锋龙股份触及跌停，大业股份、斯菱智驱、鹿山新材、万向钱潮、德马科技、征和工业、五洲新春、宁波东力跟跌",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570067"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603755",
+   "name": "日辰股份",
+   "boards": 1,
+   "first_time": "1000",
+   "industry": "调味发酵",
+   "stat": "3天2板",
+   "reason": "调味发酵（公司提示：青岛日辰食品股份有限公司股票交易异常…）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：青岛日辰食品股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603755&announcementId=1225743427&orgId=9900035535&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：青岛日辰食品股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603755/AN202612241833096463.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "301261",
+   "name": "恒工精密",
+   "boards": 1,
+   "first_time": "1007",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人产业链全线爆发，斯菱智驱、恒工精密、柯力传感等20余股涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念日内涨势扩大，斯菱智驱、恒工精密20cm涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600114",
+   "name": "东睦股份",
+   "boards": 1,
+   "first_time": "1008",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "3D打印走强",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "3D打印概念表现活跃，东睦股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    },
+    {
+     "kind": "盘面",
+     "text": "3D打印概念震荡走高，华曙高科涨超10%，思看科技、东睦股份、金橙子、铂力特、爱迪特跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571230"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600721",
+   "name": "百花医药",
+   "boards": 1,
+   "first_time": "1009",
+   "industry": "医疗服务",
+   "stat": "1天1板",
+   "reason": "医药题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "医药：对外授权交易规模再创新高，创新药产业国际化能力逐步提升",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220577"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "301550",
+   "name": "斯菱智驱",
+   "boards": 1,
+   "first_time": "1012",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "人形机器人概念涨势扩大 斯菱智驱等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人产业链全线爆发，斯菱智驱、恒工精密、柯力传感等20余股涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念股集体爆发，斯菱智驱、文灿股份、宁波东力、双环传动等20余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002979",
+   "name": "雷赛智能",
+   "boards": 1,
+   "first_time": "1012",
+   "industry": "自动化设",
+   "stat": "1天1板",
+   "reason": "自动化设",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002870",
+   "name": "香山股份",
+   "boards": 1,
+   "first_time": "1013",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572267"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603976",
+   "name": "正川股份",
+   "boards": 1,
+   "first_time": "1020",
+   "industry": "医疗器械",
+   "stat": "1天1板",
+   "reason": "医药题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "医药：对外授权交易规模再创新高，创新药产业国际化能力逐步提升",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220577"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603915",
+   "name": "国茂股份",
+   "boards": 1,
+   "first_time": "1021",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "通用设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603009",
+   "name": "北特科技",
+   "boards": 1,
+   "first_time": "1023",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572267"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000700",
+   "name": "模塑科技",
+   "boards": 1,
+   "first_time": "1025",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "汽车：纳斯达克中国金龙指数涨幅超3% 热门中概股普涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572267"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603112",
+   "name": "华翔股份",
+   "boards": 1,
+   "first_time": "1026",
+   "industry": "家电零部",
+   "stat": "1天1板",
+   "reason": "关于持股5%以上股东非公开发行可交换公司债券完成摘牌暨拟办理…",
+   "confidence": "高",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "融资：关于持股5%以上股东非公开发行可交换公司债券完成摘牌暨拟办理股份解除担保及信托登记的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603112&announcementId=1225738196&orgId=9900039758&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：关于控股股东权益变动触及1%刻度的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603112&announcementId=1225743424&orgId=9900039758&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "题材",
+     "text": "消费：家电行业以旧换新政策迎来重要窗口期",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220616"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "301160",
+   "name": "翔楼新材",
+   "boards": 1,
+   "first_time": "1026",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "人形机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念日内涨势扩大，斯菱智驱、恒工精密20cm涨停，此前秦川机床、光洋股份、杰克科技、联域股份等多股涨停，翔楼新材、禾川科技、绿的谐波等多股涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571255"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000985",
+   "name": "大庆华科",
+   "boards": 1,
+   "first_time": "1030",
+   "industry": "炼化及贸",
+   "stat": "3天2板",
+   "reason": "油气题材",
+   "confidence": "低",
+   "themes": [
+    "油气"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600376",
+   "name": "首开股份",
+   "boards": 1,
+   "first_time": "1030",
+   "industry": "房地产开",
+   "stat": "9天5板",
+   "reason": "房地产题材（公司提示：关于股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600376&announcementId=1225741234&orgId=gssh0600376&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：首开股份关于股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600376/AN202612231833049648.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603135",
+   "name": "中重科技",
+   "boards": 1,
+   "first_time": "1045",
+   "industry": "专用设备",
+   "stat": "4天2板",
+   "reason": "专用设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002681",
+   "name": "奋达科技",
+   "boards": 1,
+   "first_time": "1046",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "消费电子题材",
+   "confidence": "低",
+   "themes": [
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "605288",
+   "name": "凯迪股份",
+   "boards": 1,
+   "first_time": "1046",
+   "industry": "自动化设",
+   "stat": "1天1板",
+   "reason": "自动化设（公司提示：常州市凯迪电器股份有限公司关于回购注…）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：常州市凯迪电器股份有限公司关于回购注销部分限制性股票通知债权人的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=605288&announcementId=1225736517&orgId=9900038386&announcementTime=2026-12-22"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "003033",
+   "name": "征和工业",
+   "boards": 1,
+   "first_time": "1052",
+   "industry": "摩托车及",
+   "stat": "1天1板",
+   "reason": "关于收购股权事项进展暨完成工商变更登记的公告",
+   "confidence": "高",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重组并购：关于收购股权事项进展暨完成工商变更登记的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=003033&announcementId=1225740258&orgId=9900033053&announcementTime=2026-12-24"
+    },
+    {
+     "kind": "公告",
+     "text": "重组并购：关于收购股权事项进展暨完成工商变更登记的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/003033/AN202612231833045367.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念爆发，三十余只成分股涨停，斯菱智驱20CM涨停，铁流股份8天4板，宇环数控4天2板，文灿股份、秦川机床、光洋股份、杰克科技、双环传动、征和工业涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571689"
+    },
+    {
+     "kind": "盘面",
+     "text": "人形机器人概念震荡回落，锋龙股份触及跌停，大业股份、斯菱智驱、鹿山新材、万向钱潮、德马科技、征和工业、五洲新春、宁波东力跟跌",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2570067"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603113",
+   "name": "金能科技",
+   "boards": 1,
+   "first_time": "1059",
+   "industry": "化学原料",
+   "stat": "1天1板",
+   "reason": "化工题材",
+   "confidence": "低",
+   "themes": [
+    "化工"
+   ],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603580",
+   "name": "艾艾精工",
+   "boards": 1,
+   "first_time": "1107",
+   "industry": "塑料",
+   "stat": "1天1板",
+   "reason": "塑料（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603580&announcementId=1225739526&orgId=gfbj0430599&announcementTime=2026-12-23"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600579",
+   "name": "中化装备",
+   "boards": 1,
+   "first_time": "1113",
+   "industry": "专用设备",
+   "stat": "1天1板",
+   "reason": "专用设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002232",
+   "name": "启明信息",
+   "boards": 1,
+   "first_time": "1128",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "网络安全、量子科技走强",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "AI应用分支数据安全板块同样大涨，东信和平、恒宝股份2连板，恒银科技、启明信息等股封…",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全、量子科技概念反复活跃，启明信息、东信和平、天融信、恒宝股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220214"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002172",
+   "name": "澳洋健康",
+   "boards": 1,
+   "first_time": "1321",
+   "industry": "医疗服务",
+   "stat": "1天1板",
+   "reason": "医药题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "医药：对外授权交易规模再创新高，创新药产业国际化能力逐步提升",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220577"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002724",
+   "name": "海洋王",
+   "boards": 1,
+   "first_time": "1324",
+   "industry": "照明设备",
+   "stat": "6天4板",
+   "reason": "照明设备",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000628",
+   "name": "高新发展",
+   "boards": 1,
+   "first_time": "1324",
+   "industry": "房屋建设",
+   "stat": "1天1板",
+   "reason": "房屋建设",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603662",
+   "name": "柯力传感",
+   "boards": 1,
+   "first_time": "1330",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "机器人走强",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人产业链全线爆发，斯菱智驱、恒工精密、柯力传感等20余股涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261224/c683231157.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "688265",
+   "name": "南模生物",
+   "boards": 1,
+   "first_time": "1343",
+   "industry": "医疗服务",
+   "stat": "1天1板",
+   "reason": "医药题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "医药：对外授权交易规模再创新高，创新药产业国际化能力逐步提升",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220577"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600571",
+   "name": "信雅达",
+   "boards": 1,
+   "first_time": "1422",
+   "industry": "软件开发",
+   "stat": "4天2板",
+   "reason": "数字经济题材（同题材涨停 4 家）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "数字经济：证券时报：AI时代，网络安全要防在事发之前",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-25/doc-inkfhyfk7129908.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002872",
+   "name": "天圣制药",
+   "boards": 1,
+   "first_time": "1442",
+   "industry": "化学制药",
+   "stat": "1天1板",
+   "reason": "医药题材（同题材涨停 6 家）",
+   "confidence": "低",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "医药：对外授权交易规模再创新高，创新药产业国际化能力逐步提升",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3220577"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
