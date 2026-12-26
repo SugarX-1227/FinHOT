@@ -1,0 +1,898 @@
+{
+ "trade_date": "2026-12-25",
+ "coverage": 100.0,
+ "announced": 10,
+ "stocks": [
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 4,
+   "first_time": "0925",
+   "industry": "汽车零部",
+   "stat": "4天4板",
+   "reason": "机器人关节模组壳体+低空经济+创新基金",
+   "confidence": "高",
+   "themes": [
+    "半导体",
+    "机器人",
+    "低空经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002101&announcementId=1225747753&orgId=9900001761&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002101/AN202612251833152906.html"
+    },
+    {
+     "kind": "公司",
+     "text": "“四连板”广东鸿图提示风险：动态市盈率87.33倍 机器人零部件尚未取得量产订单及收入",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612263964890976.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念股铁流股份（8天4板）高开4.76%、广东鸿图（3板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572443"
+    },
+    {
+     "kind": "盘面",
+     "text": "不销售半导体或半导体设备4连板广东鸿图",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4396811.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人关节模组壳体+低空经济+创新基金",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人关节模组壳体+低空经济+创新基金",
+   "written_by": "规则"
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "通信设备",
+   "stat": "5天4板",
+   "reason": "抗量子密码+量子安全+数字人民币+eSIM（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "前沿科技",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002104&announcementId=1225744096&orgId=9900001841&announcementTime=2026-12-25"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002104/AN202612241833100012.html"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技延续强势 天融信、恒宝股份双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572456"
+    },
+    {
+     "kind": "公司",
+     "text": "恒宝股份“4天3板”后提示风险：抗量子密码尚无收入 前三季度亏损逾7100万元",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612253963917195.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念表现活跃，天融信走出8天4板，恒宝股份走出5天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572878"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念股恒宝股份（4天3板）竞价涨停、东信和平（5天3板）高开9.87%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572443"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+量子安全+数字人民币+eSIM",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "抗量子密码+量子安全+数字人民币+eSIM",
+   "written_by": "规则"
+  },
+  {
+   "code": "603221",
+   "name": "爱丽家居",
+   "boards": 3,
+   "first_time": "0935",
+   "industry": "家居用品",
+   "stat": "5天4板",
+   "reason": "拟收购欧康诺+存储测试+PVC地板",
+   "confidence": "高",
+   "themes": [
+    "半导体",
+    "化工",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技股份有限公司股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603221&announcementId=1225747726&orgId=9900038307&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：爱丽家居科技股份有限公司股票交易风险提示公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603221/AN202612251833152319.html"
+    },
+    {
+     "kind": "公司",
+     "text": "爱丽家居拟收购欧康诺92.27%股权 切入存储测试设备领域",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612233962655819.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念股恒宝股份（4天3板）竞价涨停、东信和平（5天3板）高开9.87%，并购重组的爱丽家居（4天3板）高开1.41%、德豪润达（5天3板）低开4.17%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572443"
+    },
+    {
+     "kind": "盘面",
+     "text": "芯片产业链的蒙娜丽莎（2板）竞价涨停、爱丽家居（3天2板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571201"
+    },
+    {
+     "kind": "同花顺",
+     "text": "拟收购欧康诺+存储测试+PVC地板",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "拟收购欧康诺+存储测试+PVC地板",
+   "written_by": "规则"
+  },
+  {
+   "code": "000985",
+   "name": "大庆华科",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "炼化及贸",
+   "stat": "4天3板",
+   "reason": "石油树脂+聚丙烯+央企背景（公司提示：股份有限公司股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "油气"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000985&announcementId=1225745382&orgId=gssz0000985&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：大庆华科股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000985/AN202612251833143145.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "石油树脂+聚丙烯+央企背景",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "石油树脂+聚丙烯+央企背景",
+   "written_by": "规则"
+  },
+  {
+   "code": "002212",
+   "name": "天融信",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "8天4板",
+   "reason": "AI安全+网络安全+智算云（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002212&announcementId=1225746953&orgId=9900004142&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002212/AN202612251833148566.html"
+    },
+    {
+     "kind": "公司",
+     "text": "8天4板天融信：公司暂未形成后量子密码相关产品收入",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573193"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技延续强势 天融信、恒宝股份双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572456"
+    },
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是启明星辰、国光电器、天融信等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103507890.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念表现活跃，天融信走出8天4板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572878"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+网络安全+智算云",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI安全+网络安全+智算云",
+   "written_by": "规则"
+  },
+  {
+   "code": "600293",
+   "name": "三峡新材",
+   "boards": 2,
+   "first_time": "0932",
+   "industry": "玻璃玻纤",
+   "stat": "2天2板",
+   "reason": "重组方案调整+赛纬重组+锂电电解液+浮法玻璃（公司提示：湖北三峡新型建材股份有限公司股票交易…）",
+   "confidence": "中",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：湖北三峡新型建材股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600293&announcementId=1225745922&orgId=gssh0600293&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：湖北三峡新型建材股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600293/AN202612251833144427.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "重组方案调整+赛纬重组+锂电电解液+浮法玻璃",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "重组方案调整+赛纬重组+锂电电解液+浮法玻璃",
+   "written_by": "规则"
+  },
+  {
+   "code": "600579",
+   "name": "中化装备",
+   "boards": 2,
+   "first_time": "1413",
+   "industry": "专用设备",
+   "stat": "2天2板",
+   "reason": "机器人概念+熔盐储能+并购重组+央企（公司提示：科技（青岛）股份有限公司股票交易异常…）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技（青岛）股份有限公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600579&announcementId=1225747385&orgId=gssh0600579&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：中化装备科技(青岛)股份有限公司股票交易异常波动的公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600579/AN202612251833149742.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人概念+熔盐储能+并购重组+央企",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人概念+熔盐储能+并购重组+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "002889",
+   "name": "东方嘉盛",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "物流",
+   "stat": "3天2板",
+   "reason": "光刻机保税维修+半导体供应链+智慧仓（公司提示：不销售光刻机及零部件）",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "前沿科技",
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002889&announcementId=1225747633&orgId=9900014832&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/002889/AN202612251833152058.html"
+    },
+    {
+     "kind": "公司",
+     "text": "3天2板东方嘉盛：不销售光刻机及零部件 不涉及光刻机及零部件的研发、生产、制造",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573249"
+    },
+    {
+     "kind": "公司",
+     "text": "东方嘉盛：公司不销售光刻机及零部件 不销售半导体或半导体设备",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4396783.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "光刻机概念盘中逆势走强，麦克奥迪触及20cm涨停，此前东方嘉盛走出3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572481"
+    },
+    {
+     "kind": "盘面",
+     "text": "目前未取得与“抗量子密码”产品相关业务收入东方嘉盛",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4396811.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光刻机保税维修+半导体供应链+智慧仓",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光刻机保税维修+半导体供应链+智慧仓",
+   "written_by": "规则"
+  },
+  {
+   "code": "600868",
+   "name": "梅雁吉祥",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "锑银矿开采过审+水电+BPO",
+   "confidence": "中",
+   "themes": [
+    "电力",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "锑银矿开采过审+水电+BPO",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "锑银矿开采过审+水电+BPO",
+   "written_by": "规则"
+  },
+  {
+   "code": "600392",
+   "name": "盛和资源",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "小金属",
+   "stat": "1天1板",
+   "reason": "稀土+股权转让+财政部实控（公司提示：控股股份有限公司关于转让控股子公司部…）",
+   "confidence": "中",
+   "themes": [
+    "稀土",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：控股股份有限公司关于转让控股子公司部分股权签署《股权转让合作协议之补充协议》的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600392&announcementId=1225739736&orgId=gssh0600392&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公告",
+     "text": "控制权变更：拟协议转让股权涉及乐山盛和稀土有限公司股东全部权益资产评估项目资产评估报告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600392&announcementId=1225739735&orgId=gssh0600392&announcementTime=2026-12-23"
+    },
+    {
+     "kind": "公司",
+     "text": "稀土永磁板块盘初拉升 盛和资源涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612253964176624.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "稀土+股权转让+财政部实控",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "稀土+股权转让+财政部实控",
+   "written_by": "规则"
+  },
+  {
+   "code": "603138",
+   "name": "海量数据",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数据安全+定增募投+数据库",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "数据要素、AI语料概念逆势走强 海量数据涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572463"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据安全+定增募投+数据库",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "数据安全+定增募投+数据库",
+   "written_by": "规则"
+  },
+  {
+   "code": "600058",
+   "name": "五矿发展",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "贸易Ⅱ",
+   "stat": "1天1板",
+   "reason": "金属贸易+铁矿资产注入+央企",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "金属贸易+铁矿资产注入+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“央企50”概念（+0.10%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "金属贸易+铁矿资产注入+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "002702",
+   "name": "海欣食品",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "食品加工",
+   "stat": "1天1板",
+   "reason": "大消费+速冻食品+山姆渠道",
+   "confidence": "中",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "大消费+速冻食品+山姆渠道",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "大消费+速冻食品+山姆渠道",
+   "written_by": "规则"
+  },
+  {
+   "code": "002012",
+   "name": "凯恩股份",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "造纸",
+   "stat": "1天1板",
+   "reason": "特种纸+烟用接装纸原纸+以纸代塑+海外拓展",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "特种纸+烟用接装纸原纸+以纸代塑+海外拓展",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "特种纸+烟用接装纸原纸+以纸代塑+海外拓展",
+   "written_by": "规则"
+  },
+  {
+   "code": "002474",
+   "name": "榕基软件",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "信息安全+智能政务一体机+华为合作+信创政务",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "信息安全+智能政务一体机+华为合作+信创政务",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "信息安全+智能政务一体机+华为合作+信创政务",
+   "written_by": "规则"
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "boards": 1,
+   "first_time": "0951",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "AI安全+数据安全+前三季度扭亏",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是启明星辰、国光电器、天融信等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103507890.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+数据安全+前三季度扭亏",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“信息安全”概念（+2.00%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "AI安全+数据安全+前三季度扭亏",
+   "written_by": "规则"
+  },
+  {
+   "code": "603906",
+   "name": "龙蟠科技",
+   "boards": 1,
+   "first_time": "1013",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "磷酸铁锂+宁德时代产业链+固态电池材料",
+   "confidence": "中",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "固态电池概念震荡拉升 龙蟠科技逼近涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572495"
+    },
+    {
+     "kind": "盘面",
+     "text": "固态电池概念盘中再度拉升，科恒股份20cm涨停，此前金龙羽、龙蟠科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572560"
+    },
+    {
+     "kind": "盘面",
+     "text": "固态电池龙蟠科技、科恒股份、金龙羽涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572878"
+    },
+    {
+     "kind": "同花顺",
+     "text": "磷酸铁锂+宁德时代产业链+固态电池材料",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "磷酸铁锂+宁德时代产业链+固态电池材料",
+   "written_by": "规则"
+  },
+  {
+   "code": "002235",
+   "name": "安妮股份",
+   "boards": 1,
+   "first_time": "1027",
+   "industry": "造纸",
+   "stat": "1天1板",
+   "reason": "彩票印制+数据确权+防伪溯源+控制权变更",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "彩票印制+数据确权+防伪溯源+控制权变更",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "彩票印制+数据确权+防伪溯源+控制权变更",
+   "written_by": "规则"
+  },
+  {
+   "code": "600120",
+   "name": "浙江东方",
+   "boards": 1,
+   "first_time": "1034",
+   "industry": "多元金融",
+   "stat": "1天1板",
+   "reason": "量子科技+金融控股+浙江国资",
+   "confidence": "中",
+   "themes": [
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "量子科技+金融控股+浙江国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "量子科技+金融控股+浙江国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002645",
+   "name": "华宏科技",
+   "boards": 1,
+   "first_time": "1046",
+   "industry": "环境治理",
+   "stat": "1天1板",
+   "reason": "稀土永磁+稀土氧化物+机器人",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "稀土"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "稀土永磁+稀土氧化物+机器人",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "稀土永磁+稀土氧化物+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "002882",
+   "name": "金龙羽",
+   "boards": 1,
+   "first_time": "1046",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "固态电池+电解质+机器人电池+电线电缆",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "固态电池概念盘中再度拉升，科恒股份20cm涨停，此前金龙羽、龙蟠科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572560"
+    },
+    {
+     "kind": "盘面",
+     "text": "固态电池龙蟠科技、科恒股份、金龙羽涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572878"
+    },
+    {
+     "kind": "同花顺",
+     "text": "固态电池+电解质+机器人电池+电线电缆",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "固态电池+电解质+机器人电池+电线电缆",
+   "written_by": "规则"
+  },
+  {
+   "code": "300340",
+   "name": "科恒股份",
+   "boards": 1,
+   "first_time": "1055",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "固态电池装备+稀土永磁+珠海国资",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "稀土"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "固态电池概念再度拉升 科恒股份20cm涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572560"
+    },
+    {
+     "kind": "盘面",
+     "text": "固态电池龙蟠科技、科恒股份、金龙羽涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572878"
+    },
+    {
+     "kind": "同花顺",
+     "text": "固态电池装备+稀土永磁+珠海国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "固态电池装备+稀土永磁+珠海国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "600152",
+   "name": "维科技术",
+   "boards": 1,
+   "first_time": "1104",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "钠离子储能+3GWh项目+消费电池+电子烟概念",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "有色金属",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "维科技术、厦钨新能、圣阳股份、纳科诺尔、宁新新材等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572560"
+    },
+    {
+     "kind": "同花顺",
+     "text": "钠离子储能+3GWh项目+消费电池+电子烟概念",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "钠离子储能+3GWh项目+消费电池+电子烟概念",
+   "written_by": "规则"
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "boards": 1,
+   "first_time": "1430",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "抗量子密码+AI安全+网络安全（公司提示：股份有限公司股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603232&announcementId=1225746736&orgId=9900033857&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：格尔软件股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603232/AN202612251833146936.html"
+    },
+    {
+     "kind": "公司",
+     "text": "格尔软件：抗量子密码相关业务正处于市场推广初期",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573158"
+    },
+    {
+     "kind": "公司",
+     "text": "格尔软件：将数据安全管理平台项目延期至2028年12月",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2571837"
+    },
+    {
+     "kind": "盘面",
+     "text": "量子科技概念表现活跃，天融信走出8天4板，恒宝股份走出5天4板，格尔软件涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2572878"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+AI安全+网络安全",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "抗量子密码+AI安全+网络安全",
+   "written_by": "规则"
+  }
+ ]
+}
