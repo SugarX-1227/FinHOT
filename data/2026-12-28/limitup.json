@@ -1,0 +1,556 @@
+{
+ "trade_date": "2026-12-28",
+ "coverage": 41.7,
+ "announced": 9,
+ "stocks": [
+  {
+   "code": "002101",
+   "name": "广东鸿图",
+   "boards": 4,
+   "first_time": "0925",
+   "industry": "汽车零部",
+   "stat": "4天4板",
+   "reason": "动态市盈率87.33倍 机器人零部件尚未取得量产订单及收入",
+   "confidence": "高",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002101&announcementId=1225747753&orgId=9900001761&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公司",
+     "text": "“四连板”广东鸿图提示风险：动态市盈率87.33倍 机器人零部件尚未取得量产订单及收入",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612263964890976.html"
+    },
+    {
+     "kind": "公司",
+     "text": "4连板广东鸿图：拟使用不超10亿元闲置自有资金购买银行本金安全型现金管理产品",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612273965269546.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "通信设备",
+   "stat": "5天4板",
+   "reason": "通信题材（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002104&announcementId=1225744096&orgId=9900001841&announcementTime=2026-12-25"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603221",
+   "name": "爱丽家居",
+   "boards": 3,
+   "first_time": "0935",
+   "industry": "家居用品",
+   "stat": "5天4板",
+   "reason": "家居用品（公司提示：科技股份有限公司股票交易风险提示公告）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技股份有限公司股票交易风险提示公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603221&announcementId=1225747726&orgId=9900038307&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603221&announcementId=1225744127&orgId=9900038307&announcementTime=2026-12-25"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "000985",
+   "name": "大庆华科",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "炼化及贸",
+   "stat": "4天3板",
+   "reason": "油气题材（公司提示：股份有限公司股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "油气"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000985&announcementId=1225745382&orgId=gssz0000985&announcementTime=2026-12-26"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002212",
+   "name": "天融信",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "8天4板",
+   "reason": "数字经济题材（同题材涨停 5 家）（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002212&announcementId=1225746953&orgId=9900004142&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是启明星辰、国光电器、天融信等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103507890.html"
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：国家统计局：1—11月份汽车制造业利润同比下降28.5%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573591"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600293",
+   "name": "三峡新材",
+   "boards": 2,
+   "first_time": "0932",
+   "industry": "玻璃玻纤",
+   "stat": "2天2板",
+   "reason": "玻璃玻纤（公司提示：湖北三峡新型建材股份有限公司股票交易…）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：湖北三峡新型建材股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600293&announcementId=1225745922&orgId=gssh0600293&announcementTime=2026-12-26"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600579",
+   "name": "中化装备",
+   "boards": 2,
+   "first_time": "1413",
+   "industry": "专用设备",
+   "stat": "2天2板",
+   "reason": "专用设备（公司提示：科技（青岛）股份有限公司股票交易异常…）",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：科技（青岛）股份有限公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600579&announcementId=1225747385&orgId=gssh0600579&announcementTime=2026-12-26"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002889",
+   "name": "东方嘉盛",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "物流",
+   "stat": "3天2板",
+   "reason": "航运物流题材（公司提示：股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "航运物流"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002889&announcementId=1225747633&orgId=9900014832&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "题材",
+     "text": "航运物流：陈茂波：香港今年经济表现胜于预期",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221300"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600868",
+   "name": "梅雁吉祥",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "电力",
+   "stat": "1天1板",
+   "reason": "电力题材",
+   "confidence": "低",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "电力：国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573583"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600392",
+   "name": "盛和资源",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "小金属",
+   "stat": "1天1板",
+   "reason": "有色金属题材",
+   "confidence": "低",
+   "themes": [
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "有色金属：中信建投：铝价已逼近18000第一目标位",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103508718.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603138",
+   "name": "海量数据",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数字经济题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "数字经济：国家统计局：1—11月份汽车制造业利润同比下降28.5%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573591"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600058",
+   "name": "五矿发展",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "贸易Ⅱ",
+   "stat": "1天1板",
+   "reason": "贸易Ⅱ",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002702",
+   "name": "海欣食品",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "食品加工",
+   "stat": "1天1板",
+   "reason": "消费题材",
+   "confidence": "低",
+   "themes": [
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "消费：国家统计局：1—11月份汽车制造业利润同比下降28.5%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573591"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002012",
+   "name": "凯恩股份",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "造纸",
+   "stat": "1天1板",
+   "reason": "造纸",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002474",
+   "name": "榕基软件",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "数字经济题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "数字经济：国家统计局：1—11月份汽车制造业利润同比下降28.5%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573591"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "boards": 1,
+   "first_time": "0951",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数字经济题材（同题材涨停 5 家）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "净买入较多个股分别是启明星辰、国光电器、天融信等",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103507890.html"
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：国家统计局：1—11月份汽车制造业利润同比下降28.5%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573591"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603906",
+   "name": "龙蟠科技",
+   "boards": 1,
+   "first_time": "1013",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "锂电储能题材（同题材涨停 3 家）",
+   "confidence": "低",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "锂电储能：需求及供给侧合力拉动 锂电行业盈利普遍修复",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4397584.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002235",
+   "name": "安妮股份",
+   "boards": 1,
+   "first_time": "1027",
+   "industry": "造纸",
+   "stat": "1天1板",
+   "reason": "造纸",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600120",
+   "name": "浙江东方",
+   "boards": 1,
+   "first_time": "1034",
+   "industry": "多元金融",
+   "stat": "1天1板",
+   "reason": "多元金融",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002645",
+   "name": "华宏科技",
+   "boards": 1,
+   "first_time": "1046",
+   "industry": "环境治理",
+   "stat": "1天1板",
+   "reason": "环境治理",
+   "confidence": "低",
+   "themes": [],
+   "evidence": [],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002882",
+   "name": "金龙羽",
+   "boards": 1,
+   "first_time": "1046",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "电力题材",
+   "confidence": "低",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "电力：国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573583"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "300340",
+   "name": "科恒股份",
+   "boards": 1,
+   "first_time": "1055",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "锂电储能题材（同题材涨停 3 家）",
+   "confidence": "低",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "锂电储能：需求及供给侧合力拉动 锂电行业盈利普遍修复",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4397584.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600152",
+   "name": "维科技术",
+   "boards": 1,
+   "first_time": "1104",
+   "industry": "电池",
+   "stat": "1天1板",
+   "reason": "锂电储能题材（同题材涨停 3 家）",
+   "confidence": "低",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "锂电储能：需求及供给侧合力拉动 锂电行业盈利普遍修复",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4397584.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603232",
+   "name": "格尔软件",
+   "boards": 1,
+   "first_time": "1430",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数字经济题材（同题材涨停 5 家）（公司提示：股份有限公司股票交易异常波动公告）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603232&announcementId=1225746736&orgId=9900033857&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：国家统计局：1—11月份汽车制造业利润同比下降28.5%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573591"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
