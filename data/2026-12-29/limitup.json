@@ -1,0 +1,2108 @@
+{
+ "trade_date": "2026-12-29",
+ "coverage": 100.0,
+ "announced": 14,
+ "stocks": [
+  {
+   "code": "002212",
+   "name": "天融信",
+   "boards": 4,
+   "first_time": "0937",
+   "industry": "软件开发",
+   "stat": "10天6板",
+   "reason": "后量子密码+网络安全+AI安全（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002212&announcementId=1225746953&orgId=9900004142&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公司",
+     "text": "天融信涨停走出4连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103511009.html"
+    },
+    {
+     "kind": "公司",
+     "text": "量子科技板块高开，天融信涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261228/c683315559.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "天融信、麒麟信安、永信至诚、纬德信息涨幅居前",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221522"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念反复活跃，中新赛克、东方中科、海能达涨停，启明星辰、奇安信、浩瀚深度、天融信等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575139"
+    },
+    {
+     "kind": "同花顺",
+     "text": "后量子密码+网络安全+AI安全",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“智慧灯杆”概念（+2.63%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "后量子密码+网络安全+AI安全",
+   "written_by": "规则"
+  },
+  {
+   "code": "003016",
+   "name": "欣贺股份",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "服装家纺",
+   "stat": "2天2板",
+   "reason": "高端女装+政府补助+业绩增长",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "高端女装+政府补助+业绩增长",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“数字经济”概念（+3.31%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "高端女装+政府补助+业绩增长",
+   "written_by": "规则"
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "专用设备",
+   "stat": "2天2板",
+   "reason": "核氢储+压缩空气储能+机器人+甘肃国资（公司提示：华龙证券股份有限公司关于甘肃省国有资…）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "控制权变更：华龙证券股份有限公司关于甘肃省国有资产投资集团有限公司免于发起要约收购兰州兰石重型装备股份有限公司之持续督导意见暨持续督导总结报告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603169&announcementId=1225749860&orgId=9900023006&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "可控核聚变继续走强 兰石重装2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575137"
+    },
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念震荡拉升 兰石重装直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573974"
+    },
+    {
+     "kind": "盘面",
+     "text": "海陆重工、兰石重装、锡装股份等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221554"
+    },
+    {
+     "kind": "盘面",
+     "text": "可控核聚变概念震荡拉升，兰石重装、海陆重工、立航科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574342"
+    },
+    {
+     "kind": "同花顺",
+     "text": "核氢储+压缩空气储能+机器人+甘肃国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "核氢储+压缩空气储能+机器人+甘肃国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002520",
+   "name": "日发精机",
+   "boards": 2,
+   "first_time": "0950",
+   "industry": "通用设备",
+   "stat": "2天2板",
+   "reason": "人形机器人+工业母机+数控螺纹磨床+轴承装备",
+   "confidence": "中",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "工业母机概念盘初走强 日发精机、秦川机床双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573954"
+    },
+    {
+     "kind": "公司",
+     "text": "工业母机大爆发！日发精机涨停 关注六个方向受益标的（附股）",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612283965461134.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "工业母机概念表现活跃，秦川机床3天2板，日发精机涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574342"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念表现活跃，日发精机2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+工业母机+数控螺纹磨床+轴承装备",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“减速器”概念（+2.44%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "人形机器人+工业母机+数控螺纹磨床+轴承装备",
+   "written_by": "规则"
+  },
+  {
+   "code": "002491",
+   "name": "通鼎互联",
+   "boards": 2,
+   "first_time": "0955",
+   "industry": "通信设备",
+   "stat": "2天2板",
+   "reason": "光纤光缆+网络安全+零碳工厂",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "通信",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "光纤概念集体反弹 通鼎互联涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574014"
+    },
+    {
+     "kind": "公司",
+     "text": "光纤概念板块拉升，通鼎互联、浙江众成涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261228/c683318225.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "光纤、PCB等算力硬件股反弹，长进光子、通鼎互联、永鼎股份、中京电子等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221554"
+    },
+    {
+     "kind": "盘面",
+     "text": "光纤法尔胜、通鼎互联、永鼎股份、长进光子涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574342"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光纤光缆+网络安全+零碳工厂",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "光纤光缆+网络安全+零碳工厂",
+   "written_by": "规则"
+  },
+  {
+   "code": "600665",
+   "name": "天地源",
+   "boards": 2,
+   "first_time": "1003",
+   "industry": "房地产开",
+   "stat": "2天2板",
+   "reason": "地产剥离+重大资产重组+物业收购",
+   "confidence": "中",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "地产剥离+重大资产重组+物业收购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "地产剥离+重大资产重组+物业收购",
+   "written_by": "规则"
+  },
+  {
+   "code": "000837",
+   "name": "秦川机床",
+   "boards": 2,
+   "first_time": "1050",
+   "industry": "通用设备",
+   "stat": "4天3板",
+   "reason": "机器人零部件加工设备+RV减速器+机床",
+   "confidence": "高",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：北京金诚同达（西安）律师事务所关于秦川机床工具集团股份公司回购注销部分限制性股票的法律意见书",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000837&announcementId=1225750903&orgId=gssz0000837&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公告",
+     "text": "回购：董事会薪酬与考核委员会关于调整首期限制性股票激励计划回购价格及回购注销部分限制性股票的核查意见",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000837&announcementId=1225750902&orgId=gssz0000837&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "3天2板秦川机床：暂未直接生产销售人形机器人关节产品",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574841"
+    },
+    {
+     "kind": "公司",
+     "text": "工业母机概念盘初走强 日发精机、秦川机床双双涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573954"
+    },
+    {
+     "kind": "盘面",
+     "text": "工业母机概念表现活跃，秦川机床3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574342"
+    },
+    {
+     "kind": "盘面",
+     "text": "工业母机概念股秦川机床（3天2板）低开2.60%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575132"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人零部件加工设备+RV减速器+机床",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "机器人零部件加工设备+RV减速器+机床",
+   "written_by": "规则"
+  },
+  {
+   "code": "002912",
+   "name": "中新赛克",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "AI安全+网络安全+深圳国资",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "网络安全概念反复活跃 中新赛克等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575139"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念持续拉升，天融信10天6板，启明星辰3天2板，中新赛克、东方中科、海能达、奇安信、吉大正元等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "盘面",
+     "text": "中新赛克、东方中科、海能达、启明星辰涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103511001.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+网络安全+深圳国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“工业互联网”概念（+2.22%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "AI安全+网络安全+深圳国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002593",
+   "name": "日上集团",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "10亿投资模块智能制造+机器人+钢结构+车轮",
+   "confidence": "高",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：关于拟签订项目投资合同暨对外投资的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002593&announcementId=1225750076&orgId=9900020387&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "日上集团：拟签订项目投资合同，项目总投资约10亿元",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261228/c683343420.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "日上集团：拟10亿元投建新长诚模块智能制造基地项目",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574720"
+    },
+    {
+     "kind": "同花顺",
+     "text": "10亿投资模块智能制造+机器人+钢结构+车轮",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "10亿投资模块智能制造+机器人+钢结构+车轮",
+   "written_by": "规则"
+  },
+  {
+   "code": "002583",
+   "name": "海能达",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "量子科技+应急通信+AI专网+机器人",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "通信",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全概念反复活跃，中新赛克、东方中科、海能达涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575139"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念持续拉升，天融信10天6板，启明星辰3天2板，中新赛克、东方中科、海能达、奇安信、吉大正元等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+应急通信+AI专网+机器人",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“5G概念”（+2.28%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "量子科技+应急通信+AI专网+机器人",
+   "written_by": "规则"
+  },
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "酒店餐饮",
+   "stat": "1天1板",
+   "reason": "资产出售+中华老字号+国企改革（公司提示：关于公司股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "文旅",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000721&announcementId=1225749296&orgId=gssz0000721&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "旅游酒店概念表现活跃 西安饮食涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575141"
+    },
+    {
+     "kind": "公司",
+     "text": "旅游及酒店板块走高，西安饮食涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683362409.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "曲江文旅直线涨停，峨眉山A涨超7%，续创历史新高，此前西安饮食涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575188"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是新易盛（6.65亿元）、启明星辰（5.38亿元）、证通电子（4.21亿元）、西安饮食（4.07亿元）、吉大正元（4.03亿元）、星网锐捷（3.96亿元）、光洋股份（3.76亿元）、通鼎互联（3.45亿元）、天孚通信（3.33亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229104021865800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "资产出售+中华老字号+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：A股三大指数涨跌不一 成交额不足1.2万亿 光纤概念涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612283965565365.html"
+    }
+   ],
+   "ths_reason": "资产出售+中华老字号+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "603052",
+   "name": "可川科技",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "消费电子",
+   "stat": "1天1板",
+   "reason": "硅光芯片+CPO+功能性器件",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "半导体",
+    "消费电子"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "CPO概念震荡反弹 可川科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575146"
+    },
+    {
+     "kind": "公司",
+     "text": "消费电子板块短线拉升，可川科技涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683362488.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "算力硬件股继续反弹，星网锐捷、可川科技等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222207"
+    },
+    {
+     "kind": "同花顺",
+     "text": "硅光芯片+CPO+功能性器件",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“光通信模块”概念（+2.15%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "硅光芯片+CPO+功能性器件",
+   "written_by": "规则"
+  },
+  {
+   "code": "002819",
+   "name": "东方中科",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "通用设备",
+   "stat": "1天1板",
+   "reason": "股份注销+数字安全+量子测算+具身智能测试",
+   "confidence": "高",
+   "themes": [
+    "机器人",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于回购股份注销完成暨股份变动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002819&announcementId=1225748200&orgId=9900024446&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "东方中科：回购股份注销完成，总股本变更为2.55亿股",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261228/c683333570.shtml"
+    },
+    {
+     "kind": "公司",
+     "text": "东方中科：持股5%以上股东万里锦程持股比例被动增至6.02%",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfssvz4537917.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念反复活跃，中新赛克、东方中科、海能达涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575139"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念持续拉升，天融信10天6板，启明星辰3天2板，中新赛克、东方中科、海能达、奇安信、吉大正元等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "同花顺",
+     "text": "股份注销+数字安全+量子测算+具身智能测试",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“脑机接口”概念（+2.12%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "股份注销+数字安全+量子测算+具身智能测试",
+   "written_by": "规则"
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "软件开发",
+   "stat": "3天2板",
+   "reason": "AI安全+数据安全+中国移动协同",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "网络安全板块短线拉升，启明星辰涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683362336.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念反复活跃，中新赛克、东方中科、海能达涨停，启明星辰、奇安信、浩瀚深度、天融信等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575139"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念持续拉升，天融信10天6板，启明星辰3天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+数据安全+中国移动协同",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“题材股”概念（+2.85%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "AI安全+数据安全+中国移动协同",
+   "written_by": "规则"
+  },
+  {
+   "code": "000032",
+   "name": "深桑达Ａ",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "专业工程",
+   "stat": "1天1板",
+   "reason": "AI软件工厂+中国电子云+网络安全+数据要素",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "AI软件工厂+中国电子云+网络安全+数据要素",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“国资云概念”（+4.42%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "AI软件工厂+中国电子云+网络安全+数据要素",
+   "written_by": "规则"
+  },
+  {
+   "code": "300996",
+   "name": "普联软件",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "网络安全+控制权变更+AI应用",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全概念盘中持续走高，志晟信息触及30cm涨停，飞天诚信、云涌科技、奇安信、普联软件20cm涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575278"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘网络安全概念震荡回升，纬德信息涨超15%，天融信回封涨停，走出9天5板，永信至诚、深信服、普联软件、网宿科技、绿盟科技涨超4%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2573969"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+控制权变更+AI应用",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“AI智能体”概念（+2.80%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "网络安全+控制权变更+AI应用",
+   "written_by": "规则"
+  },
+  {
+   "code": "002829",
+   "name": "星网宇达",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "航天装备",
+   "stat": "1天1板",
+   "reason": "人形机器人+惯导+卫星通信",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "机器人",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "军工装备板块短线拉升，星网宇达涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683362465.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+惯导+卫星通信",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“百度概念”（+2.34%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：A股三大指数涨跌不一 成交额不足1.2万亿 光纤概念涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612283965565365.html"
+    }
+   ],
+   "ths_reason": "人形机器人+惯导+卫星通信",
+   "written_by": "规则"
+  },
+  {
+   "code": "002935",
+   "name": "天奥电子",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "军工电子",
+   "stat": "1天1板",
+   "reason": "量子科技+芯片原子钟+商业航天+央企",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "军工",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "军工电子板块表现活跃，天奥电子涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229113537926800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "量子科技+芯片原子钟+商业航天+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“空间站概念”（+2.58%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：美国国防部将长鑫存储移出“中国军方企业”名单",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575066"
+    }
+   ],
+   "ths_reason": "量子科技+芯片原子钟+商业航天+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "003029",
+   "name": "吉大正元",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于公司实际控制人之一的一致行动人部分股份解除质押的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=003029&announcementId=1225745078&orgId=9900039732&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念持续拉升，天融信10天6板，启明星辰3天2板，中新赛克、东方中科、海能达、奇安信、吉大正元等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是新易盛（6.65亿元）、启明星辰（5.38亿元）、证通电子（4.21亿元）、西安饮食（4.07亿元）、吉大正元（4.03亿元）、星网锐捷（3.96亿元）、光洋股份（3.76亿元）、通鼎互联（3.45亿元）、天孚通信（3.33亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229104021865800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+商用密码+数据安全+产业基金分配",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：A股三大指数涨跌不一 成交额不足1.2万亿 光纤概念涨幅居前",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612283965565365.html"
+    }
+   ],
+   "ths_reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+   "written_by": "规则"
+  },
+  {
+   "code": "688561",
+   "name": "奇安信-U",
+   "boards": 1,
+   "first_time": "0941",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "AI安全+网络安全+AI攻击风险雷达",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全概念大涨，奇安信-U、飞天诚信等多股涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4399693.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+网络安全+AI攻击风险雷达",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "AI安全+网络安全+AI攻击风险雷达",
+   "written_by": "规则"
+  },
+  {
+   "code": "300779",
+   "name": "惠城环保",
+   "boards": 1,
+   "first_time": "0944",
+   "industry": "环境治理",
+   "stat": "1天1板",
+   "reason": "废塑料化学循环+电除尘试验+股份回购",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于控股股东的一致行动人部分股份补充质押的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300779&announcementId=1225749272&orgId=9900036484&announcementTime=2026-12-28"
+    },
+    {
+     "kind": "同花顺",
+     "text": "废塑料化学循环+电除尘试验+股份回购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "废塑料化学循环+电除尘试验+股份回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "002708",
+   "name": "光洋股份",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "汽车零部",
+   "stat": "4天2板",
+   "reason": "机器人轴承+关节模组+智能眼镜（公司提示：国金证券股份有限公司关于常州光洋轴承…）",
+   "confidence": "中",
+   "themes": [
+    "消费电子",
+    "通信",
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "解禁：国金证券股份有限公司关于常州光洋轴承股份有限公司非公开发行限售股份上市流通的核查意见",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002708&announcementId=1225745426&orgId=9900023255&announcementTime=2026-12-28"
+    },
+    {
+     "kind": "公告",
+     "text": "解禁：非公开发行限售股份上市流通的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002708&announcementId=1225745425&orgId=9900023255&announcementTime=2026-12-28"
+    },
+    {
+     "kind": "公司",
+     "text": "人形机器人概念震荡回升 光洋股份直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575154"
+    },
+    {
+     "kind": "公司",
+     "text": "减速器板块短线拉升，光洋股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683362868.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念表现活跃，日发精机2连板，光洋股份、宁波华翔、南方精工涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是新易盛（6.65亿元）、启明星辰（5.38亿元）、证通电子（4.21亿元）、西安饮食（4.07亿元）、吉大正元（4.03亿元）、星网锐捷（3.96亿元）、光洋股份（3.76亿元）、通鼎互联（3.45亿元）、天孚通信（3.33亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229104021865800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人轴承+关节模组+智能眼镜",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "机器人轴承+关节模组+智能眼镜",
+   "written_by": "规则"
+  },
+  {
+   "code": "603370",
+   "name": "华新精科",
+   "boards": 1,
+   "first_time": "0948",
+   "industry": "电机Ⅱ",
+   "stat": "1天1板",
+   "reason": "股份回购+精密冲压铁芯+机器人用铁芯",
+   "confidence": "高",
+   "themes": [
+    "机器人"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于以集中竞价交易方式回购股份的回购报告书",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603370&announcementId=1225749804&orgId=gfbj0871300&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603370&announcementId=1225749792&orgId=gfbj0871300&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "电机板块短线拉升，华新精科涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683362949.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘人形机器人概念震荡回升，光洋股份直线涨停，华新精科触及涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575154"
+    },
+    {
+     "kind": "同花顺",
+     "text": "股份回购+精密冲压铁芯+机器人用铁芯",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "股份回购+精密冲压铁芯+机器人用铁芯",
+   "written_by": "规则"
+  },
+  {
+   "code": "002048",
+   "name": "宁波华翔",
+   "boards": 1,
+   "first_time": "0951",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "智元机器人+人形机器人+PEEK材料",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘人形机器人概念震荡回升，光洋股份直线涨停，华新精科触及涨停，宁波华翔、维宏股份、精锻科技、征和工业等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575154"
+    },
+    {
+     "kind": "盘面",
+     "text": "机器人概念表现活跃，日发精机2连板，光洋股份、宁波华翔、南方精工涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "同花顺",
+     "text": "智元机器人+人形机器人+PEEK材料",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“物理AI”概念（+2.51%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "智元机器人+人形机器人+PEEK材料",
+   "written_by": "规则"
+  },
+  {
+   "code": "601858",
+   "name": "中国科传",
+   "boards": 1,
+   "first_time": "0955",
+   "industry": "出版",
+   "stat": "1天1板",
+   "reason": "出版央企+AI应用+知识服务",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "传媒游戏"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "出版央企+AI应用+知识服务",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“知识产权”概念（+2.57%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "出版央企+AI应用+知识服务",
+   "written_by": "规则"
+  },
+  {
+   "code": "002396",
+   "name": "星网锐捷",
+   "boards": 1,
+   "first_time": "0956",
+   "industry": "通信设备",
+   "stat": "1天1板",
+   "reason": "网络安全+AI算力+数据中心交换机",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "通信设备板块走高，星网锐捷、通鼎互联涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683363225.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是新易盛（6.65亿元）、启明星辰（5.38亿元）、证通电子（4.21亿元）、西安饮食（4.07亿元）、吉大正元（4.03亿元）、星网锐捷（3.96亿元）、光洋股份（3.76亿元）、通鼎互联（3.45亿元）、天孚通信（3.33亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229104021865800"
+    },
+    {
+     "kind": "盘面",
+     "text": "星网锐捷涨停",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612293966638571.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI算力+数据中心交换机",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“元宇宙概念”（+2.18%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "网络安全+AI算力+数据中心交换机",
+   "written_by": "规则"
+  },
+  {
+   "code": "002197",
+   "name": "证通电子",
+   "boards": 1,
+   "first_time": "1012",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "鸿蒙生态+金融终端+IDC及云计算",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "通信",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "华为算力概念震荡反弹 证通电子涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575206"
+    },
+    {
+     "kind": "盘面",
+     "text": "算力租赁板块短线拉升，证通电子、恒为科技、中科金财涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683365136.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "其次分别是新易盛（6.65亿元）、启明星辰（5.38亿元）、证通电子（4.21亿元）、西安饮食（4.07亿元）、吉大正元（4.03亿元）、星网锐捷（3.96亿元）、光洋股份（3.76亿元）、通鼎互联（3.45亿元）、天孚通信（3.33亿元）",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229104021865800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "鸿蒙生态+金融终端+IDC及云计算",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“东数西算”概念（+2.36%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "鸿蒙生态+金融终端+IDC及云计算",
+   "written_by": "规则"
+  },
+  {
+   "code": "603926",
+   "name": "铁流股份",
+   "boards": 1,
+   "first_time": "1013",
+   "industry": "汽车零部",
+   "stat": "4天2板",
+   "reason": "机器人零部件+电机轴+三季报净利增长",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人零部件+电机轴+三季报净利增长",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "机器人零部件+电机轴+三季报净利增长",
+   "written_by": "规则"
+  },
+  {
+   "code": "002553",
+   "name": "南方精工",
+   "boards": 1,
+   "first_time": "1013",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人+滚珠丝杠+精密轴承",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "机器人概念表现活跃，日发精机2连板，光洋股份、宁波华翔、南方精工涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "盘面",
+     "text": "减速器板块短线拉升，宁波华翔、光洋股份、日发精机涨停，南方精工、山东矿机、美湖股份、科达利、金杨精密等跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683363865.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "机器人+滚珠丝杠+精密轴承",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "机器人+滚珠丝杠+精密轴承",
+   "written_by": "规则"
+  },
+  {
+   "code": "603112",
+   "name": "华翔股份",
+   "boards": 1,
+   "first_time": "1024",
+   "industry": "家电零部",
+   "stat": "4天2板",
+   "reason": "人形机器人+减速器+液冷并购",
+   "confidence": "高",
+   "themes": [
+    "算力",
+    "机器人",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "融资：关于持股5%以上股东非公开发行可交换公司债券解除担保及信托登记办理完成的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603112&announcementId=1225745312&orgId=9900039758&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：简式权益变动报告书（华翔实业）",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603112&announcementId=1225749508&orgId=9900039758&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "华翔股份：控股股东华翔实业减持213.46万股，权益变动触及5%刻度",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261228/c683342640.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "人形机器人+减速器+液冷并购",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "人形机器人+减速器+液冷并购",
+   "written_by": "规则"
+  },
+  {
+   "code": "603496",
+   "name": "恒为科技",
+   "boards": 1,
+   "first_time": "1028",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "网络安全+超节点+AI应用",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "算力租赁板块短线拉升，恒为科技、中科金财涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683365136.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "华为算力概念盘中震荡反弹，证通电子涨停，卡莱特、恒为科技、银信科技、荣联科技、慧博云通等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575206"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块强势爆发，掀起涨停潮，天融信4连板，通鼎互联2连板，证通电子、星网锐捷、恒为科技、云涌科技、永信至诚、中国长城、启明星辰、大唐电信、航天信息、声迅股份、普联软件、东方中科、奇安信、吉大正元、中新赛克、志晟信息、飞天诚信触及涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229113537926800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+超节点+AI应用",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "网络安全+超节点+AI应用",
+   "written_by": "规则"
+  },
+  {
+   "code": "002657",
+   "name": "中科金财",
+   "boards": 1,
+   "first_time": "1029",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "网络安全+AI应用+算力租赁",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "算力租赁板块短线拉升，恒为科技、中科金财涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683365136.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI应用+算力租赁",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“ChatGPT概念”（+3.17%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "网络安全+AI应用+算力租赁",
+   "written_by": "规则"
+  },
+  {
+   "code": "000590",
+   "name": "古汉医药",
+   "boards": 1,
+   "first_time": "1030",
+   "industry": "中药Ⅱ",
+   "stat": "1天1板",
+   "reason": "药品库存处置+关联交易+中药",
+   "confidence": "中",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "古汉医药：全资子公司拟向关联方销售库存药品",
+     "source": "新浪财经7x24",
+     "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfsxeh1636789.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "药品库存处置+关联交易+中药",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "药品库存处置+关联交易+中药",
+   "written_by": "规则"
+  },
+  {
+   "code": "003004",
+   "name": "声迅股份",
+   "boards": 1,
+   "first_time": "1038",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "网络安全+AI视频监控+金融安防",
+   "confidence": "高",
+   "themes": [
+    "人工智能",
+    "商业航天",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "融资：关于部分可转换公司债券募集资金投资项目延期的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=003004&announcementId=1225746062&orgId=9900036362&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "公告",
+     "text": "融资：中邮证券有限责任公司关于北京声迅电子股份有限公司部分可转换公司债券募集资金投资项目延期的核查意见",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=003004&announcementId=1225746059&orgId=9900036362&announcementTime=2026-12-26"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块强势爆发，掀起涨停潮，天融信4连板，通鼎互联2连板，证通电子、星网锐捷、恒为科技、云涌科技、永信至诚、中国长城、启明星辰、大唐电信、航天信息、声迅股份、普联软件、东方中科、奇安信、吉大正元、中新赛克、志晟信息、飞天诚信触及涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229113537926800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI视频监控+金融安防",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "网络安全+AI视频监控+金融安防",
+   "written_by": "规则"
+  },
+  {
+   "code": "688060",
+   "name": "云涌科技",
+   "boards": 1,
+   "first_time": "1042",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "网络安全+信创+能碳管理",
+   "confidence": "中",
+   "themes": [
+    "商业航天",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全概念盘中持续走高，志晟信息触及30cm涨停，飞天诚信、云涌科技、奇安信、普联软件20cm涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575278"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块强势爆发，掀起涨停潮，天融信4连板，通鼎互联2连板，证通电子、星网锐捷、恒为科技、云涌科技、永信至诚、中国长城、启明星辰、大唐电信、航天信息、声迅股份、普联软件、东方中科、奇安信、吉大正元、中新赛克、志晟信息、飞天诚信触及涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229113537926800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+信创+能碳管理",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+信创+能碳管理",
+   "written_by": "规则"
+  },
+  {
+   "code": "002735",
+   "name": "王子新材",
+   "boards": 1,
+   "first_time": "1045",
+   "industry": "包装印刷",
+   "stat": "1天1板",
+   "reason": "可控核聚变+薄膜电容+军工电子",
+   "confidence": "中",
+   "themes": [
+    "军工",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "可控核聚变兰石重装2连板，王子新材涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575350"
+    },
+    {
+     "kind": "同花顺",
+     "text": "可控核聚变+薄膜电容+军工电子",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "军工：美国国防部将长鑫存储移出“中国军方企业”名单",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575066"
+    }
+   ],
+   "ths_reason": "可控核聚变+薄膜电容+军工电子",
+   "written_by": "规则"
+  },
+  {
+   "code": "002072",
+   "name": "凯瑞德",
+   "boards": 1,
+   "first_time": "1049",
+   "industry": "贸易Ⅱ",
+   "stat": "1天1板",
+   "reason": "高管增持+煤炭贸易+控股金矿+宇航存储",
+   "confidence": "高",
+   "themes": [
+    "半导体",
+    "煤炭"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "增持：关于董事长、总经理增持公司股份的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002072&announcementId=1225746311&orgId=9900000881&announcementTime=2026-12-28"
+    },
+    {
+     "kind": "公告",
+     "text": "增持：关于董事长、总经理增持公司股份计划的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002072&announcementId=1225746310&orgId=9900000881&announcementTime=2026-12-28"
+    },
+    {
+     "kind": "公司",
+     "text": "凯瑞德：董事长增持公司股份6万股 拟继续增持",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103508409.html"
+    },
+    {
+     "kind": "公司",
+     "text": "凯瑞德：董事长兼总经理纪晓文增持公司股份60000股",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261227/c683306547.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "高管增持+煤炭贸易+控股金矿+宇航存储",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：美国国防部将长鑫存储移出“中国军方企业”名单",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575066"
+    }
+   ],
+   "ths_reason": "高管增持+煤炭贸易+控股金矿+宇航存储",
+   "written_by": "规则"
+  },
+  {
+   "code": "603809",
+   "name": "豪能股份",
+   "boards": 1,
+   "first_time": "1057",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "机器人减速器+商业航天+小批量供货",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "商业航天",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "机器人减速器+商业航天+小批量供货",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "机器人减速器+商业航天+小批量供货",
+   "written_by": "规则"
+  },
+  {
+   "code": "300386",
+   "name": "飞天诚信",
+   "boards": 1,
+   "first_time": "1101",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "抗量子密码+网络安全+身份认证",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "网络安全概念持续走高 飞天诚信等十余股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575278"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念大涨，奇安信-U、飞天诚信等多股涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4399693.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念集体爆发，奇安信、飞天诚信、东方中科、中国长城等十余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222207"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+网络安全+身份认证",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“生物识别”概念（+3.95%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "抗量子密码+网络安全+身份认证",
+   "written_by": "规则"
+  },
+  {
+   "code": "002989",
+   "name": "中天精装",
+   "boards": 1,
+   "first_time": "1107",
+   "industry": "装修装饰",
+   "stat": "1天1板",
+   "reason": "FCBGA封装基板+半导体封测设备+算力服务+装修装饰",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "半导体"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "FCBGA封装基板+半导体封测设备+算力服务+装修装饰",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "FCBGA封装基板+半导体封测设备+算力服务+装修装饰",
+   "written_by": "规则"
+  },
+  {
+   "code": "600271",
+   "name": "航天信息",
+   "boards": 1,
+   "first_time": "1110",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "网络安全+商用密码+数字财税",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全板块强势爆发，掀起涨停潮，天融信4连板，通鼎互联2连板，证通电子、星网锐捷、恒为科技、云涌科技、永信至诚、中国长城、启明星辰、大唐电信、航天信息、声迅股份、普联软件、东方中科、奇安信、吉大正元、中新赛克、志晟信息、飞天诚信触及涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229113537926800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+商用密码+数字财税",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“ETC”概念（+2.37%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "网络安全+商用密码+数字财税",
+   "written_by": "规则"
+  },
+  {
+   "code": "688244",
+   "name": "永信至诚",
+   "boards": 1,
+   "first_time": "1111",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "AI安全+网络安全+数字风洞",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "天融信、麒麟信安、永信至诚、纬德信息涨幅居前",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221522"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念盘中持续走高，志晟信息触及30cm涨停，飞天诚信、云涌科技、奇安信、普联软件20cm涨停，永信至诚、绿盟科技、浩瀚深度、初灵信息等多股涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575278"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+网络安全+数字风洞",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "AI安全+网络安全+数字风洞",
+   "written_by": "规则"
+  },
+  {
+   "code": "000066",
+   "name": "中国长城",
+   "boards": 1,
+   "first_time": "1112",
+   "industry": "计算机设",
+   "stat": "1天1板",
+   "reason": "国产CPU+飞腾参股+信息安全+太空算力",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "回购：关于注销回购股份减少注册资本暨通知债权人的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000066&announcementId=1225750215&orgId=gssz0000066&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念集体爆发，奇安信、飞天诚信、东方中科、中国长城等十余股涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222207"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块持续走低，太极股份、证通电子、荣联科技、吉大正元触及跌停，思特奇、神州信息、国芯科技、恒宝股份、中国长城跟跌",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261228/c683315966.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "国产CPU+飞腾参股+信息安全+太空算力",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "算力：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "国产CPU+飞腾参股+信息安全+太空算力",
+   "written_by": "规则"
+  },
+  {
+   "code": "600198",
+   "name": "大唐电信",
+   "boards": 1,
+   "first_time": "1116",
+   "industry": "半导体",
+   "stat": "1天1板",
+   "reason": "抗量子密码芯片+安全芯片+特种通信+卫星通信",
+   "confidence": "中",
+   "themes": [
+    "半导体",
+    "通信",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "锐捷网络、海能达、大唐电信、天孚通信涨超5%",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612293966638571.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块强势爆发，掀起涨停潮，天融信4连板，通鼎互联2连板，证通电子、星网锐捷、恒为科技、云涌科技、永信至诚、中国长城、启明星辰、大唐电信、航天信息、声迅股份、普联软件、东方中科、奇安信、吉大正元、中新赛克、志晟信息、飞天诚信触及涨停",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229113537926800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码芯片+安全芯片+特种通信+卫星通信",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "半导体：美国国防部将长鑫存储移出“中国军方企业”名单",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575066"
+    }
+   ],
+   "ths_reason": "抗量子密码芯片+安全芯片+特种通信+卫星通信",
+   "written_by": "规则"
+  },
+  {
+   "code": "000710",
+   "name": "贝瑞基因",
+   "boards": 1,
+   "first_time": "1119",
+   "industry": "医疗服务",
+   "stat": "1天1板",
+   "reason": "AI医疗+基因测序+GENOisi智能体",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "AI医疗+基因测序+GENOisi智能体",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：上海：推动人工智能与网络安全产业深度融合 构建人工智能驱动的网络安全攻防能力",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575191"
+    }
+   ],
+   "ths_reason": "AI医疗+基因测序+GENOisi智能体",
+   "written_by": "规则"
+  },
+  {
+   "code": "605288",
+   "name": "凯迪股份",
+   "boards": 1,
+   "first_time": "1127",
+   "industry": "自动化设",
+   "stat": "4天2板",
+   "reason": "具身机器人+线性驱动+汽车零部件",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "具身机器人+线性驱动+汽车零部件",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：以军宣布设立“机器人”军种",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574988"
+    }
+   ],
+   "ths_reason": "具身机器人+线性驱动+汽车零部件",
+   "written_by": "规则"
+  }
+ ]
+}
