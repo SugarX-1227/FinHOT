@@ -1,0 +1,2484 @@
+{
+  "date": "2026-12-29",
+  "edition": "盘后版",
+  "edition_key": "close",
+  "since": "2026-12-29T09:19:05.583914+08:00",
+  "until": "2026-12-29T15:19:05.583914+08:00",
+  "raw_count": 1496,
+  "dedup_count": 721,
+  "quotes": [],
+  "llm": {},
+  "ashare": {
+    "trade_date": "2026-12-29",
+    "indices": [],
+    "turnover": 0.0,
+    "breadth": {
+      "zt": 60,
+      "dt": 15,
+      "zb": 15,
+      "seal_rate": 80.0,
+      "up": 3364,
+      "down": 1876,
+      "flat": 144
+    },
+    "ladder": [
+      {
+        "boards": 4,
+        "stocks": [
+          "天融信"
+        ]
+      },
+      {
+        "boards": 2,
+        "stocks": [
+          "欣贺股份",
+          "兰石重装",
+          "日发精机",
+          "通鼎互联",
+          "天地源",
+          "秦川机床"
+        ]
+      }
+    ],
+    "zt_industries": [
+      {
+        "name": "汽车零部",
+        "count": 7,
+        "stocks": [
+          "天普股份",
+          "日上集团",
+          "光洋股份",
+          "宁波华翔"
+        ]
+      },
+      {
+        "name": "软件开发",
+        "count": 7,
+        "stocks": [
+          "天融信",
+          "启明星辰",
+          "普联软件",
+          "吉大正元"
+        ]
+      },
+      {
+        "name": "计算机设",
+        "count": 5,
+        "stocks": [
+          "中新赛克",
+          "恒为科技",
+          "声迅股份",
+          "云涌科技"
+        ]
+      },
+      {
+        "name": "通用设备",
+        "count": 4,
+        "stocks": [
+          "日发精机",
+          "秦川机床",
+          "东方中科",
+          "金帝股份"
+        ]
+      },
+      {
+        "name": "IT服务Ⅱ",
+        "count": 4,
+        "stocks": [
+          "证通电子",
+          "中科金财",
+          "航天信息",
+          "新炬网络"
+        ]
+      },
+      {
+        "name": "通信设备",
+        "count": 3,
+        "stocks": [
+          "通鼎互联",
+          "海能达",
+          "星网锐捷"
+        ]
+      },
+      {
+        "name": "专用设备",
+        "count": 3,
+        "stocks": [
+          "兰石重装",
+          "爱司凯",
+          "国机通用"
+        ]
+      },
+      {
+        "name": "房地产开",
+        "count": 2,
+        "stocks": [
+          "天地源",
+          "金 融 街"
+        ]
+      }
+    ],
+    "zt_stocks": [
+      {
+        "code": "002212",
+        "name": "天融信",
+        "pct": 9.98,
+        "boards": 4,
+        "industry": "软件开发",
+        "first_time": "0937",
+        "seal_fund": 3.48,
+        "breaks": 0,
+        "stat": "10天6板"
+      },
+      {
+        "code": "003016",
+        "name": "欣贺股份",
+        "pct": 10.02,
+        "boards": 2,
+        "industry": "服装家纺",
+        "first_time": "0930",
+        "seal_fund": 2.43,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "603169",
+        "name": "兰石重装",
+        "pct": 10.03,
+        "boards": 2,
+        "industry": "专用设备",
+        "first_time": "0930",
+        "seal_fund": 0.06,
+        "breaks": 7,
+        "stat": "2天2板"
+      },
+      {
+        "code": "002520",
+        "name": "日发精机",
+        "pct": 9.96,
+        "boards": 2,
+        "industry": "通用设备",
+        "first_time": "0950",
+        "seal_fund": 0.64,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "002491",
+        "name": "通鼎互联",
+        "pct": 9.99,
+        "boards": 2,
+        "industry": "通信设备",
+        "first_time": "0955",
+        "seal_fund": 1.22,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "600665",
+        "name": "天地源",
+        "pct": 9.84,
+        "boards": 2,
+        "industry": "房地产开",
+        "first_time": "1003",
+        "seal_fund": 0.02,
+        "breaks": 0,
+        "stat": "2天2板"
+      },
+      {
+        "code": "000837",
+        "name": "秦川机床",
+        "pct": 9.99,
+        "boards": 2,
+        "industry": "通用设备",
+        "first_time": "1050",
+        "seal_fund": 0.42,
+        "breaks": 22,
+        "stat": "4天3板"
+      },
+      {
+        "code": "002912",
+        "name": "中新赛克",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "0925",
+        "seal_fund": 1.98,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "605255",
+        "name": "天普股份",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "0925",
+        "seal_fund": 0.0,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002593",
+        "name": "日上集团",
+        "pct": 10.14,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "0930",
+        "seal_fund": 0.18,
+        "breaks": 5,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002583",
+        "name": "海能达",
+        "pct": 9.96,
+        "boards": 1,
+        "industry": "通信设备",
+        "first_time": "0930",
+        "seal_fund": 1.94,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "酒店餐饮",
+        "first_time": "0930",
+        "seal_fund": 0.96,
+        "breaks": 5,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603052",
+        "name": "可川科技",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "消费电子",
+        "first_time": "0930",
+        "seal_fund": 0.02,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002819",
+        "name": "东方中科",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "通用设备",
+        "first_time": "0931",
+        "seal_fund": 0.47,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "0932",
+        "seal_fund": 2.51,
+        "breaks": 0,
+        "stat": "3天2板"
+      },
+      {
+        "code": "000032",
+        "name": "深桑达Ａ",
+        "pct": 9.96,
+        "boards": 1,
+        "industry": "专业工程",
+        "first_time": "0933",
+        "seal_fund": 0.34,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "300996",
+        "name": "普联软件",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "0934",
+        "seal_fund": 0.74,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002829",
+        "name": "星网宇达",
+        "pct": 9.97,
+        "boards": 1,
+        "industry": "航天装备",
+        "first_time": "0935",
+        "seal_fund": 0.14,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002935",
+        "name": "天奥电子",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "军工电子",
+        "first_time": "0936",
+        "seal_fund": 0.45,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "0939",
+        "seal_fund": 0.61,
+        "breaks": 3,
+        "stat": "1天1板"
+      },
+      {
+        "code": "688561",
+        "name": "奇安信-U",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "0941",
+        "seal_fund": 0.03,
+        "breaks": 4,
+        "stat": "1天1板"
+      },
+      {
+        "code": "300779",
+        "name": "惠城环保",
+        "pct": 20.01,
+        "boards": 1,
+        "industry": "环境治理",
+        "first_time": "0944",
+        "seal_fund": 2.19,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "0946",
+        "seal_fund": 0.94,
+        "breaks": 3,
+        "stat": "4天2板"
+      },
+      {
+        "code": "603370",
+        "name": "华新精科",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "电机Ⅱ",
+        "first_time": "0948",
+        "seal_fund": 0.03,
+        "breaks": 4,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002048",
+        "name": "宁波华翔",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "0951",
+        "seal_fund": 0.45,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "601858",
+        "name": "中国科传",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "出版",
+        "first_time": "0955",
+        "seal_fund": 0.04,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002396",
+        "name": "星网锐捷",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "通信设备",
+        "first_time": "0956",
+        "seal_fund": 1.4,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600706",
+        "name": "曲江文旅",
+        "pct": 10.09,
+        "boards": 1,
+        "industry": "旅游及景",
+        "first_time": "1006",
+        "seal_fund": 0.01,
+        "breaks": 5,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "1012",
+        "seal_fund": 0.36,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603926",
+        "name": "铁流股份",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "1013",
+        "seal_fund": 0.04,
+        "breaks": 2,
+        "stat": "4天2板"
+      },
+      {
+        "code": "002553",
+        "name": "南方精工",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "1013",
+        "seal_fund": 0.55,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603496",
+        "name": "恒为科技",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "1028",
+        "seal_fund": 0.02,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002657",
+        "name": "中科金财",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "1029",
+        "seal_fund": 0.49,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000590",
+        "name": "古汉医药",
+        "pct": 10.04,
+        "boards": 1,
+        "industry": "中药Ⅱ",
+        "first_time": "1030",
+        "seal_fund": 0.12,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003004",
+        "name": "声迅股份",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "1038",
+        "seal_fund": 0.07,
+        "breaks": 5,
+        "stat": "1天1板"
+      },
+      {
+        "code": "688060",
+        "name": "云涌科技",
+        "pct": 20.01,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "1042",
+        "seal_fund": 0.03,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002735",
+        "name": "王子新材",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "包装印刷",
+        "first_time": "1045",
+        "seal_fund": 0.28,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002072",
+        "name": "凯瑞德",
+        "pct": 9.96,
+        "boards": 1,
+        "industry": "贸易Ⅱ",
+        "first_time": "1049",
+        "seal_fund": 1.46,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603166",
+        "name": "福达股份",
+        "pct": 9.97,
+        "boards": 1,
+        "industry": "汽车零部",
+        "first_time": "1059",
+        "seal_fund": 0.03,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "002989",
+        "name": "中天精装",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "装修装饰",
+        "first_time": "1107",
+        "seal_fund": 0.13,
+        "breaks": 2,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600271",
+        "name": "航天信息",
+        "pct": 10.06,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "1110",
+        "seal_fund": 0.04,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "688244",
+        "name": "永信至诚",
+        "pct": 20.01,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1111",
+        "seal_fund": 0.02,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "计算机设",
+        "first_time": "1112",
+        "seal_fund": 1.68,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "605288",
+        "name": "凯迪股份",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "自动化设",
+        "first_time": "1127",
+        "seal_fund": 0.02,
+        "breaks": 0,
+        "stat": "4天2板"
+      },
+      {
+        "code": "605398",
+        "name": "新炬网络",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "IT服务Ⅱ",
+        "first_time": "1300",
+        "seal_fund": 0.0,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003023",
+        "name": "彩虹集团",
+        "pct": 10.03,
+        "boards": 1,
+        "industry": "小家电",
+        "first_time": "1310",
+        "seal_fund": 0.23,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603897",
+        "name": "长城科技",
+        "pct": 9.99,
+        "boards": 1,
+        "industry": "电网设备",
+        "first_time": "1314",
+        "seal_fund": 0.02,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603065",
+        "name": "宿迁联盛",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "化学制品",
+        "first_time": "1318",
+        "seal_fund": 0.01,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000888",
+        "name": "峨眉山Ａ",
+        "pct": 10.02,
+        "boards": 1,
+        "industry": "旅游及景",
+        "first_time": "1320",
+        "seal_fund": 0.81,
+        "breaks": 5,
+        "stat": "1天1板"
+      },
+      {
+        "code": "300521",
+        "name": "爱司凯",
+        "pct": 20.02,
+        "boards": 1,
+        "industry": "专用设备",
+        "first_time": "1334",
+        "seal_fund": 0.15,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "603270",
+        "name": "金帝股份",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "通用设备",
+        "first_time": "1335",
+        "seal_fund": 0.03,
+        "breaks": 1,
+        "stat": "4天2板"
+      },
+      {
+        "code": "605188",
+        "name": "国光连锁",
+        "pct": 9.98,
+        "boards": 1,
+        "industry": "一般零售",
+        "first_time": "1342",
+        "seal_fund": 0.02,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "pct": 10.01,
+        "boards": 1,
+        "industry": "饮料乳品",
+        "first_time": "1349",
+        "seal_fund": 0.03,
+        "breaks": 1,
+        "stat": "1天1板"
+      },
+      {
+        "code": "000402",
+        "name": "金 融 街",
+        "pct": 9.8,
+        "boards": 1,
+        "industry": "房地产开",
+        "first_time": "1350",
+        "seal_fund": 0.18,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "601579",
+        "name": "会稽山",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "非白酒",
+        "first_time": "1411",
+        "seal_fund": 0.05,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "688651",
+        "name": "盛邦安全",
+        "pct": 20.0,
+        "boards": 1,
+        "industry": "软件开发",
+        "first_time": "1422",
+        "seal_fund": 0.0,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "600444",
+        "name": "国机通用",
+        "pct": 10.04,
+        "boards": 1,
+        "industry": "专用设备",
+        "first_time": "1444",
+        "seal_fund": 0.01,
+        "breaks": 0,
+        "stat": "1天1板"
+      },
+      {
+        "code": "003033",
+        "name": "征和工业",
+        "pct": 10.0,
+        "boards": 1,
+        "industry": "摩托车及",
+        "first_time": "1447",
+        "seal_fund": 0.19,
+        "breaks": 0,
+        "stat": "4天2板"
+      },
+      {
+        "code": "000795",
+        "name": "英洛华",
+        "pct": 9.97,
+        "boards": 1,
+        "industry": "金属新材",
+        "first_time": "1451",
+        "seal_fund": 0.59,
+        "breaks": 0,
+        "stat": "6天3板"
+      },
+      {
+        "code": "301288",
+        "name": "清研环境",
+        "pct": 20.02,
+        "boards": 1,
+        "industry": "环保设备",
+        "first_time": "1500",
+        "seal_fund": 0.07,
+        "breaks": 0,
+        "stat": "1天1板"
+      }
+    ],
+    "zt_reasons": {
+      "301288": "金属危固废资源化+污水处理+油气田环保",
+      "605255": "地天板+严重异常波动+澄清无人工智能业务",
+      "000795": "稀土永磁+磁材扩产+机器人",
+      "003033": "人形机器人+灵巧手+收购酷尔芯",
+      "600444": "可控核聚变+机器人+流体机械",
+      "000888": "冰雪旅游+峨眉山冰雪温泉季+低空经济",
+      "000837": "机器人零部件加工设备+RV减速器+机床",
+      "603926": "机器人零部件+电机轴+三季报净利增长",
+      "688651": "抗量子密码+卫星互联网安全+AI安全网关",
+      "688561": "AI安全+网络安全+AI攻击风险雷达",
+      "601579": "中高端黄酒+员工持股修订+新总经理",
+      "605179": "乳业+再融资扩产+门店扩张",
+      "003004": "网络安全+AI视频监控+金融安防",
+      "002989": "FCBGA封装基板+半导体封测设备+算力服务+装修装饰",
+      "000066": "国产CPU+飞腾参股+信息安全+太空算力",
+      "000402": "房地产+城市更新+北京国资",
+      "605188": "零售+商业综合体+异常波动修复",
+      "603270": "人形机器人+柔轮初坯+轴承保持架",
+      "300521": "3D打印+喷墨打印头+定增调减",
+      "603897": "机器人应用+电磁线+三季报增长",
+      "605398": "AI哨兵+AI运维智能体+短剧营销",
+      "603065": "磷化铟衬底+光稳定剂",
+      "003023": "电热毯+取暖旺季+家用卫生杀虫",
+      "600706": "景区运营+非遗文旅+西安国资",
+      "603166": "精密减速器+人形机器人+曲轴",
+      "002735": "可控核聚变+薄膜电容+军工电子",
+      "605288": "具身机器人+线性驱动+汽车零部件",
+      "002553": "机器人+滚珠丝杠+精密轴承",
+      "688244": "AI安全+网络安全+数字风洞",
+      "600271": "网络安全+商用密码+数字财税",
+      "601858": "出版央企+AI应用+知识服务",
+      "002072": "高管增持+煤炭贸易+控股金矿+宇航存储",
+      "688060": "网络安全+信创+能碳管理",
+      "603496": "网络安全+超节点+AI应用",
+      "000032": "AI软件工厂+中国电子云+网络安全+数据要素",
+      "002593": "10亿投资模块智能制造+机器人+钢结构+车轮",
+      "000590": "药品库存处置+关联交易+中药",
+      "002657": "网络安全+AI应用+算力租赁",
+      "603370": "股份回购+精密冲压铁芯+机器人用铁芯",
+      "002708": "机器人轴承+关节模组+智能眼镜",
+      "002396": "数据中心交换机+AI算力+网络安全",
+      "002197": "鸿蒙生态+金融终端+IDC及云计算",
+      "003029": "抗量子密码+商用密码+数据安全+产业基金分配",
+      "600665": "地产剥离+重大资产重组+物业收购",
+      "603169": "核氢储+压缩空气储能+机器人+甘肃国资",
+      "002935": "量子科技+芯片原子钟+商业航天+央企",
+      "002491": "光纤光缆+网络安全+零碳工厂",
+      "002048": "智元机器人+人形机器人+PEEK材料",
+      "002520": "人形机器人+工业母机+数控螺纹磨床+轴承装备",
+      "000721": "资产出售+中华老字号+国企改革",
+      "300779": "废塑料化学循环+电除尘试验+股份回购",
+      "002212": "后量子密码+网络安全+AI安全",
+      "002829": "人形机器人+惯导+卫星通信",
+      "300996": "网络安全+控制权变更+AI应用",
+      "002439": "AI安全+数据安全+中国移动协同",
+      "002819": "股份注销+数字安全+量子测算+具身智能测试",
+      "603052": "硅光芯片+CPO+功能性器件",
+      "002583": "量子科技+应急通信+AI专网+机器人",
+      "003016": "高端女装+政府补助+业绩增长",
+      "002912": "AI安全+网络安全+深圳国资"
+    },
+    "industries": [
+      {
+        "code": "new_dzxx",
+        "name": "电子信息",
+        "pct": 2.36,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "飞天诚信",
+        "leader_pct": 14.78,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jdly",
+        "name": "酒店旅游",
+        "pct": 2.2,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "曲江文旅",
+        "leader_pct": 10.09,
+        "kind": "industry"
+      },
+      {
+        "code": "new_slzp",
+        "name": "塑料制品",
+        "pct": 2.08,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "同大股份",
+        "leader_pct": 10.18,
+        "kind": "industry"
+      },
+      {
+        "code": "new_qczz",
+        "name": "汽车制造",
+        "pct": 1.67,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "精锻科技",
+        "leader_pct": 12.24,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jxhy",
+        "name": "机械行业",
+        "pct": 1.32,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "兰石重装",
+        "leader_pct": 10.03,
+        "kind": "industry"
+      },
+      {
+        "code": "new_zhhy",
+        "name": "综合行业",
+        "pct": 1.15,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "*ST数源",
+        "leader_pct": 5.66,
+        "kind": "industry"
+      },
+      {
+        "code": "new_nlmy",
+        "name": "农林牧渔",
+        "pct": 0.99,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "东方海洋",
+        "leader_pct": 6.93,
+        "kind": "industry"
+      },
+      {
+        "code": "new_mtc",
+        "name": "摩托车",
+        "pct": 0.95,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "电科芯片",
+        "leader_pct": 3.77,
+        "kind": "industry"
+      },
+      {
+        "code": "new_dzqj",
+        "name": "电子器件",
+        "pct": 0.88,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "深华发Ａ",
+        "leader_pct": 7.87,
+        "kind": "industry"
+      },
+      {
+        "code": "new_ylqx",
+        "name": "医疗器械",
+        "pct": 0.74,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "奥佳华",
+        "leader_pct": 3.96,
+        "kind": "industry"
+      },
+      {
+        "code": "new_yqyb",
+        "name": "仪器仪表",
+        "pct": 0.73,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "证通电子",
+        "leader_pct": 10.0,
+        "kind": "industry"
+      },
+      {
+        "code": "new_cbzz",
+        "name": "船舶制造",
+        "pct": 0.66,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "天海防务",
+        "leader_pct": 1.58,
+        "kind": "industry"
+      },
+      {
+        "code": "new_fzxl",
+        "name": "服装鞋类",
+        "pct": 0.61,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "兴业科技",
+        "leader_pct": 6.58,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jrhy",
+        "name": "金融行业",
+        "pct": 0.57,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "浦发银行",
+        "leader_pct": 2.43,
+        "kind": "industry"
+      },
+      {
+        "code": "new_ljhy",
+        "name": "酿酒行业",
+        "pct": 0.54,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "会稽山",
+        "leader_pct": 10.01,
+        "kind": "industry"
+      },
+      {
+        "code": "new_ysbz",
+        "name": "印刷包装",
+        "pct": 0.5,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "东港股份",
+        "leader_pct": 2.73,
+        "kind": "industry"
+      },
+      {
+        "code": "new_sybh",
+        "name": "商业百货",
+        "pct": 0.49,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST明诚",
+        "leader_pct": 4.62,
+        "kind": "industry"
+      },
+      {
+        "code": "new_cmyl",
+        "name": "传媒娱乐",
+        "pct": 0.48,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "天威视讯",
+        "leader_pct": 4.8,
+        "kind": "industry"
+      },
+      {
+        "code": "new_fjzz",
+        "name": "飞机制造",
+        "pct": 0.48,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "航天电子",
+        "leader_pct": 2.49,
+        "kind": "industry"
+      },
+      {
+        "code": "new_fdsb",
+        "name": "发电设备",
+        "pct": 0.41,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "天融信",
+        "leader_pct": 9.98,
+        "kind": "industry"
+      },
+      {
+        "code": "new_fzhy",
+        "name": "纺织行业",
+        "pct": 0.37,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "凯瑞德",
+        "leader_pct": 9.96,
+        "kind": "industry"
+      },
+      {
+        "code": "new_stock",
+        "name": "次新股",
+        "pct": 0.32,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "长进光子",
+        "leader_pct": 4.96,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jdhy",
+        "name": "家电行业",
+        "pct": 0.31,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "爱仕达",
+        "leader_pct": 4.12,
+        "kind": "industry"
+      },
+      {
+        "code": "new_zzhy",
+        "name": "造纸行业",
+        "pct": 0.25,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "恒丰纸业",
+        "leader_pct": 2.61,
+        "kind": "industry"
+      },
+      {
+        "code": "new_qtxy",
+        "name": "其它行业",
+        "pct": 0.23,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "英洛华",
+        "leader_pct": 9.97,
+        "kind": "industry"
+      },
+      {
+        "code": "new_wzwm",
+        "name": "物资外贸",
+        "pct": 0.16,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "南京商旅",
+        "leader_pct": 3.84,
+        "kind": "industry"
+      },
+      {
+        "code": "new_sphy",
+        "name": "食品行业",
+        "pct": 0.09,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST加加",
+        "leader_pct": 4.96,
+        "kind": "industry"
+      },
+      {
+        "code": "new_syhy",
+        "name": "石油行业",
+        "pct": 0.07,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "通源石油",
+        "leader_pct": 3.55,
+        "kind": "industry"
+      },
+      {
+        "code": "new_ysjs",
+        "name": "有色金属",
+        "pct": 0.07,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "盛达资源",
+        "leader_pct": 4.16,
+        "kind": "industry"
+      },
+      {
+        "code": "new_glql",
+        "name": "公路桥梁",
+        "pct": 0.01,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "东莞控股",
+        "leader_pct": 1.95,
+        "kind": "industry"
+      },
+      {
+        "code": "new_hqhy",
+        "name": "化纤行业",
+        "pct": -0.04,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "恒申新材",
+        "leader_pct": 4.18,
+        "kind": "industry"
+      },
+      {
+        "code": "new_hghy",
+        "name": "化工行业",
+        "pct": -0.05,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "乐凯胶片",
+        "leader_pct": 6.44,
+        "kind": "industry"
+      },
+      {
+        "code": "new_gthy",
+        "name": "钢铁行业",
+        "pct": -0.11,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "哈尔斯",
+        "leader_pct": 5.54,
+        "kind": "industry"
+      },
+      {
+        "code": "new_hbhy",
+        "name": "环保行业",
+        "pct": -0.12,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "节能铁汉",
+        "leader_pct": 2.41,
+        "kind": "industry"
+      },
+      {
+        "code": "new_kfq",
+        "name": "开发区",
+        "pct": -0.13,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "电子城",
+        "leader_pct": 4.36,
+        "kind": "industry"
+      },
+      {
+        "code": "new_swzz",
+        "name": "生物制药",
+        "pct": -0.14,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "古汉医药",
+        "leader_pct": 10.04,
+        "kind": "industry"
+      },
+      {
+        "code": "new_dqhy",
+        "name": "电器行业",
+        "pct": -0.16,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "宁波东力",
+        "leader_pct": 7.16,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jzjc",
+        "name": "建筑建材",
+        "pct": -0.18,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST龙元",
+        "leader_pct": 10.53,
+        "kind": "industry"
+      },
+      {
+        "code": "new_nyhf",
+        "name": "农药化肥",
+        "pct": -0.36,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "国发股份",
+        "leader_pct": 3.63,
+        "kind": "industry"
+      },
+      {
+        "code": "new_fdc",
+        "name": "房地产",
+        "pct": -0.38,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "天地源",
+        "leader_pct": 9.84,
+        "kind": "industry"
+      },
+      {
+        "code": "new_fzjx",
+        "name": "纺织机械",
+        "pct": -0.42,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "方正电机",
+        "leader_pct": 1.17,
+        "kind": "industry"
+      },
+      {
+        "code": "new_gsgq",
+        "name": "供水供气",
+        "pct": -0.44,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST金鸿",
+        "leader_pct": 3.1,
+        "kind": "industry"
+      },
+      {
+        "code": "new_blhy",
+        "name": "玻璃行业",
+        "pct": -0.46,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "*ST华鹏",
+        "leader_pct": 9.7,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jtys",
+        "name": "交通运输",
+        "pct": -0.46,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "凤凰航运",
+        "leader_pct": 3.96,
+        "kind": "industry"
+      },
+      {
+        "code": "new_tchy",
+        "name": "陶瓷行业",
+        "pct": -0.47,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "悦心健康",
+        "leader_pct": 1.76,
+        "kind": "industry"
+      },
+      {
+        "code": "new_dlhy",
+        "name": "电力行业",
+        "pct": -0.49,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "远程股份",
+        "leader_pct": 4.63,
+        "kind": "industry"
+      },
+      {
+        "code": "new_mthy",
+        "name": "煤炭行业",
+        "pct": -0.68,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "神州数码",
+        "leader_pct": 3.29,
+        "kind": "industry"
+      },
+      {
+        "code": "new_jjhy",
+        "name": "家具行业",
+        "pct": -0.93,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "好莱客",
+        "leader_pct": 3.96,
+        "kind": "industry"
+      },
+      {
+        "code": "new_snhy",
+        "name": "水泥行业",
+        "pct": -0.93,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "博闻科技",
+        "leader_pct": 2.15,
+        "kind": "industry"
+      }
+    ],
+    "concepts": [
+      {
+        "code": "gn_xxaq",
+        "name": "信息安全",
+        "pct": 6.23,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "绿盟科技",
+        "leader_pct": 13.96,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_dzzf",
+        "name": "电子支付",
+        "pct": 3.44,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "航天信息",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_kdts",
+        "name": "宽带提速",
+        "pct": 3.13,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "初灵信息",
+        "leader_pct": 11.58,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_sygg",
+        "name": "水域改革",
+        "pct": 3.13,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "东方海洋",
+        "leader_pct": 6.93,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_hwhm",
+        "name": "华为鸿蒙",
+        "pct": 3.06,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST科蓝",
+        "leader_pct": 19.66,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_gcrj",
+        "name": "国产软件",
+        "pct": 2.72,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "中科金财",
+        "leader_pct": 10.0,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_scp1",
+        "name": "水产品",
+        "pct": 2.7,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "东方海洋",
+        "leader_pct": 6.93,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_gxbj",
+        "name": "高校背景",
+        "pct": 2.45,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "古汉医药",
+        "leader_pct": 10.04,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_5Ggn",
+        "name": "5G概念",
+        "pct": 2.37,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "初灵信息",
+        "leader_pct": 11.58,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_spaq",
+        "name": "食品安全",
+        "pct": 2.06,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "航天信息",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_znjq",
+        "name": "智能机器",
+        "pct": 1.98,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "秦川机床",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_smgn",
+        "name": "赛马概念",
+        "pct": 1.92,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "日发精机",
+        "leader_pct": 9.96,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_qcdz",
+        "name": "汽车电子",
+        "pct": 1.73,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "宁波华翔",
+        "leader_pct": 10.02,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_wlyx",
+        "name": "网络游戏",
+        "pct": 1.71,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "大唐电信",
+        "leader_pct": 6.17,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_wxdh",
+        "name": "卫星导航",
+        "pct": 1.68,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "启明信息",
+        "leader_pct": 5.12,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_3Ddy",
+        "name": "3D打印",
+        "pct": 1.68,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "紫光股份",
+        "leader_pct": 7.16,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_dfj",
+        "name": "大飞机",
+        "pct": 1.65,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "南方精工",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_zmgn",
+        "name": "摘帽概念",
+        "pct": 1.57,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "古汉医药",
+        "leader_pct": 10.04,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_affw",
+        "name": "安防服务",
+        "pct": 1.57,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "*ST英飞",
+        "leader_pct": 10.13,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_zjqrgn",
+        "name": "机器人概念",
+        "pct": 1.55,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "秦川机床",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_wlw",
+        "name": "物联网",
+        "pct": 1.54,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "航天信息",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_znjj",
+        "name": "智能家居",
+        "pct": 1.54,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "拓邦股份",
+        "leader_pct": 4.59,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_hmgn",
+        "name": "鸿蒙概念",
+        "pct": 1.53,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST科蓝",
+        "leader_pct": 19.66,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_tdlz",
+        "name": "土地流转",
+        "pct": 1.44,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "统一股份",
+        "leader_pct": 6.25,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_gfjg",
+        "name": "国防军工",
+        "pct": 1.41,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "航天信息",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_whzx",
+        "name": "文化振兴",
+        "pct": 1.41,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "天威视讯",
+        "leader_pct": 4.8,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_jght",
+        "name": "军工航天",
+        "pct": 1.37,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "航天信息",
+        "leader_pct": 10.06,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_hwhs",
+        "name": "华为海思",
+        "pct": 1.36,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "东方中科",
+        "leader_pct": 10.0,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_lszm",
+        "name": "绿色照明",
+        "pct": 1.33,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "证通电子",
+        "leader_pct": 10.0,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_hjgn",
+        "name": "黄金概念",
+        "pct": 1.32,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "赤峰黄金",
+        "leader_pct": 4.57,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_ckts",
+        "name": "出口退税",
+        "pct": -0.14,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST美克",
+        "leader_pct": 3.36,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_jr",
+        "name": "鸡肉",
+        "pct": -0.15,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "罗 牛 山",
+        "leader_pct": 3.1,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_dyzm",
+        "name": "东亚自贸",
+        "pct": -0.17,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "新北洋",
+        "leader_pct": 3.1,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_cgl",
+        "name": "草甘膦",
+        "pct": -0.19,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "兴发集团",
+        "leader_pct": 2.06,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_swym",
+        "name": "生物疫苗",
+        "pct": -0.2,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "科华生物",
+        "leader_pct": 2.85,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_stny",
+        "name": "生态农业",
+        "pct": -0.22,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "西部牧业",
+        "leader_pct": 2.26,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_gfcl",
+        "name": "固废处理",
+        "pct": -0.22,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "海陆重工",
+        "leader_pct": 5.1,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_zSTg",
+        "name": "准ST股",
+        "pct": -0.27,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "三变科技",
+        "leader_pct": 4.27,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_cjxj",
+        "name": "超级细菌",
+        "pct": -0.29,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "上海莱士",
+        "leader_pct": 2.76,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_xqzy",
+        "name": "稀缺资源",
+        "pct": -0.3,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "永安林业",
+        "leader_pct": 3.25,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_ka",
+        "name": "抗癌",
+        "pct": -0.31,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "莱美药业",
+        "leader_pct": 2.01,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_fzy",
+        "name": "仿制药",
+        "pct": -0.32,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "海正药业",
+        "leader_pct": 1.15,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_TOPCon",
+        "name": "TOPCon",
+        "pct": -0.34,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST沐邦",
+        "leader_pct": 10.04,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_fn",
+        "name": "风能",
+        "pct": -0.35,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "宁波东力",
+        "leader_pct": 7.16,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_zmq",
+        "name": "自贸区",
+        "pct": -0.37,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "海联金汇",
+        "leader_pct": 2.72,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_skgn",
+        "name": "涉矿概念",
+        "pct": -0.38,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "贝瑞基因",
+        "leader_pct": 7.76,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_xhjj",
+        "name": "循环经济",
+        "pct": -0.38,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "华宏科技",
+        "leader_pct": 2.08,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_fngn",
+        "name": "风能概念",
+        "pct": -0.39,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "中科三环",
+        "leader_pct": 2.17,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_gfgn",
+        "name": "光伏概念",
+        "pct": -0.4,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "乐凯胶片",
+        "leader_pct": 6.44,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_HITdc",
+        "name": "HIT电池",
+        "pct": -0.41,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "必创科技",
+        "leader_pct": 2.04,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_smx",
+        "name": "石墨烯",
+        "pct": -0.65,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "乐通股份",
+        "leader_pct": 5.75,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_jxlg",
+        "name": "甲型流感",
+        "pct": -0.72,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "奥瑞德",
+        "leader_pct": 1.29,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_qny",
+        "name": "氢能源",
+        "pct": -0.79,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "ST金鸿",
+        "leader_pct": 3.1,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_shzm",
+        "name": "上海自贸",
+        "pct": -0.89,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "上海钢联",
+        "leader_pct": 1.78,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_dsn",
+        "name": "迪士尼",
+        "pct": -1.08,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "悦心健康",
+        "leader_pct": 1.76,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_lk",
+        "name": "锂矿",
+        "pct": -1.13,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "*ST威领",
+        "leader_pct": 2.73,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_ldc",
+        "name": "锂电池",
+        "pct": -1.24,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "通鼎互联",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_ndc",
+        "name": "钠电池",
+        "pct": -1.29,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "中国长城",
+        "leader_pct": 9.99,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_djy",
+        "name": "电解液",
+        "pct": -1.34,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "深中华A",
+        "leader_pct": 2.33,
+        "kind": "concept"
+      },
+      {
+        "code": "gn_gtdc",
+        "name": "固态电池",
+        "pct": -1.45,
+        "inflow": null,
+        "up": 0,
+        "down": 0,
+        "leader": "德尔股份",
+        "leader_pct": 5.17,
+        "kind": "concept"
+      }
+    ],
+    "lhb_date": "2026-12-28",
+    "lhb_buy": [
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "pct": 10.04,
+        "net": 2.49,
+        "reason": "1家机构买入，成功率44.90%",
+        "rule": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "pct": 10.04,
+        "net": 2.05,
+        "reason": "1家机构买入，成功率47.35%",
+        "rule": "日涨幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "000837",
+        "name": "秦川机床",
+        "pct": 10.01,
+        "net": 1.94,
+        "reason": "3家机构买入，成功率36.24%",
+        "rule": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "002583",
+        "name": "海能达",
+        "pct": -9.96,
+        "net": 1.77,
+        "reason": "西藏自治区资金卖出，成功率38.43%",
+        "rule": "日跌幅偏离值达到7%的前5只证券"
+      },
+      {
+        "code": "002645",
+        "name": "华宏科技",
+        "pct": 9.97,
+        "net": 1.7,
+        "reason": "1家机构买入，成功率43.27%",
+        "rule": "连续三个交易日内，涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "600120",
+        "name": "浙江东方",
+        "pct": 10.06,
+        "net": 1.63,
+        "reason": "普通席位买入，成功率44.15%",
+        "rule": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券"
+      },
+      {
+        "code": "688257",
+        "name": "新锐股份",
+        "pct": 15.58,
+        "net": 1.4,
+        "reason": "1家机构买入，成功率38.96%",
+        "rule": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券"
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "pct": -10,
+        "net": 1.27,
+        "reason": "主力做T，成功率32.23%",
+        "rule": "日跌幅偏离值达到7%的前5只证券"
+      }
+    ],
+    "lhb_sell": [
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "pct": -10.06,
+        "net": -1.15,
+        "reason": "1家机构卖出，成功率24.72%",
+        "rule": "日振幅值达到15%的前5只证券"
+      },
+      {
+        "code": "603232",
+        "name": "格尔软件",
+        "pct": 3.57,
+        "net": -0.99,
+        "reason": "普通席位买入，成功率34.12%",
+        "rule": "有价格涨跌幅限制的日换手率达到20%的前五只证券"
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "pct": -7.3,
+        "net": -0.88,
+        "reason": "1家机构卖出，成功率24.57%",
+        "rule": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "pct": 1.09,
+        "net": -0.86,
+        "reason": "2家机构买入，成功率35.50%",
+        "rule": "日换手率达到20%的前5只证券"
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "pct": -10.03,
+        "net": -0.34,
+        "reason": "1家机构卖出，成功率38.62%",
+        "rule": "日跌幅偏离值达到7%的前5只证券"
+      }
+    ],
+    "hsgt": {
+      "date": "2026-12-29",
+      "north_turnover": 0.0,
+      "south_net": -25.1,
+      "south_turnover": 543.4
+    },
+    "errors": [
+      "指数: ConnectionError: HTTPSConnectionPool(host='82.push2.eastmoney.com', port=443): Max retries exceeded with url: /api/qt/ulist.np/get?fltt=2&secids=1.000001%2C0.399001%2C0.399006%2C1.000688%2C1.00030",
+      "行业板块：东财不可用，已改用新浪数据（无主力资金）",
+      "概念板块：东财不可用，已改用新浪数据（无主力资金）"
+    ]
+  },
+  "watch": {
+    "day": "2026-12-30",
+    "data": [],
+    "events": [
+      {
+        "time": "02:00",
+        "ts": 1798567200,
+        "country": "美国",
+        "title": "美国财政部拍卖440亿美元7年期国债",
+        "importance": 3,
+        "note": "据美国财政部拍卖日程，美东12月29日拍卖440亿美元7年期国债，12月31日结算（北京12月30日2时），为本周1830亿美元中期国债供给的最后一笔；前一天2年期、5年期合计1390亿美元。10年期收益率在5%上方，承接力弱会继续推高长端"
+      }
+    ],
+    "ipo_apply": [
+      {
+        "code": "603295",
+        "name": "保伦股份",
+        "apply_code": "732295",
+        "market": "上交所主板",
+        "price": 16.87,
+        "upper": 11000,
+        "industry_pe": 52.77,
+        "pe": 16.41,
+        "business": "主要从事公共广播系统、专业扩声系统、智慧会议系统、显示终端系统、指挥管理系统、灯"
+      }
+    ],
+    "ipo_list": [],
+    "lifts": [
+      {
+        "code": "688809",
+        "name": "强一股份",
+        "date": "12-30",
+        "cap": 193.9,
+        "ratio": 2.01,
+        "type": "首发原股东限售股份,首发战略配售股份"
+      },
+      {
+        "code": "920045",
+        "name": "蘅东光",
+        "date": "12-31",
+        "cap": 187.2,
+        "ratio": 2.38,
+        "type": "公开发行原股东限售股份,公开发行战略配售股份"
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "date": "01-05",
+        "cap": 54.8,
+        "ratio": 0.39,
+        "type": "定向增发机构配售股份"
+      },
+      {
+        "code": "688443",
+        "name": "智翔金泰",
+        "date": "01-04",
+        "cap": 52.0,
+        "ratio": 1.56,
+        "type": "追加承诺限售股份上市流通"
+      },
+      {
+        "code": "301291",
+        "name": "明阳电气",
+        "date": "12-30",
+        "cap": 50.7,
+        "ratio": 0.83,
+        "type": "首发原股东限售股份,追加承诺限售股份上市流通"
+      },
+      {
+        "code": "688072",
+        "name": "拓荆科技",
+        "date": "01-04",
+        "cap": 40.1,
+        "ratio": 0.03,
+        "type": "定向增发机构配售股份"
+      },
+      {
+        "code": "001369",
+        "name": "双欣材料",
+        "date": "12-30",
+        "cap": 36.6,
+        "ratio": 1.95,
+        "type": "首发原股东限售股份,首发战略配售股份"
+      },
+      {
+        "code": "001248",
+        "name": "华润新能源",
+        "date": "01-04",
+        "cap": 29.8,
+        "ratio": 0.29,
+        "type": "首发机构配售股份"
+      }
+    ],
+    "errors": []
+  },
+  "themes": [
+    {
+      "theme": "数字经济",
+      "verdict": "共振",
+      "news": 13,
+      "heat": 82.7,
+      "pct": 2.72,
+      "inflow": null,
+      "zt": 16
+    },
+    {
+      "theme": "机器人",
+      "verdict": "共振",
+      "news": 13,
+      "heat": 76.2,
+      "pct": 1.55,
+      "inflow": null,
+      "zt": 0
+    },
+    {
+      "theme": "汽车",
+      "verdict": "共振",
+      "news": 5,
+      "heat": 29.3,
+      "pct": 1.35,
+      "inflow": null,
+      "zt": 7
+    },
+    {
+      "theme": "文旅",
+      "verdict": "共振",
+      "news": 4,
+      "heat": 25.2,
+      "pct": 2.2,
+      "inflow": null,
+      "zt": 2
+    },
+    {
+      "theme": "军工",
+      "verdict": "共振",
+      "news": 4,
+      "heat": 23.5,
+      "pct": 1.39,
+      "inflow": null,
+      "zt": 2
+    },
+    {
+      "theme": "消费",
+      "verdict": "共振",
+      "news": 2,
+      "heat": 11.4,
+      "pct": 0.53,
+      "inflow": null,
+      "zt": 6
+    },
+    {
+      "theme": "通信",
+      "verdict": "共振",
+      "news": 2,
+      "heat": 13.2,
+      "pct": 2.37,
+      "inflow": null,
+      "zt": 3
+    },
+    {
+      "theme": "商业航天",
+      "verdict": "共振",
+      "news": 2,
+      "heat": 14.2,
+      "pct": 1.52,
+      "inflow": null,
+      "zt": 1
+    },
+    {
+      "theme": "锂电储能",
+      "verdict": "新闻热·资金冷",
+      "news": 4,
+      "heat": 22.6,
+      "pct": -1.24,
+      "inflow": null,
+      "zt": 0
+    }
+  ],
+  "sources": [
+    {
+      "id": "wallstreetcn",
+      "name": "华尔街见闻",
+      "ok": true,
+      "count": 96,
+      "pages": 1,
+      "seconds": 0.84,
+      "error": ""
+    },
+    {
+      "id": "cls",
+      "name": "财联社电报",
+      "ok": true,
+      "count": 161,
+      "pages": 9,
+      "seconds": 8.67,
+      "error": ""
+    },
+    {
+      "id": "jin10",
+      "name": "金十数据",
+      "ok": true,
+      "count": 264,
+      "pages": 16,
+      "seconds": 16.29,
+      "error": ""
+    },
+    {
+      "id": "eastmoney",
+      "name": "东方财富7x24",
+      "ok": true,
+      "count": 276,
+      "pages": 2,
+      "seconds": 14.09,
+      "error": ""
+    },
+    {
+      "id": "sina",
+      "name": "新浪财经7x24",
+      "ok": true,
+      "count": 413,
+      "pages": 5,
+      "seconds": 5.58,
+      "error": ""
+    },
+    {
+      "id": "ths",
+      "name": "同花顺快讯",
+      "ok": true,
+      "count": 130,
+      "pages": 2,
+      "seconds": 4.82,
+      "error": ""
+    },
+    {
+      "id": "stcn",
+      "name": "证券时报快讯",
+      "ok": true,
+      "count": 30,
+      "pages": 1,
+      "seconds": 2.22,
+      "error": ""
+    },
+    {
+      "id": "yicai",
+      "name": "第一财经",
+      "ok": true,
+      "count": 118,
+      "pages": 3,
+      "seconds": 6.19,
+      "error": ""
+    },
+    {
+      "id": "govcn",
+      "name": "中国政府网·最新政策",
+      "ok": true,
+      "count": 0,
+      "pages": 1,
+      "seconds": 1.21,
+      "error": ""
+    },
+    {
+      "id": "fed",
+      "name": "美联储",
+      "ok": true,
+      "count": 0,
+      "pages": 1,
+      "seconds": 0.07,
+      "error": ""
+    },
+    {
+      "id": "fed-speeches",
+      "name": "美联储讲话",
+      "ok": true,
+      "count": 0,
+      "pages": 1,
+      "seconds": 0.04,
+      "error": ""
+    },
+    {
+      "id": "cnbc",
+      "name": "CNBC",
+      "ok": true,
+      "count": 5,
+      "pages": 1,
+      "seconds": 0.12,
+      "error": ""
+    },
+    {
+      "id": "marketwatch",
+      "name": "MarketWatch",
+      "ok": true,
+      "count": 3,
+      "pages": 1,
+      "seconds": 0.03,
+      "error": ""
+    },
+    {
+      "id": "cninfo",
+      "name": "巨潮资讯公告",
+      "ok": true,
+      "count": 1987,
+      "pages": 67,
+      "seconds": 75.94,
+      "error": ""
+    },
+    {
+      "id": "em_notice",
+      "name": "东方财富公告（备用）",
+      "ok": true,
+      "count": 16,
+      "pages": 1,
+      "seconds": 3.4,
+      "error": ""
+    }
+  ]
+}
