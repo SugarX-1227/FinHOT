@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T02:14:21+08:00",
+"updated": "2026-12-30T09:54:19+08:00",
 "source": "巨潮资讯股票清单",
 "complete": true,
 "stocks": [
@@ -43494,6 +43494,20 @@
 "aliases": []
 },
 {
+"code": "301700",
+"name": "季丰电子",
+"exchange": "SZ",
+"org_id": "gfbj0870641",
+"pinyin": "jfdz",
+"industry": "",
+"former": [],
+"st": false,
+"status": "listed",
+"hk": "",
+"us": "",
+"aliases": []
+},
+{
 "code": "301707",
 "name": "展芯股份",
 "exchange": "SZ",
@@ -70637,13 +70651,15 @@
 },
 {
 "code": "688076",
-"name": "ST诺泰",
+"name": "诺泰生物",
 "exchange": "SH",
 "org_id": "gfbj0835572",
-"pinyin": "stnt",
+"pinyin": "ntsw",
 "industry": "化学制药",
-"former": [],
-"st": true,
+"former": [
+"ST诺泰"
+],
+"st": false,
 "status": "listed",
 "hk": "",
 "us": "",

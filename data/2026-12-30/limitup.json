@@ -1,0 +1,1107 @@
+{
+ "trade_date": "2026-12-30",
+ "coverage": 96.3,
+ "announced": 11,
+ "stocks": [
+  {
+   "code": "002212",
+   "name": "天融信",
+   "boards": 5,
+   "first_time": "0931",
+   "industry": "软件开发",
+   "stat": "11天7板",
+   "reason": "商业航天走强（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "商业航天",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002212&announcementId=1225753464&orgId=9900004142&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "10天6板天融信：公司暂未形成后量子密码相关产品收入",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222385"
+    },
+    {
+     "kind": "公司",
+     "text": "12月29日连板股分析：短线情绪修复 天融信走出10天6板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575654"
+    },
+    {
+     "kind": "盘面",
+     "text": "市场焦点股天融信（10天6板）高开7.51%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576432"
+    },
+    {
+     "kind": "盘面",
+     "text": "比如永信至诚、奇安信、天融信、航天信息均是涨停收盘",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612293966889990.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "600665",
+   "name": "天地源",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "房地产开",
+   "stat": "3天3板",
+   "reason": "地产剥离+重大资产重组+物业收购（公司提示：股份有限公司股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "房地产",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股份有限公司股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600665&announcementId=1225755766&orgId=gssh0600665&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：天地源股份有限公司股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/600665/AN202612291833320210.html"
+    },
+    {
+     "kind": "公司",
+     "text": "房地产板块短线拉升 金融街、天地源涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4401205.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "可控核聚变概念股兰石重装（2板）高开7.09%，剥离地产业务的天地源（2板）竞价涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576432"
+    },
+    {
+     "kind": "盘面",
+     "text": "天地源3连板",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103512959.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "地产剥离+重大资产重组+物业收购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "地产剥离+重大资产重组+物业收购",
+   "written_by": "规则"
+  },
+  {
+   "code": "603169",
+   "name": "兰石重装",
+   "boards": 3,
+   "first_time": "0930",
+   "industry": "专用设备",
+   "stat": "3天3板",
+   "reason": "核氢储+压缩空气储能+机器人+甘肃国资（公司提示：甘肃国投关于对《兰石重装股票交易异常…）",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "锂电储能",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "监管问询：甘肃国投关于对《兰石重装股票交易异常波动问询函》的回函",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603169&announcementId=1225756322&orgId=9900023006&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公告",
+     "text": "监管问询：兰石集团关于对兰石重装股票异常波动的问询函的回函",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603169&announcementId=1225756321&orgId=9900023006&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念反复活跃 兰石重装3连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576442"
+    },
+    {
+     "kind": "公司",
+     "text": "2连板兰石重装：无与可控核聚变商业化有关业务",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576197"
+    },
+    {
+     "kind": "盘面",
+     "text": "可控核聚变概念股兰石重装（2板）高开7.09%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576432"
+    },
+    {
+     "kind": "盘面",
+     "text": "可控核聚变兰石重装2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575589"
+    },
+    {
+     "kind": "同花顺",
+     "text": "核氢储+压缩空气储能+机器人+甘肃国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“超超临界发电”概念（+0.15%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：2027年大规模设备更新和消费品以旧换新政策发布 设备更新和以旧换新资金由超长期",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575987"
+    }
+   ],
+   "ths_reason": "核氢储+压缩空气储能+机器人+甘肃国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "000402",
+   "name": "金 融 街",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "房地产开",
+   "stat": "2天2板",
+   "reason": "房地产+城市更新+融资担保+北京国资",
+   "confidence": "中",
+   "themes": [
+    "房地产"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "房地产+城市更新+融资担保+北京国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“东方财富热股”概念（+0.11%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "房地产+城市更新+融资担保+北京国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "002912",
+   "name": "中新赛克",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "计算机设",
+   "stat": "2天2板",
+   "reason": "AI安全+网络安全+深圳国资",
+   "confidence": "高",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002912&announcementId=1225755529&orgId=9900033221&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "中新赛克：AI安全相关产品产生的收入占公司整体营收比例预计不超过2%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576009"
+    },
+    {
+     "kind": "公司",
+     "text": "中新赛克：AI安全相关产品收入占比不超2%",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229191646131800"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块延续活跃，吉大正元、中新赛克2连板",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261230/c683409095.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念爆发，天融信10天6板，启明星辰3天2板，中新赛克、东方中科、海能达、奇安信、吉大正元等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575589"
+    },
+    {
+     "kind": "同花顺",
+     "text": "AI安全+网络安全+深圳国资",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“华为鲲鹏”概念（+0.04%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：美国联邦调查局（FBI）据称正在调查谷歌遭受的网络攻击",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576292"
+    }
+   ],
+   "ths_reason": "AI安全+网络安全+深圳国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "000590",
+   "name": "古汉医药",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "中药Ⅱ",
+   "stat": "2天2板",
+   "reason": "药品库存处置+关联交易+中药",
+   "confidence": "中",
+   "themes": [
+    "医药"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "药品库存处置+关联交易+中药",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "医药：单抗类生物药首次全国集采 临床主流产品普遍中选",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575949"
+    }
+   ],
+   "ths_reason": "药品库存处置+关联交易+中药",
+   "written_by": "规则"
+  },
+  {
+   "code": "300779",
+   "name": "惠城环保",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "环境治理",
+   "stat": "2天2板",
+   "reason": "废塑料化学循环+电除尘试验+股份回购（公司提示：可转换公司债券交易异常波动公告）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：可转换公司债券交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300779&announcementId=1225755175&orgId=9900036484&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：关于控股股东的一致行动人部分股份补充质押的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=300779&announcementId=1225749272&orgId=9900036484&announcementTime=2026-12-28"
+    },
+    {
+     "kind": "同花顺",
+     "text": "废塑料化学循环+电除尘试验+股份回购",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "废塑料化学循环+电除尘试验+股份回购",
+   "written_by": "规则"
+  },
+  {
+   "code": "003029",
+   "name": "吉大正元",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "2天2板",
+   "reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+   "confidence": "中",
+   "themes": [
+    "数字经济",
+    "前沿科技"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "网络安全概念反复活跃 中新赛克、吉大正元2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576445"
+    },
+    {
+     "kind": "公司",
+     "text": "网络安全概念继续走强 中新赛克、吉大正元2连板",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4401233.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块延续活跃，吉大正元、中新赛克2连板",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261230/c683409095.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念爆发，天融信10天6板，启明星辰3天2板，中新赛克、东方中科、海能达、奇安信、吉大正元等多股涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575589"
+    },
+    {
+     "kind": "同花顺",
+     "text": "抗量子密码+商用密码+数据安全+产业基金分配",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“数字水印”概念（+0.18%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间直连付款通道 将督促银",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576447"
+    }
+   ],
+   "ths_reason": "抗量子密码+商用密码+数据安全+产业基金分配",
+   "written_by": "规则"
+  },
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "boards": 2,
+   "first_time": "0940",
+   "industry": "酒店餐饮",
+   "stat": "18天9板",
+   "reason": "文旅走强（公司提示：关于公司股票交易异常波动的公告）",
+   "confidence": "中",
+   "themes": [
+    "文旅",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：关于公司股票交易异常波动的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000721&announcementId=1225749296&orgId=gssz0000721&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "公司",
+     "text": "旅游酒店概念表现活跃 西安饮食涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575141"
+    },
+    {
+     "kind": "盘面",
+     "text": "西安饮食、曲江文旅、峨眉山A涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575589"
+    },
+    {
+     "kind": "盘面",
+     "text": "曲江文旅、西安饮食等涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4399850.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002439",
+   "name": "启明星辰",
+   "boards": 2,
+   "first_time": "0948",
+   "industry": "软件开发",
+   "stat": "8天4板",
+   "reason": "网络安全走强（公司提示：AI安全业务尚处于起步阶段）",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002439&announcementId=1225755614&orgId=9900012989&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "3天2板启明星辰：AI安全业务尚处于起步阶段 相关业务收入占比较小",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576012"
+    },
+    {
+     "kind": "公司",
+     "text": "启明星辰：AI安全业务尚处于起步阶段，相关业务收入占比较小",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229200042155800"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念股启明星辰（3天2板）高开3.77%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576432"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念反复活跃，中新赛克、吉大正元走出2连板，榕基软件走出4天2板，启明星辰、三未信安、三六零等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576445"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“百日新高”概念（+0.60%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间直连付款通道 将督促银",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576447"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002482",
+   "name": "广田集团",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "装修装饰",
+   "stat": "1天1板",
+   "reason": "深投控增持+深圳国资+建筑装饰",
+   "confidence": "高",
+   "themes": [
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "增持：关于深圳市投资控股有限公司购买公司股份计划实施完成暨继续增持公司股份计划的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002482&announcementId=1225755547&orgId=9900014775&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公告",
+     "text": "股东变动：关于权益变动的提示性公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002482&announcementId=1225755546&orgId=9900014775&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "广田集团：深投控计划1.5亿元—3亿元继续增持",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103512251.html"
+    },
+    {
+     "kind": "公司",
+     "text": "广田集团：深投控购买股份计划实施完成，拟继续增持不低于1.5亿元",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683393226.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "深投控增持+深圳国资+建筑装饰",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "深投控增持+深圳国资+建筑装饰",
+   "written_by": "规则"
+  },
+  {
+   "code": "002543",
+   "name": "万和电气",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "厨卫电器",
+   "stat": "1天1板",
+   "reason": "壁挂炉国补+燃气热水器+埃及基地",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "受国补新政刺激，万和电气涨停",
+     "source": "第一财经",
+     "url": "https://www.yicai.com/brief/103513002.html"
+    },
+    {
+     "kind": "公司",
+     "text": "厨卫电器板块高开，万和电气触及涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261230/c683408936.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "壁挂炉国补+燃气热水器+埃及基地",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "壁挂炉国补+燃气热水器+埃及基地",
+   "written_by": "规则"
+  },
+  {
+   "code": "600881",
+   "name": "亚泰集团",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "综合Ⅱ",
+   "stat": "1天1板",
+   "reason": "长春金控增持+预重整+建材医药",
+   "confidence": "高",
+   "themes": [
+    "医药",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "增持：吉林亚泰（集团）股份有限公司关于长春市金融控股集团有限公司增持公司股份计划的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=600881&announcementId=1225754242&orgId=gssh0600881&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "亚泰集团：长春市金控拟增持1.5亿元-3亿元公司股份",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575808"
+    },
+    {
+     "kind": "同花顺",
+     "text": "长春金控增持+预重整+建材医药",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "医药：单抗类生物药首次全国集采 临床主流产品普遍中选",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575949"
+    }
+   ],
+   "ths_reason": "长春金控增持+预重整+建材医药",
+   "written_by": "规则"
+  },
+  {
+   "code": "002474",
+   "name": "榕基软件",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "IT服务Ⅱ",
+   "stat": "4天3板",
+   "reason": "数据要素+信息安全+智能政务一体机+信创（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002474&announcementId=1225749705&orgId=9900014447&announcementTime=2026-12-29"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念反复活跃，中新赛克、吉大正元走出2连板，榕基软件走出4天2板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576445"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全板块延续活跃，吉大正元、中新赛克2连板，榕基软件、电科数字涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261230/c683409095.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据要素+信息安全+智能政务一体机+信创",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：支付清算协会回应黑客借AI攻击：支付机构未接入企业与银行间直连付款通道 将督促银",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576447"
+    }
+   ],
+   "ths_reason": "数据要素+信息安全+智能政务一体机+信创",
+   "written_by": "规则"
+  },
+  {
+   "code": "600850",
+   "name": "电科数字",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "IT服务Ⅱ",
+   "stat": "1天1板",
+   "reason": "网络安全+AI创新成果+数字新基建",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "基建建材",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全板块延续活跃，吉大正元、中新赛克2连板，榕基软件、电科数字涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261230/c683409095.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI创新成果+数字新基建",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“中特估”概念（+1.47%）",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：美国联邦调查局（FBI）据称正在调查谷歌遭受的网络攻击",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576292"
+    }
+   ],
+   "ths_reason": "网络安全+AI创新成果+数字新基建",
+   "written_by": "规则"
+  },
+  {
+   "code": "603577",
+   "name": "汇金通",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "特高压+输电铁塔+海外市场",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "特高压+输电铁塔+海外市场",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "特高压+输电铁塔+海外市场",
+   "written_by": "规则"
+  },
+  {
+   "code": "605366",
+   "name": "宏柏新材",
+   "boards": 1,
+   "first_time": "0932",
+   "industry": "化学制品",
+   "stat": "1天1板",
+   "reason": "功能性硅烷+光纤级四氯化硅+电子级正硅酸乙酯",
+   "confidence": "中",
+   "themes": [
+    "通信",
+    "化工"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "功能性硅烷+光纤级四氯化硅+电子级正硅酸乙酯",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "通信：长飞光纤：子公司参与设立私募基金 出资3.51亿元",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575922"
+    }
+   ],
+   "ths_reason": "功能性硅烷+光纤级四氯化硅+电子级正硅酸乙酯",
+   "written_by": "规则"
+  },
+  {
+   "code": "601068",
+   "name": "中铝国际",
+   "boards": 1,
+   "first_time": "0933",
+   "industry": "专业工程",
+   "stat": "1天1板",
+   "reason": "拟收购九冶股权+提质增效重回报+央企",
+   "confidence": "高",
+   "themes": [
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "中铝国际：子公司拟收购九冶建设19.88%股权",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229190625461800"
+    },
+    {
+     "kind": "公司",
+     "text": "中字头概念异动拉升 中铝国际直线涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576446"
+    },
+    {
+     "kind": "盘面",
+     "text": "建筑板块走强，广田集团、中铝国际、中国海诚涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4401217.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "拟收购九冶股权+提质增效重回报+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“工程建设”概念（+0.25%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "拟收购九冶股权+提质增效重回报+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "002116",
+   "name": "中国海诚",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "专业工程",
+   "stat": "1天1板",
+   "reason": "控股股东变更+保利集团+工程总承包",
+   "confidence": "中",
+   "themes": [
+    "有色金属",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576446"
+    },
+    {
+     "kind": "盘面",
+     "text": "建筑板块走强，广田集团、中铝国际、中国海诚涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4401217.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "控股股东变更+保利集团+工程总承包",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“啤酒概念”（+0.12%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "控股股东变更+保利集团+工程总承包",
+   "written_by": "规则"
+  },
+  {
+   "code": "600241",
+   "name": "时代万恒",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "电池",
+   "stat": "3天2板",
+   "reason": "锂电池+镍氢电池+辽宁国资",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "电池产业链拉升，时代万恒、滨海能源、石大胜华等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221554"
+    },
+    {
+     "kind": "同花顺",
+     "text": "锂电池+镍氢电池+辽宁国资",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "锂电池+镍氢电池+辽宁国资",
+   "written_by": "规则"
+  },
+  {
+   "code": "000151",
+   "name": "中成股份",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "贸易Ⅱ",
+   "stat": "1天1板",
+   "reason": "光伏事业部+储能+央企稳市",
+   "confidence": "中",
+   "themes": [
+    "锂电储能",
+    "光伏",
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%，中纺标、中成股份、中国交建、中国海诚、中远海能等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576446"
+    },
+    {
+     "kind": "同花顺",
+     "text": "光伏事业部+储能+央企稳市",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“低市盈率”概念（+0.40%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "光伏事业部+储能+央企稳市",
+   "written_by": "规则"
+  },
+  {
+   "code": "300374",
+   "name": "中铁装配",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "装修建材",
+   "stat": "1天1板",
+   "reason": "装配式建筑+央企+海外项目",
+   "confidence": "中",
+   "themes": [
+    "有色金属",
+    "基建建材"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "早盘中字头概念震荡走高，中铝国际直线涨停，中铁装配涨超10%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576446"
+    },
+    {
+     "kind": "同花顺",
+     "text": "装配式建筑+央企+海外项目",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "装配式建筑+央企+海外项目",
+   "written_by": "规则"
+  },
+  {
+   "code": "000717",
+   "name": "中南股份",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "普钢",
+   "stat": "1天1板",
+   "reason": "铁水运输智能化+机器人+国企改革",
+   "confidence": "中",
+   "themes": [
+    "机器人",
+    "钢铁"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "铁水运输智能化+机器人+国企改革",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "机器人：2027年大规模设备更新和消费品以旧换新政策发布 设备更新和以旧换新资金由超长期",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575987"
+    }
+   ],
+   "ths_reason": "铁水运输智能化+机器人+国企改革",
+   "written_by": "规则"
+  },
+  {
+   "code": "601106",
+   "name": "中国一重",
+   "boards": 1,
+   "first_time": "0936",
+   "industry": "专用设备",
+   "stat": "1天1板",
+   "reason": "核电装备+债转股增资+央企",
+   "confidence": "中",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "可控核聚变概念活跃 兰石重装、中国一重涨停",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4401236.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "核电装备+债转股增资+央企",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "核电装备+债转股增资+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "600654",
+   "name": "中安科",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "专业服务",
+   "stat": "1天1板",
+   "reason": "网络安全+安保安防+AI算力",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "网络安全板块延续活跃，吉大正元、中新赛克2连板，榕基软件、电科数字涨停，浩瀚深度、三未信安涨超10%，启明星辰、中安科、亚信集团、三六零、山石网科跟涨",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261230/c683409095.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+安保安防+AI算力",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "人工智能：美国联邦调查局（FBI）据称正在调查谷歌遭受的网络攻击",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576292"
+    }
+   ],
+   "ths_reason": "网络安全+安保安防+AI算力",
+   "written_by": "规则"
+  },
+  {
+   "code": "603458",
+   "name": "勘设股份",
+   "boards": 1,
+   "first_time": "0940",
+   "industry": "工程咨询",
+   "stat": "1天1板",
+   "reason": "数据中心设计+工程咨询+北斗技术+无人驾驶（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "汽车",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603458&announcementId=1225754682&orgId=9900031907&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：勘设股份股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603458/AN202612291833314204.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据中心设计+工程咨询+北斗技术+无人驾驶",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "数据中心设计+工程咨询+北斗技术+无人驾驶",
+   "written_by": "规则"
+  },
+  {
+   "code": "000839",
+   "name": "国安股份",
+   "boards": 1,
+   "first_time": "0946",
+   "industry": "通信服务",
+   "stat": "1天1板",
+   "reason": "通信题材",
+   "confidence": "低",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "通信：长飞光纤：子公司参与设立私募基金 出资3.51亿元",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575922"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
