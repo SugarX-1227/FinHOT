@@ -1,0 +1,702 @@
+{
+ "trade_date": "2026-12-31",
+ "coverage": 94.7,
+ "announced": 5,
+ "stocks": [
+  {
+   "code": "002912",
+   "name": "中新赛克",
+   "boards": 3,
+   "first_time": "0925",
+   "industry": "计算机设",
+   "stat": "3天3板",
+   "reason": "网络安全+AI安全+AI-WorkForce（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002912&announcementId=1225755529&orgId=9900033221&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公司",
+     "text": "网络安全概念大幅高开 中新赛克3连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577966"
+    },
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块高开延续活跃，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、电科数字、达梦数据、国投智能、博…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231092812084800"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全概念股榕基软件（4天3板）平开、中新赛克（2板）竞价涨停、吉大正元（2板）高开9.94%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577965"
+    },
+    {
+     "kind": "盘面",
+     "text": "网络安全启明星辰、榕基软件走出4天3板，中新赛克、吉大正元2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576979"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI安全+AI-WorkForce",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+AI安全+AI-WorkForce",
+   "written_by": "规则"
+  },
+  {
+   "code": "601068",
+   "name": "中铝国际",
+   "boards": 2,
+   "first_time": "0925",
+   "industry": "专业工程",
+   "stat": "2天2板",
+   "reason": "中字头+拟收购九冶股权+有色金属工程",
+   "confidence": "高",
+   "themes": [
+    "有色金属"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "中铝国际：子公司拟收购九冶建设19.88%股权",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261229190625461800"
+    },
+    {
+     "kind": "公司",
+     "text": "中字头概念延续强势 中铝国际2连板",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577973"
+    },
+    {
+     "kind": "盘面",
+     "text": "中字头概念震荡走高，中铝国际、中国海诚、中成股份涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2576979"
+    },
+    {
+     "kind": "同花顺",
+     "text": "中字头+拟收购九冶股权+有色金属工程",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "有色金属：材料厂商与机器人企业双向奔赴 轻量化材料规模化临界点或在2028年",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577830"
+    }
+   ],
+   "ths_reason": "中字头+拟收购九冶股权+有色金属工程",
+   "written_by": "规则"
+  },
+  {
+   "code": "000020",
+   "name": "深华发Ａ",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "光学光电",
+   "stat": "2天2板",
+   "reason": "深圳旧改+液晶专显+临时停产（公司提示：深华发股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：深华发股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=000020&announcementId=1225759491&orgId=gssz0000020&announcementTime=2026-12-31"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：深华发Ａ:深华发股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/000020/AN202612301833395271.html"
+    },
+    {
+     "kind": "同花顺",
+     "text": "深圳旧改+液晶专显+临时停产",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“含B股”概念（+0.27%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "深圳旧改+液晶专显+临时停产",
+   "written_by": "规则"
+  },
+  {
+   "code": "600850",
+   "name": "电科数字",
+   "boards": 2,
+   "first_time": "0930",
+   "industry": "IT服务Ⅱ",
+   "stat": "2天2板",
+   "reason": "网络安全+AI创新成果+数字新基建+央企",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "半导体",
+    "商业航天"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块高开延续活跃，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、电科数字、达梦数据、国投智能、博…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231092812084800"
+    },
+    {
+     "kind": "盘面",
+     "text": "电科数字、航天电器、航天电子、中国卫星、电科芯片的主力资金净流入额居前",
+     "source": "证券时报快讯",
+     "url": "https://www.stcn.com/article/detail/4403028.html"
+    },
+    {
+     "kind": "盘面",
+     "text": "早盘网络安全概念大幅高开，中新赛克3连板，吉大正元、电科数字、国投智能、飞天诚信、科安达、亚信集团等跟涨",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577966"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI创新成果+数字新基建+央企",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“上海本地”概念（+0.63%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+AI创新成果+数字新基建+央企",
+   "written_by": "规则"
+  },
+  {
+   "code": "600241",
+   "name": "时代万恒",
+   "boards": 2,
+   "first_time": "0937",
+   "industry": "电池",
+   "stat": "4天3板",
+   "reason": "电池走强",
+   "confidence": "中",
+   "themes": [
+    "锂电储能"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "电池板块局部走高，时代万恒涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261231/c683457247.shtml"
+    },
+    {
+     "kind": "盘面",
+     "text": "电池产业链的时代万恒（3天2板）高开4.59%、石大胜华（3天2板）高开0.68%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577965"
+    },
+    {
+     "kind": "盘面",
+     "text": "电池产业链拉升，时代万恒、滨海能源、石大胜华等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3221554"
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“锂电池”概念（+0.31%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002987",
+   "name": "京北方",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "网络安全+AI智能体+金融科技",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块高开延续活跃，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、电科数字、达梦数据、国投智能、博…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231092812084800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "网络安全+AI智能体+金融科技",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "网络安全+AI智能体+金融科技",
+   "written_by": "规则"
+  },
+  {
+   "code": "603138",
+   "name": "海量数据",
+   "boards": 1,
+   "first_time": "0925",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数据安全+数据库+定增募投（公司提示：股票交易异常波动公告）",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "澄清与异动：股票交易异常波动公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=603138&announcementId=1225755319&orgId=9900030534&announcementTime=2026-12-30"
+    },
+    {
+     "kind": "公告",
+     "text": "澄清与异动：海量数据股票交易异常波动公告",
+     "source": "东方财富公告（备用）",
+     "url": "https://data.eastmoney.com/notices/detail/603138/AN202612291833317555.html"
+    },
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块高开延续活跃，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、电科数字、达梦数据、国投智能、博…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231092812084800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据安全+数据库+定增募投",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：香港金管局：越来越多攻击者尝试直接入侵银行系统 十多宗网络安全事故八成针对银行",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612303968328420.html"
+    }
+   ],
+   "ths_reason": "数据安全+数据库+定增募投",
+   "written_by": "规则"
+  },
+  {
+   "code": "000890",
+   "name": "法尔胜",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "环保设备",
+   "stat": "4天2板",
+   "reason": "现金捐赠+金属制品+环保业务",
+   "confidence": "中",
+   "themes": [
+    "通信"
+   ],
+   "evidence": [
+    {
+     "kind": "盘面",
+     "text": "光纤法尔胜、通鼎互联、永鼎股份、长进光子涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2574342"
+    },
+    {
+     "kind": "同花顺",
+     "text": "现金捐赠+金属制品+环保业务",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“超导概念”（+0.84%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "现金捐赠+金属制品+环保业务",
+   "written_by": "规则"
+  },
+  {
+   "code": "688435",
+   "name": "英方软件",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数据安全+防勒索+华为供应商",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块高开延续活跃，中新赛克3连板，英方软件、京北方、海量数据涨停，吉大正元、电科数字、达梦数据、国投智能、博…",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231092812084800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据安全+防勒索+华为供应商",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：香港金管局：越来越多攻击者尝试直接入侵银行系统 十多宗网络安全事故八成针对银行",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612303968328420.html"
+    }
+   ],
+   "ths_reason": "数据安全+防勒索+华为供应商",
+   "written_by": "规则"
+  },
+  {
+   "code": "600571",
+   "name": "信雅达",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "后量子密码+AI金融+智能体",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "前沿科技",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块开盘直线拉升，证通电子、信雅达、邦彦技术直线涨停，铜牛信息、鸥玛软件、星环科技纷纷上扬",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231093504160800"
+    },
+    {
+     "kind": "同花顺",
+     "text": "后量子密码+AI金融+智能体",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“节能环保”概念（+0.45%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "后量子密码+AI金融+智能体",
+   "written_by": "规则"
+  },
+  {
+   "code": "002197",
+   "name": "证通电子",
+   "boards": 1,
+   "first_time": "0930",
+   "industry": "IT服务Ⅱ",
+   "stat": "3天2板",
+   "reason": "鸿蒙生态+金融终端+IDC及云计算",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "股东变动：关于实际控制人办理股份质押业务的公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=002197&announcementId=1225757484&orgId=9900003915&announcementTime=2026-12-31"
+    },
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块开盘直线拉升，证通电子、信雅达、邦彦技术直线涨停，铜牛信息、鸥玛软件、星环科技纷纷上扬",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231093504160800"
+    },
+    {
+     "kind": "公司",
+     "text": "华为算力概念震荡反弹 证通电子涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575206"
+    },
+    {
+     "kind": "盘面",
+     "text": "算力租赁板块短线拉升，证通电子、恒为科技、中科金财涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683365136.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "鸿蒙生态+金融终端+IDC及云计算",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "板块",
+     "text": "领涨“绿色照明”概念（+0.55%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "鸿蒙生态+金融终端+IDC及云计算",
+   "written_by": "规则"
+  },
+  {
+   "code": "688132",
+   "name": "邦彦技术",
+   "boards": 1,
+   "first_time": "0931",
+   "industry": "军工电子",
+   "stat": "1天1板",
+   "reason": "数据安全+AI安全计算+云电脑",
+   "confidence": "中",
+   "themes": [
+    "人工智能",
+    "军工"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "A股数据安全板块开盘直线拉升，证通电子、信雅达、邦彦技术直线涨停，铜牛信息、鸥玛软件、星环科技纷纷上扬",
+     "source": "金十数据",
+     "url": "https://flash.jin10.com/detail/20261231093504160800"
+    },
+    {
+     "kind": "公司",
+     "text": "邦彦技术：公司提起诉讼追讨货款3011.61万元",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261229/c683384878.shtml"
+    },
+    {
+     "kind": "同花顺",
+     "text": "数据安全+AI安全计算+云电脑",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "数据安全+AI安全计算+云电脑",
+   "written_by": "规则"
+  },
+  {
+   "code": "000948",
+   "name": "南天信息",
+   "boards": 1,
+   "first_time": "0934",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "其它",
+   "confidence": "中",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "同花顺",
+     "text": "其它",
+     "source": "",
+     "url": ""
+    },
+    {
+     "kind": "题材",
+     "text": "数字经济：香港金管局：越来越多攻击者尝试直接入侵银行系统 十多宗网络安全事故八成针对银行",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612303968328420.html"
+    }
+   ],
+   "ths_reason": "其它",
+   "written_by": "规则"
+  },
+  {
+   "code": "000017",
+   "name": "深中华A",
+   "boards": 1,
+   "first_time": "0935",
+   "industry": "饰品",
+   "stat": "1天1板",
+   "reason": "电解液概念领涨",
+   "confidence": "中",
+   "themes": [],
+   "evidence": [
+    {
+     "kind": "板块",
+     "text": "领涨“电解液”概念（+0.17%）",
+     "source": "",
+     "url": ""
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "001208",
+   "name": "华菱线缆",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "电网设备",
+   "stat": "1天1板",
+   "reason": "近期中标合同金额合计12.08亿元",
+   "confidence": "高",
+   "themes": [
+    "电力"
+   ],
+   "evidence": [
+    {
+     "kind": "公告",
+     "text": "重大合同：湖南华菱线缆股份有限公司关于项目中标的自愿性信息披露公告",
+     "source": "巨潮资讯公告",
+     "url": "http://www.cninfo.com.cn/new/disclosure/detail?stockCode=001208&announcementId=1225757110&orgId=9900023198&announcementTime=2026-12-31"
+    },
+    {
+     "kind": "公司",
+     "text": "华菱线缆：近期中标合同金额合计12.08亿元，占2025年经审计营业收入的26.81%",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223221"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "603052",
+   "name": "可川科技",
+   "boards": 1,
+   "first_time": "0937",
+   "industry": "消费电子",
+   "stat": "3天2板",
+   "reason": "算力走强",
+   "confidence": "中",
+   "themes": [
+    "算力",
+    "消费电子",
+    "消费"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "CPO概念股早盘走强，可川科技触及涨停，紫光股份、锐捷网络、烽火通信、瑞斯康达、九联科技跟涨",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3223866"
+    },
+    {
+     "kind": "公司",
+     "text": "CPO概念震荡反弹 可川科技涨停",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2575146"
+    },
+    {
+     "kind": "盘面",
+     "text": "CPO等算力硬件股继续反弹，星网锐捷、可川科技等涨停",
+     "source": "华尔街见闻",
+     "url": "https://wallstreetcn.com/livenews/3222296"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "002343",
+   "name": "慈文传媒",
+   "boards": 1,
+   "first_time": "0938",
+   "industry": "影视院线",
+   "stat": "1天1板",
+   "reason": "影视院线板块短线拉升，慈文传媒涨停",
+   "confidence": "中",
+   "themes": [
+    "传媒游戏"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "影视院线板块短线拉升，慈文传媒涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261231/c683457266.shtml"
+    },
+    {
+     "kind": "题材",
+     "text": "传媒游戏：AI漫剧概念表现活跃 荣信文化涨超13%",
+     "source": "财联社电报",
+     "url": "https://www.cls.cn/detail/2577971"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "605133",
+   "name": "嵘泰股份",
+   "boards": 1,
+   "first_time": "0939",
+   "industry": "汽车零部",
+   "stat": "1天1板",
+   "reason": "汽车零部件板块短线拉升，嵘泰股份涨停",
+   "confidence": "中",
+   "themes": [
+    "汽车"
+   ],
+   "evidence": [
+    {
+     "kind": "公司",
+     "text": "汽车零部件板块短线拉升，嵘泰股份涨停",
+     "source": "同花顺快讯",
+     "url": "https://news.10jqka.com.cn/20261231/c683457337.shtml"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  },
+  {
+   "code": "688031",
+   "name": "星环科技-U",
+   "boards": 1,
+   "first_time": "0940",
+   "industry": "软件开发",
+   "stat": "1天1板",
+   "reason": "数字经济题材（同题材涨停 4 家）",
+   "confidence": "低",
+   "themes": [
+    "数字经济"
+   ],
+   "evidence": [
+    {
+     "kind": "题材",
+     "text": "数字经济：香港金管局：越来越多攻击者尝试直接入侵银行系统 十多宗网络安全事故八成针对银行",
+     "source": "东方财富7x24",
+     "url": "https://finance.eastmoney.com/a/202612303968328420.html"
+    }
+   ],
+   "ths_reason": "",
+   "written_by": "规则"
+  }
+ ]
+}
